@@ -138,6 +138,15 @@ try {
    }
  }
  await c.viewport(1440,1000);await nav('methods');await check('Data and Methods remains a separate secondary view',`ProductExperienceApp.getView()==='methods'`);
+ await check('Facility downloads resolve inside the hosted project directory', `(() => {
+   const base = new URL('/S.I.T.E-Malaysia/', location.origin);
+   const links = Array.from(document.querySelectorAll('#registry-sources a'), link =>
+     new URL(link.getAttribute('href'), base).href
+   );
+   return ['facility_directory.csv', 'registry_statistics.json'].every(filename =>
+     links.includes(new URL('facility_registry_v1_1/' + filename, base).href)
+   );
+ })()`);
  await check('Navigation never recreates the map or loses scientific data',`document.querySelectorAll('.leaflet-container').length===1&&SiteExplorerV4App.map===window.qaMap&&JSON.parse(document.getElementById('site-evidence-data').textContent).cells.length===1144`);
  await check('No implicit browser storage was introduced',`localStorage.length===0&&sessionStorage.length===0`);
  await download('#product-export-workspace','.json');await c.command('Page.reload',{ignoreCache:true});await c.waitFor('!!window.ProductExperienceApp?.ready&&OperatorPlannerApp.getProjects().length===0');

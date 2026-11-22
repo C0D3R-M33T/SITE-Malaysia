@@ -108,6 +108,10 @@
     move('registry-panel','product-explore-facilities');
     byId('registry-panel').setAttribute('role','region');byId('registry-panel').setAttribute('aria-label','Facility context');byId('registry-panel').removeAttribute('aria-labelledby');
     title('registry-title','Facility context');
+    // The built app serves registry downloads alongside index.html.
+    for (const link of document.querySelectorAll('#registry-sources a[href^="../facility_registry_v1_1/"]')) {
+      link.setAttribute('href', link.getAttribute('href').slice('../'.length));
+    }
     const registryCoverage=byId('registry-panel').querySelector('.registry-overview');
     if(registryCoverage)registryCoverage.querySelector('summary').after(byId('registry-metrics'));
     byId('product-explore-areas').append(create('p','product-context-note','Original experimental colours are optional. Proximity does not establish available utility capacity. Historical modelled zero does not establish flood safety.'));
