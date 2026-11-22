@@ -1,0 +1,166 @@
+{
+  "schema_version": "site.management.workspace.v1",
+  "workspace_id": "fictional-management-workspace",
+  "active_project_id": "fictional-enterprise",
+  "projects": [
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "fictional-enterprise",
+        "fictional": true,
+        "identity": {
+          "name": "Fictional small enterprise scenario",
+          "category": "enterprise_private",
+          "development_type": "new_development",
+          "commissioning_year": 2028,
+          "preferred_state": "",
+          "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design. Fictional due-diligence case; provider responses and references are invented training text, not verified evidence or a site recommendation."
+        },
+        "electrical": {
+          "it_design_load_mw": 2,
+          "peak_facility_demand_mw": 4,
+          "requested_grid_connection_mw": 5,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 50,
+          "annual_pue": 1.5,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "water": {
+          "average_daily_demand_m3": 20,
+          "peak_daily_supply_m3": 50,
+          "annual_wue_l_per_kwh": 0.8,
+          "preferred_sources": [
+            "undecided"
+          ],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "cooling": {
+          "system_type": "air",
+          "operating_conditions": "Not specified in this fictional example",
+          "redundancy_requirements": "To be developed with an engineering team",
+          "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+        },
+        "telecom": {
+          "minimum_carrier_count": 2,
+          "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "land": {
+          "required_area_ha": 2,
+          "expansion_area_ha": 1,
+          "phase_count": 1,
+          "phases": [
+            {
+              "name": "Fictional initial phase",
+              "future_power_demand_mw": 5,
+              "commissioning_year": 2028
+            }
+          ]
+        },
+        "selected_cells": {
+          "A": "JNS-01113",
+          "B": "JNS-00614"
+        }
+      },
+      "register": {
+        "schema_version": "site.due_diligence.register.v1",
+        "project_id": "fictional-enterprise",
+        "tasks": [
+          {
+            "schema_version": "site.due_diligence.task.v1",
+            "task_id": "fictional-enquiry-1",
+            "project_id": "fictional-enterprise",
+            "scenario_reference": "Fictional small enterprise scenario",
+            "origin": "manual",
+            "scope": "project",
+            "linked_cell_id": null,
+            "domain": "telecom",
+            "requirement_key": "manual/telecom",
+            "title": "Fictional case 1: define carrier enquiry responsibilities",
+            "information_needed": "Identify who will request project-specific carrier route and diversity evidence. No route availability is known.",
+            "reason": "Analyst-defined preliminary due-diligence enquiry.",
+            "available_evidence_summary": "No mapped finding is assigned to this manual enquiry.",
+            "unresolved_fact": "Define and obtain project-specific information from an appropriate provider, authority or specialist.",
+            "suggested_role": "Telecommunications provider and network specialist",
+            "dependency_snapshot": {
+              "requirements": {
+                "identity": {
+                  "category": "enterprise_private",
+                  "development_type": "new_development",
+                  "commissioning_year": 2028
+                },
+                "electrical": null,
+                "water": null,
+                "cooling": null,
+                "telecom": {
+                  "minimum_carrier_count": 2,
+                  "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+                  "latency_requirement_ms": null,
+                  "redundancy_preference": ""
+                },
+                "land": {
+                  "required_area_ha": 2,
+                  "expansion_area_ha": 1,
+                  "phase_count": 1,
+                  "phases": [
+                    {
+                      "name": "Fictional initial phase",
+                      "future_power_demand_mw": 5,
+                      "commissioning_year": 2028
+                    }
+                  ]
+                },
+                "preferred_state": null
+              },
+              "cell": {
+                "scope": "project",
+                "selected_cell_id": null,
+                "state": null
+              },
+              "sources": {
+                "grid_sha256": null,
+                "grid_version": null,
+                "phase2b_run_id": null,
+                "context_json": "{}",
+                "products": []
+              },
+              "evidence": {
+                "requirement_key": "manual/telecom",
+                "row_status": null,
+                "requirement_value_json": "{}",
+                "evidence_json": "{\"row\":[]}",
+                "finding": "",
+                "verification": [],
+                "source_product_id": null
+              }
+            },
+            "responsible_organisation": "",
+            "assigned_contact": "",
+            "enquiry_status": "not_requested",
+            "evidence_status": "not_assessed",
+            "request_date": null,
+            "follow_up_date": null,
+            "response_date": null,
+            "analyst_notes": "Fictional project-wide coordination task; not an enquiry about either site's actual telecom provision.",
+            "evidence_review_notes": "",
+            "not_applicable_reason": "",
+            "manual_review_reason": "",
+            "evidence_references": [],
+            "priority": "none",
+            "archived": false,
+            "created_at": "2026-11-14T00:00:00Z",
+            "updated_at": "2026-11-14T00:00:00Z",
+            "review_history": []
+          }
+        ]
+      }
+    }
+  ]
+}

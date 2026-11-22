@@ -1,0 +1,678 @@
+{
+  "schema_version": "site.product.browser.v1",
+  "product_version": "2.0A",
+  "checks": [
+    {
+      "name": "All original modules and the new product shell initialise",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First use has no automatically active fictional project",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The document has one map and no duplicate control identities",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "ids": 274,
+        "unique": 274
+      }
+    },
+    {
+      "name": "All five primary destinations are available",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First use exposes create, labelled fictional demonstration and import actions",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Desktop landing does not overflow horizontally",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The workspace uses natural page scrolling without a second full-height content scroller",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Create opens one blank project with empty investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All four original arithmetic results survive relocated forms",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Planner delegated form inputs remain inside their original form",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Resource estimates are accessible in Overview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First Explore view uses actual analytical coverage",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "zoom": 8,
+        "center": {
+          "lat": 2.2771954420578537,
+          "lng": 103.12170225000001
+        },
+        "study_bounds": [
+          101.7024271,
+          1.2659043,
+          104.5409774,
+          3.2877773
+        ]
+      }
+    },
+    {
+      "name": "Experimental index colours start off without hiding selectable cells",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original experimental colours can be explicitly enabled",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Existing road and substation map layers remain available",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "A/B selectors update one shared map and active project",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Actual pointer click on frozen cell geometry selects Location A",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Keyboard map resizing preserves the original map instance and selections",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original source-aware A/B comparison remains accessible",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original requirement evidence is retained",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Returning to Explore preserves map view and instance",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "distance_m": 0,
+        "before": {
+          "center": {
+            "lat": 2.6049218350169827,
+            "lng": 101.71743392944336
+          },
+          "zoom": 12
+        },
+        "after": {
+          "center": {
+            "lat": 2.6049218350169827,
+            "lng": 101.71743392944336
+          },
+          "zoom": 12
+        }
+      }
+    },
+    {
+      "name": "Facility context preserves original search and approximate records",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Opening a facility reveals original evidence and coordinate limits",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Show facility reference keeps context and scrolls the same map into view",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "map": {
+          "x": 249,
+          "y": 235.21875,
+          "width": 1158,
+          "height": 570,
+          "top": 235.21875,
+          "right": 1407,
+          "bottom": 805.21875,
+          "left": 249
+        }
+      }
+    },
+    {
+      "name": "Empty register avoids eight zero dashboard cards",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Manual enquiry uses the original scoped identity and status contracts",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Unsaved task form survives navigation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit task save records independent workflow/evidence statuses",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Task archive is reversible and preserves the record",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Task restore returns the original record",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project assessment has no visible geographical choice lists",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Unsaved assessment form survives navigation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Location assessment retains scoped evidence and all four source products",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit finalisation captures analyst reasoning despite unresolved requirements",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Changed requirements flag reassessment without rewriting the historical snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report preserves historical 80 MW and current 150 MW separately",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report preview is sandboxed and read-only",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report iframe height follows its document instead of creating a nested vertical reader",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Browser print uses the selected historical memorandum",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "View report source routes to the same assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Reassessment creates a new revision with no automatic disposition",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Finalised successor links history while preserving the earlier snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment archive retains original finalised content",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment archive restoration preserves history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment withdrawal records a reason without destroying the snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Withdrawal restoration retains reasoned lifecycle history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Full workspace download retains project enquiry and finalised snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Full workspace import creates independent coherently remapped history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Malformed import rejects without partial replacement",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Legacy project files import with empty investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Management workspace import retains enquiries without inventing assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Duplicate retains inputs while starting fresh investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project selector restores original independent history and A/B",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project action cancellation preserves unsaved assessment text and project count",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Keyboard reaches the next labelled field with visible focus",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "tablet overview has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet explore has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet compare has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet investigate has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet reports has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "mobile overview has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile explore has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile compare has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile investigate has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile reports has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Data and Methods remains a separate secondary view",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Navigation never recreates the map or loses scientific data",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "No implicit browser storage was introduced",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Refresh starts a fresh session without silently persisting project records",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit demonstration choice loads only labelled fictional scenarios",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "screenshots": [
+    "desktop_welcome.png",
+    "desktop_overview.png",
+    "desktop_explore.png",
+    "desktop_compare.png",
+    "desktop_facilities.png",
+    "desktop_empty_enquiries.png",
+    "desktop_finalised_assessment.png",
+    "desktop_reports.png",
+    "desktop_report_preview.png",
+    "desktop_assessment_fields.png",
+    "tablet_overview.png",
+    "tablet_explore.png",
+    "tablet_map_detail.png",
+    "tablet_investigate.png",
+    "tablet_assessment_fields.png",
+    "mobile_overview.png",
+    "mobile_explore.png",
+    "mobile_map_detail.png",
+    "mobile_investigate.png",
+    "mobile_assessment_fields.png"
+  ],
+  "artifact_sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11",
+  "html_bytes": 32443447,
+  "html_gzip_bytes": 2037342,
+  "in_app_browser": "Fresh in-app Browser bootstrap attempted before fallback; failed before navigation: Cannot redefine property: process.",
+  "scope": "Actual native Chrome interactions with fictional browser-session records. No practitioner, engineering or production-security certification.",
+  "started_at_utc": "2026-11-14T15:12:20.296Z",
+  "screenshots_directory": "qa/browser",
+  "tested_artifacts": [
+    {
+      "bytes": 39578,
+      "path": "assets/assessment.2e6b6b6bc11f.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 3415,
+      "path": "assets/assessment.5a4bacf30963.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 39856,
+      "path": "assets/comparison.bb43188c6372.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 76571,
+      "path": "assets/core.047ba6eddae4.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 153568,
+      "path": "assets/core.5f92fe40c134.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 25955,
+      "path": "assets/core.60151d46bb09.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 102200,
+      "path": "assets/core.775f50bdaaed.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 13826,
+      "path": "assets/evidence.53629418ce28.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 42988,
+      "path": "assets/explorer.11aac7b65b87.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 22741,
+      "path": "assets/explorer.f7834ed30ea5.js",
+      "sha256": "f7834ed30ea54d230018fc506ce9c89581160324e25b76162f96062e572a6126"
+    },
+    {
+      "bytes": 8702,
+      "path": "assets/layout.42ee32a29730.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 10588,
+      "path": "assets/layout.9461d56954a9.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 155140,
+      "path": "assets/leaflet.263ce6c73b7c.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 20098,
+      "path": "assets/leaflet.66c9783ba577.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 10931,
+      "path": "assets/planner.f929e35aba74.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 31511,
+      "path": "assets/planner.f9e3a950f3d1.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 34427,
+      "path": "assets/product.4845698774b8.js",
+      "sha256": "4845698774b824f1b42ac66782adfd0f1bd4492ac2d26467c23e953e3b91801c"
+    },
+    {
+      "bytes": 43906,
+      "path": "assets/product.6a5db287258a.css",
+      "sha256": "6a5db287258a7f364fd62fa34e0a5185871000cd4c163bed1cfa418166bd8c53"
+    },
+    {
+      "bytes": 3670,
+      "path": "assets/register.643a3714c6ba.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 28931,
+      "path": "assets/register.fcc9d48438e8.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 8469,
+      "path": "assets/registry.3565821faace.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 29801,
+      "path": "assets/registry.c95b56fd09e7.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 13961,
+      "path": "assets/report.02d13dd11d80.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 10097,
+      "path": "assets/report.bc88cf57a67b.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 2925,
+      "path": "assets/report_ui.07c8973b350d.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 2674,
+      "path": "assets/tokens.4ce5455cb814.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 32443447,
+      "path": "index.html",
+      "sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11"
+    }
+  ],
+  "browser": {
+    "Browser": "Chrome/157.0.8103.52",
+    "File-Path-Style": "posix",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "V8-Version": "15.7.112.23",
+    "WebKit-Version": "537.36 (@0985600c06a688b9c669e74afde7dacd5aaed047)"
+  },
+  "ready_wall_ms": 2043,
+  "performance": {
+    "navigation": [
+      {
+        "dom_interactive_ms": 2029.3999999761581,
+        "dom_content_loaded_ms": 2029.7999999523163,
+        "load_ms": 2044.5,
+        "transfer_size": 32443747,
+        "decoded_body_size": 32443447
+      }
+    ],
+    "paint": [
+      {
+        "name": "first-paint",
+        "start_ms": 320
+      },
+      {
+        "name": "first-contentful-paint",
+        "start_ms": 320
+      }
+    ],
+    "heap": {
+      "used_js_heap": 149281732,
+      "total_js_heap": 204227616
+    }
+  },
+  "live_osm_tiles_verified": true,
+  "report_download": "memorandum-31a1c774-f351-4534-85a9-4408b642cbfd.json",
+  "html_download": "memorandum-31a1c774-f351-4534-85a9-4408b642cbfd.html",
+  "workspace_download": "site-full-assessment-workspaces.json",
+  "non_get_requests": [],
+  "project_data_in_request_urls": false,
+  "passed": true,
+  "completed_at_utc": "2026-11-14T15:13:24.581Z",
+  "bundle_unchanged_during_execution": true,
+  "screenshot_sha256": {
+    "desktop_welcome.png": "184442c8b69c2a714708ea59f8586719bd8ceefeda3db68565da7b547c19d142",
+    "desktop_overview.png": "4ab5fb5bcd71a9fbad86da012b7aaf388e3075778c2cc7d63452823d1a14ab0f",
+    "desktop_explore.png": "b78c8e23d082d74b9cac09374fad06454841187783ad6e89c438f6f20fe030a4",
+    "desktop_compare.png": "d2e4dc93c68b50cfe9615bde357baeeac1f138ff825760aa4843c1b34b3f50b9",
+    "desktop_facilities.png": "12eb30559b6fc44fde2c7c5904ee4b86d814ed9bead71ee223587a264c680bd7",
+    "desktop_empty_enquiries.png": "7dd18ad5ec562dec32f86ac7836fc39ba42a1ac70b357bd98b6b31dfbd096c39",
+    "desktop_finalised_assessment.png": "f08859676e208885b11964fbb82815c7143ee45b5c4bdb889c67e8c9843ea57c",
+    "desktop_reports.png": "fe68bd32a49b4bebe647f6e41a346346cdac0dc0c2d5862523f5f6b30c87b170",
+    "desktop_report_preview.png": "373b0212a239381e83f3ad246b12eb9b2f7063337b22d3760ffdf06efab2fdd1",
+    "desktop_assessment_fields.png": "0b309ee435e6b8aef26bd8d5bc1b9d8aee047cdd46357546558af7490a43a899",
+    "tablet_overview.png": "d92cc4e673cd137a283eec27705f3a9da2fb4d2b815b6ab248d8457305272927",
+    "tablet_explore.png": "6a33ebd57775300aeefad6f4a43c9e7b2a744f3c02ba7a7a5958baffc4fbf2dc",
+    "tablet_map_detail.png": "81fe7edb08a3b94c0a7e9f89c1c8ab23f27c4f69b3382059ccdb8a37cead44a6",
+    "tablet_investigate.png": "74dab8782d66e48b98f6171d64187847b6d689329624ae85073d812fbcc1ec43",
+    "tablet_assessment_fields.png": "dacff641e4d189c79cc14fd813a80545433376929658b0ee133f8e95be594357",
+    "mobile_overview.png": "9b12bb09ffc428898c35cc0697d914b9c493974393df79c534cbe6155d2fef8d",
+    "mobile_explore.png": "1b87459546bf2a4ad72c9494a6f23113f10c3d92f976fa997ce924e2a54b44c6",
+    "mobile_map_detail.png": "430e8138824b80c3d02fce7d8f308c956b6a5287eaa965f2090287f329c49b66",
+    "mobile_investigate.png": "4341dd366e20487e60e1f5ebd5a9a84a2b468334e811c4c7635a9df569121628",
+    "mobile_assessment_fields.png": "fac7124de757db03bd53ff247194ceab73a58e53f6f478504f34e21c8452f953"
+  },
+  "application_errors": [],
+  "console_errors": [],
+  "check_count": 70,
+  "passed_checks": 70,
+  "request_count": 103
+}

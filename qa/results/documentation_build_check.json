@@ -1,0 +1,10 @@
+{
+  "schema_version": "site.product.documentation-build-check.v1",
+  "passed": true,
+  "tested_artifacts_checked": 41,
+  "changed_or_missing_tested_artifacts": [],
+  "added_artifacts": [
+    "docs/QA_REPORT.md"
+  ],
+  "html_sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11"
+}

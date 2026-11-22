@@ -1,0 +1,8 @@
+# Keep LF checkouts for the byte-authenticated design inputs on every OS.
+* text=auto eol=lf
+# Frozen runtime inputs are byte-authenticated; never normalize their endings.
+src/legacy/** -text
+src/vendor/** -text
+data/public/** -text
+public/examples/** -text
+public/facility_registry_v1_1/** -text

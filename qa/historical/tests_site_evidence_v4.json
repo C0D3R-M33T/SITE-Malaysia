@@ -1,0 +1,13 @@
+{
+  "tests": 49,
+  "failures": 0,
+  "errors": 1,
+  "skipped": 0,
+  "failure_details": [],
+  "error_details": [
+    [
+      "test_all_674_pre_v4_originals_remain_unchanged (test_preservation.PreservationTests.test_all_674_pre_v4_originals_remain_unchanged)",
+      "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_site_evidence_v4/test_preservation.py\", line 39, in test_all_674_pre_v4_originals_remain_unchanged\n    report = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/site_evidence_v4/qa.py\", line 54, in verify_preservation\n    raise ValueError(\"Pre-v4 research evidence changed: \" + json.dumps(report, sort_keys=True))\nValueError: Pre-v4 research evidence changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"1be594b9048ccc1482e63a5a3076c5f8641d540ca4a7869f48ed079348841612\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4241645816, \"protected_files\": 674, \"scope\": \"Every pre-v4 file except Git internals and installed .venv; includes sandbox and all prior datasets, caches, sources, tests, documents, outputs, backups and QA records. Versioned v4 additions permitted.\", \"symlink_changes\": []}\n"
+    ]
+  ]
+}

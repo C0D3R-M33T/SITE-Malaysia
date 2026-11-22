@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "fictional": true,
+      "needs_review": false,
+      "project_id": "fictional-enterprise",
+      "task_id": "fictional-enquiry-1"
+    },
+    {
+      "case": 2,
+      "fictional": true,
+      "needs_review": false,
+      "project_id": "fictional-colocation",
+      "task_id": "fictional-enquiry-2"
+    },
+    {
+      "case": 3,
+      "fictional": true,
+      "needs_review": true,
+      "project_id": "fictional-hyperscale",
+      "task_id": "fictional-enquiry-3"
+    }
+  ],
+  "schema_version": "site.due_diligence.fictional-cases.v1"
+}

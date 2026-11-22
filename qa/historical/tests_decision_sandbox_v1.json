@@ -1,0 +1,13 @@
+{
+  "tests": 86,
+  "failures": 0,
+  "errors": 1,
+  "skipped": 0,
+  "failure_details": [],
+  "error_details": [
+    [
+      "test_all_pre_sandbox_originals_are_unchanged (test_preservation.PreservationTests.test_all_pre_sandbox_originals_are_unchanged)",
+      "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_decision_sandbox_v1/test_preservation.py\", line 36, in test_all_pre_sandbox_originals_are_unchanged\n    report = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/decision_sandbox_v1/qa.py\", line 56, in verify_preservation\n    raise ValueError(\"Original research changed: \" + json.dumps(report, sort_keys=True))\nValueError: Original research changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"75bd65e1c8d2f5c1d7c85abd060c54f8b1748450f14b31b23bbdb329d4cb3025\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4240081260, \"protected_files\": 612, \"scope\": \"All pre-sandbox files excluding Git internals and installed .venv; includes decision-design documents, all GIS/Phase2/audit/comparison artifacts, datasets,caches,backups,tests and reports. New versioned sandbox files are additions only.\", \"symlink_changes\": []}\n"
+    ]
+  ]
+}

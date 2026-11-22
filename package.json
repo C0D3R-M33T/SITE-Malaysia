@@ -1,0 +1,16 @@
+{
+  "name": "site-malaysia",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "S.I.T.E. Malaysia evidence-aware infrastructure screening workspace",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "dev": "python3 tools/build.py && python3 tools/serve.py",
+    "preview": "python3 tools/serve.py",
+    "test": "node --test tests/*.test.cjs && python3 -B -m unittest discover -s tests -p 'test_*.py'",
+    "test:browser": "node tests/browser.mjs",
+    "check:publication": "python3 tools/check_publication.py",
+    "check:preservation": "python3 tools/check_preservation.py"
+  }
+}

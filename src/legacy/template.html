@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the preserved Johor and Negeri Sembilan screening grid and compare existing indicators, historical modelled flood exposure, source support and evidence limitations.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: https://tile.openstreetmap.org; base-uri 'none'; form-action 'none'; frame-src 'self' blob:">
+  <title>S.I.T.E. Malaysia | Management Workspace</title>
+  <!--SITE_BLOCK_000-->
+  <!--SITE_BLOCK_001-->
+<!--SITE_BLOCK_002--><!--SITE_BLOCK_003--><!--SITE_BLOCK_004--><!--SITE_BLOCK_005--><!--SITE_BLOCK_006--><!--SITE_BLOCK_007--></head>
+<body>
+  <a class="skip-link" id="skip-to-comparison" href="#comparison-panel">Skip to evidence comparison</a>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">S.</span><div><span class="brand-name">S.I.T.E. <strong>Malaysia</strong></span><span class="brand-subtitle">Spatial Intelligence for Transparent Evaluation</span></div></div>
+    <div class="edition"><h1>Operator Planner <span>v1.0</span></h1><p>Malaysia directory · Johor &amp; Negeri Sembilan screening</p></div>
+    <button id="panel-toggle" class="panel-toggle" type="button" aria-expanded="true" aria-controls="comparison-panel">Hide evidence panel</button>
+  </header>
+  <div class="research-notice" role="note"><strong>Experimental evidence.</strong><span>Screening indices and historical global flood models do not establish site feasibility, flood safety or investment suitability.</span></div>
+  <main class="explorer-workspace" id="explorer-workspace">
+    <section class="geographical-workspace" aria-labelledby="map-title">
+      <div class="map-toolbar"><div class="map-heading"><h2 id="map-title">Facility context &amp; screening evidence</h2><span id="scope-count">1,144 frozen cells</span></div><nav class="view-controls" aria-label="Map view"><button type="button" data-view="study" title="Reset to the complete study area">Reset view</button><button type="button" data-view="Johor">Johor</button><button type="button" data-view="Negeri Sembilan">Negeri Sembilan</button></nav><div class="map-quick-target" role="group" aria-label="Map-click assignment"><span>Map clicks assign</span><button id="map-target-A" type="button" aria-pressed="true">Location A</button><button id="map-target-B" type="button" aria-pressed="false">Location B</button></div></div>
+      <div class="map-stage">
+        <div id="map" class="main-map" tabindex="0" role="region" aria-label="Interactive screening map. Use arrow keys to pan and plus or minus to zoom; searchable selectors provide keyboard cell selection." aria-describedby="map-context"></div>
+        <details class="map-layers"><summary>Map layers</summary><div class="layer-controls">
+          <label><input id="layer-grid" type="checkbox" checked> Experimental screening grid</label>
+          <label><input id="layer-boundaries" type="checkbox" checked> Study-area boundaries</label>
+          <label><input id="layer-substations" type="checkbox"> Mapped substations</label>
+          <label><input id="layer-roads" type="checkbox"> Mapped major roads</label>
+          <label><input id="layer-basemap" type="checkbox"> OpenStreetMap basemap</label>
+          <span class="unavailable-layer">Transmission lines: not supplied</span>
+          <p id="layer-notes">Infrastructure is mapped evidence, not verified capacity or service coverage.</p>
+        </div></details>
+        <details class="map-legend" id="map-legend" open><summary>Experimental index</summary><div><p>Preserved v1.1 display classes</p><ul><li><i style="background:#267d51"></i>65–100 · Higher relative index</li><li><i style="background:#dfbd41"></i>45–less than 65 · Intermediate</li><li><i style="background:#c44942"></i>0–less than 45 · Lower relative index</li><li><i style="background:#b0b0b0"></i>Missing or unrankable</li></ul><p>Illustrative classes, not validated suitability standards.</p><div class="selection-key"><span class="selection-key-a">A · solid outline</span><span class="selection-key-b">B · dashed outline</span></div></div></details>
+      </div>
+      <div class="map-context"><p id="map-context"><strong>Results exist only inside Johor and Negeri Sembilan.</strong> The surrounding peninsula is geographical context. Boundaries are generalised, not cadastral or statutory evidence.</p><p id="map-status" role="status" aria-live="polite">Loading the embedded geographical layers…</p></div>
+    </section>
+    <aside class="comparison-panel" id="comparison-panel" tabindex="-1" aria-labelledby="comparison-title">
+<div class="registry-tabs" role="tablist" aria-label="Explorer panel"><button id="operator-planner-tab" role="tab" aria-selected="false" aria-controls="operator-planner-panel" type="button">Operator planner</button>
+ <button id="registry-tab" role="tab" aria-selected="true" aria-controls="registry-panel" type="button">Facility register</button>
+ <button id="comparison-tab" role="tab" aria-selected="false" aria-controls="preserved-comparison" type="button">Compare screening cells</button>
+</div>
+<section id="operator-planner-panel" role="tabpanel" aria-labelledby="operator-planner-tab">
+  <p class="planner-eyebrow">OPERATOR REQUIREMENTS · V1.0</p>
+  <h2 id="operator-planner-title">Define your project.<br><span>See what the evidence can answer.</span></h2>
+  <p class="planner-intro">Describe a proposed data centre, compare two screening cells and identify the questions that need provider or site-level verification.</p>
+  <nav class="dd-steps" aria-label="Planning workflow"><button type="button" data-dd-step="define">1 · Define project</button><button type="button" data-dd-step="select">2 · Select areas</button><button type="button" data-dd-step="evidence">3 · Review evidence</button><button type="button" data-dd-step="plan">4 · Plan due diligence</button></nav><p class="planner-privacy">Projects stay in this browser session's memory. Save explicitly with JSON export. No project autosave, account or remote submission.</p>
+  <div id="planner-start" class="planner-start">
+    <button id="planner-create" type="button" class="planner-primary">Create a blank project</button>
+    <button id="planner-load-demos" type="button">Load three fictional examples</button>
+    <p>Examples are illustrative assumptions, not engineering defaults or recommended project designs.</p>
+  </div>
+  <div class="planner-project-switch" id="planner-project-switch" hidden>
+    <label for="planner-scenario">Active project scenario</label>
+    <select id="planner-scenario"></select>
+    <div class="planner-actions">
+      <button id="planner-new" type="button">New blank</button><button id="planner-duplicate" type="button">Duplicate</button><button id="planner-clear" type="button">Clear inputs</button><button id="planner-delete" type="button">Delete</button>
+    </div>
+  </div>
+  <div class="planner-file-actions"><button id="planner-import" type="button">Import project JSON</button><input id="planner-import-file" type="file" accept=".json,application/json" hidden><button id="planner-export" type="button" disabled>Export project JSON</button></div>
+  <p id="planner-status" class="planner-status" role="status" aria-live="polite">Create a project or choose fictional examples to begin.</p>
+  <div id="planner-editor" hidden>
+    <div class="planner-section-nav" role="group" aria-label="Project sections"><button type="button" data-planner-section="identity">Project</button><button type="button" data-planner-section="electrical">Electricity</button><button type="button" data-planner-section="water">Water</button><button type="button" data-planner-section="other">Cooling, fibre &amp; land</button><button type="button" data-planner-section="evidence">Locations &amp; evidence</button></div>
+    <form id="planner-form" novalidate>
+      <details class="planner-section" id="planner-section-identity" open><summary>A. Project identity<span>Name, category and commissioning</span></summary><div id="planner-fields-identity" class="planner-fields"></div></details>
+      <details class="planner-section" id="planner-section-electrical"><summary>B. Electrical requirements<span>Power, annual energy and assumptions</span></summary><p class="planner-help">MW is power; MWh is energy over time. IT design load, peak facility demand, requested connection, contracted utility capacity and generation are separate quantities. Annual PUE does not establish peak power or the connection you need.</p><div id="planner-fields-electrical" class="planner-fields"></div></details>
+      <details class="planner-section" id="planner-section-water"><summary>C. Water requirements<span>Direct demand and WUE scenario</span></summary><p class="planner-help">Annual WUE is on-site litres per kWh of IT electricity. It estimates annual and average daily use under your assumptions; it cannot establish peak daily demand or water availability.</p><div id="planner-fields-water" class="planner-fields"></div></details>
+      <details class="planner-section" id="planner-section-cooling"><summary>D. Cooling requirements<span>Technology and operating conditions</span></summary><p class="planner-help">Cooling category does not supply default PUE or WUE and does not establish environmental suitability.</p><div id="planner-fields-cooling" class="planner-fields"></div></details>
+      <details class="planner-section" id="planner-section-telecom"><summary>E. Telecommunications<span>Carriers, routes and latency</span></summary><div id="planner-fields-telecom" class="planner-fields"></div></details>
+      <details class="planner-section" id="planner-section-land"><summary>F. Land and expansion<span>Area, phases and future power</span></summary><p class="planner-help">A screening cell is a regional analytical unit, not an available land parcel. Cell area does not establish ownership, development rights or purchasable land.</p><div id="planner-fields-land" class="planner-fields"></div><div id="planner-phases"></div><button id="planner-add-phase" type="button">Add development phase</button></details>
+    </form>
+    <section id="planner-validation" class="planner-validation" aria-live="polite" aria-label="Input validation"></section>
+    <section class="planner-calculations" aria-labelledby="planner-calculation-title"><h3 id="planner-calculation-title">Annual resource scenario</h3><p>Calculated from your assumptions. Constant annual-average utilisation, PUE and WUE simplify real operation; these are not performance predictions.</p><div id="planner-calculation-results"></div></section>
+    <details class="planner-section" id="planner-section-evidence" open><summary>Locations &amp; evidence<span>Use the full map or search by cell ID</span></summary><p class="planner-help">Choose two distinct cells in Johor or Negeri Sembilan. The same A/B selections remain available in the original evidence comparison. National facility references provide wider development context.</p><div class="planner-location-grid" id="planner-cell-selectors"></div><div id="dd-evidence-summary" class="dd-management-summary"></div><details id="dd-technical-evidence" class="dd-technical"><summary>Technical requirement–evidence matrix · original detail</summary><div id="planner-evidence"></div></details></details>
+    <section id="dd-register" class="dd-register" aria-labelledby="dd-title">
+  <p class="planner-eyebrow">DUE-DILIGENCE MANAGEMENT · PHASE 1</p>
+  <h3 id="dd-title">Plan the next enquiries</h3>
+  <p>Turn an unresolved evidence question into an owned enquiry. Tasks record follow-up and document review; closing a task never verifies utility capacity, site suitability or approval.</p>
+  <p class="dd-memory-notice">Confidential project inputs, contacts, notes and document references stay in this page's memory. Export deliberately to save; review recipients before sharing. No document uploads, enquiry sending or automatic saving.</p>
+  <p class="dd-lifecycle-note">Each scenario has its own register. Duplicate starts a fresh register. Clear inputs keeps its tasks and highlights changed dependencies. Delete removes that scenario and its register from memory.</p>
+  <div id="dd-dashboard" class="dd-dashboard" aria-live="polite"></div>
+  <details id="dd-suggestions" class="dd-disclosure"><summary>Review suggested enquiries</summary><p>Suggestions describe missing verification. Add only the questions you want to pursue; similar recorded tasks (including archived history) are flagged to avoid duplicates.</p><div id="dd-suggestion-list"></div></details>
+  <details id="dd-manual" class="dd-disclosure"><summary>Create a manual enquiry</summary>
+    <form id="dd-manual-form" class="dd-fields">
+      <label>Scope<select id="dd-manual-scope"><option value="project">Project-wide · no particular cell</option><option value="A">Location A · current selected cell</option><option value="B">Location B · current selected cell</option></select></label>
+      <label>Evidence domain<select id="dd-manual-domain"></select></label>
+      <label class="dd-wide">Task title<input id="dd-manual-title" maxlength="500" required></label>
+      <label class="dd-wide">Information needed<textarea id="dd-manual-needed" maxlength="12000" rows="3" required></textarea></label>
+      <p class="dd-wide planner-help">Physical access, community and environmental enquiries are explicit manual extensions. They do not create new map evidence, scores or regulatory findings.</p>
+      <button type="submit" class="planner-primary">Add manual enquiry</button>
+    </form>
+  </details>
+  <div class="dd-filters" aria-label="Active scenario enquiry filters">
+    <label>Scope<select id="dd-filter-scope"><option value="all">All scopes</option><option value="project">Project-wide</option><option value="A">Location A</option><option value="B">Location B</option></select></label>
+    <label>Domain<select id="dd-filter-domain"><option value="all">All domains</option></select></label>
+    <label>Enquiry status<select id="dd-filter-status"><option value="all">All statuses</option></select></label>
+    <label>Show<select id="dd-filter-view"><option value="outstanding">Outstanding</option><option value="all">All current tasks</option><option value="closed">Closed / cancelled</option><option value="review">Needs review</option><option value="archived">Archived</option></select></label>
+  </div>
+  <p id="dd-status" class="planner-status" role="status" aria-live="polite">Add a reviewed suggestion or create a manual enquiry.</p>
+  <div id="dd-task-list"></div>
+  <section id="dd-task-editor" hidden aria-labelledby="dd-editor-title"></section>
+  <details class="dd-disclosure" id="dd-workspace-files"><summary>Save or import the management workspace</summary><p>Workspace JSON includes project assumptions and all task notes, contacts and document references. Legacy project JSON remains separate and contains no due-diligence tasks. Files are read locally; importing always creates independent new scenarios.</p><p>Fictional test files: <a href="examples/fictional_due_diligence_workspace.json" download>three-scenario workspace</a> · <a href="examples/fictional_due_diligence_cases.json" download>annotated test cases</a>. Import only the workspace envelope; the case catalogue is a reading aid.</p><div class="planner-file-actions"><button id="dd-export-active" type="button">Export active scenario + register</button><button id="dd-export-all" type="button">Export all scenarios + registers</button><button id="dd-import" type="button">Import as new scenarios</button><input id="dd-import-file" type="file" accept=".json,application/json" hidden></div><p class="planner-help">Management workspace limit: 5 MiB, 20 scenarios, 200 tasks per scenario and 20 reference records per task. Check confidentiality before sharing. Reloading or closing the page discards unsaved work.</p></details>
+</section>
+<section id="assessment-panel" class="assessment-panel" aria-labelledby="assessment-title">
+  <p class="planner-eyebrow">ANALYST SCREENING ASSESSMENT · PHASE 2</p>
+  <h3 id="assessment-title">Record the next investigation judgement</h3>
+  <p>Record what you considered and why you propose a next investigation action. The analyst chooses the disposition and writes the reasoning. The software records the information context; it does not endorse the judgement.</p>
+  <p class="assessment-boundary">Advancing means undertaking further technical due diligence. Missing engineering evidence can be the reason for that investigation. No disposition establishes site suitability, utility capacity, flood safety, statutory approval or an investment commitment.</p>
+  <div id="assessment-context"></div>
+  <details class="assessment-disclosure"><summary>Evidence types and limits</summary><ul><li>Public observations and modelled geographical findings retain their original sources and uncertainty.</li><li>Operator requirements are assumptions or statements; they do not establish available supply.</li><li>Due-diligence progress is workflow information. Closed does not mean satisfied.</li><li>Document reviewed by analyst. Independent authentication not established.</li><li>Analyst observations and screening dispositions are self-declared judgements. No specialist verification is automatically established.</li><li>Approximate class C facility references do not establish cell membership; substation proximity is not available connection capacity; modelled flood zero is not verified safety.</li></ul><p>Use the original technical evidence disclosure above for full numerical detail.</p></details>
+  <details class="assessment-disclosure"><summary>Relevant due-diligence context</summary><div id="assessment-task-context"></div></details>
+  <div class="assessment-actions">
+    <label for="assessment-new-scope">New assessment scope<select id="assessment-new-scope"><option value="project">Project-level context</option><option value="A">Location A</option><option value="B">Location B</option><option value="comparison">A/B comparison</option></select></label>
+    <button id="assessment-create" type="button" class="planner-primary">Create blank assessment draft</button>
+  </div>
+  <p id="assessment-status" class="planner-status" role="status" aria-live="polite">Create a draft for the active project. Reasoning fields start blank.</p>
+  <section id="assessment-editor" hidden aria-labelledby="assessment-editor-title"></section>
+  <details class="assessment-disclosure" id="assessment-history" open><summary>Assessment history · active project</summary><label for="assessment-history-view">Show<select id="assessment-history-view"><option value="current">Current records and drafts</option><option value="all">All history</option><option value="archived">Archived / withdrawn</option></select></label><div id="assessment-record-list"></div></details>
+  <details class="assessment-disclosure" id="assessment-files"><summary>Save or import the complete assessment workspace</summary><p><strong>Legacy project-only JSON</strong> saves the project brief only. <strong>Phase 1 management-workspace JSON</strong> saves projects and due-diligence registers. <strong>Full assessment-workspace JSON</strong> also saves drafts, finalised snapshots and revision histories. Use the full assessment export to retain this stage.</p><div class="assessment-actions"><button id="assessment-export-active" type="button">Export active full assessment workspace</button><button id="assessment-export-all" type="button">Export all full assessment workspaces</button><button id="assessment-import" type="button">Import full assessment / earlier workspace</button><input id="assessment-import-file" type="file" accept=".json,application/json" hidden></div><p id="assessment-save-reminder" class="assessment-save-reminder" role="status">No automatic saving. Export deliberately before leaving.</p><p>Files may contain commercial requirements, analyst identities, contacts, notes and document references. Choose recipients deliberately. Imports create independent new scenarios; they do not overwrite current work or authenticate imported history.</p><p>Fictional research examples: <a href="examples/fictional_assessment_workspace.json" download>three-case full workspace</a> · <a href="examples/fictional_assessment_cases.json" download>case catalogue</a>. Import the workspace, not the catalogue. These invented cases are training material, not practitioner findings or recommended locations.</p></details>
+</section>
+<section id="management-report-panel" class="management-report-panel" aria-labelledby="management-report-title">
+  <p class="planner-eyebrow">MANAGEMENT-ORIENTED SCREENING REPORT · V1.0</p>
+  <h3 id="management-report-title">Preliminary Investment Screening Memorandum</h3>
+  <p>Communicate a selected finalised analyst assessment and its as-assessed evidence. The memorandum records a proposed next investigation action; it does not establish site feasibility, utility capacity, statutory approval or an investment commitment.</p>
+  <p class="management-report-boundary">Historical requirements, task statuses and analyst reasoning come from the saved assessment snapshot. Current information, when evaluated, appears separately as <strong>Changes since assessment</strong>. The separate current comparison uses committed in-memory records and excludes unsaved visible form edits.</p>
+  <div class="management-report-controls">
+    <label for="management-report-assessment">Finalised assessment to communicate<select id="management-report-assessment"><option value="">Choose a finalised assessment</option></select></label>
+    <button id="management-report-generate" type="button" class="planner-primary" disabled>Prepare memorandum from selected snapshot</button>
+  </div>
+  <p id="management-report-selection" class="management-report-selection">Finalise an analyst assessment above before preparing a memorandum. Drafts do not produce a final report.</p>
+  <p id="management-report-status" class="planner-status" role="status" aria-live="polite">No memorandum prepared. Choose a finalised assessment deliberately.</p>
+  <div id="management-report-generation" class="management-report-generation" hidden></div>
+  <div class="management-report-actions">
+    <button id="management-report-preview" type="button" disabled>Preview memorandum</button>
+    <button id="management-report-export-html" type="button" disabled>Export print-friendly HTML</button>
+    <button id="management-report-export-json" type="button" disabled>Export structured report JSON</button>
+    <button id="management-report-print" type="button" disabled>Browser Print / Save as PDF</button>
+    <button id="management-report-view-source" type="button" disabled>View assessment source / history</button>
+  </div>
+  <p class="management-report-save-notice"><strong>A report export does not save your editable investigation.</strong> Use full assessment-workspace export above to retain project inputs, registers, drafts and assessment histories. Prepared reports remain read-only copies; regenerate explicitly to include later context. Downloads may contain confidential commercial inputs, contacts and notes.</p>
+  <section id="management-report-preview-holder" class="management-report-preview-holder" hidden aria-label="Read-only memorandum preview"></section>
+</section>
+<details class="planner-section" id="planner-scenario-comparison"><summary>Compare project scenarios<span>Requirements and assumptions, without ranking</span></summary><div id="planner-comparison-results"></div></details>
+    <section class="planner-report-actions"><h3>Project Requirements and Evidence Report</h3><p>Review the current requirements, calculations, selected-cell evidence, development context and unresolved verification needs.</p><button id="planner-preview-report" type="button">Preview report</button><button id="planner-download-report" type="button">Download print-friendly HTML</button><button id="planner-print-report" type="button">Print / save PDF</button><div id="planner-report-preview" hidden></div></section>
+  </div>
+  <details class="planner-section planner-guide"><summary>Quick guide &amp; definitions</summary><ol><li>Create a blank project or load fictional examples.</li><li>Enter known requirements. Leave unknown values blank; descriptive categories impose no resource assumptions.</li><li>Select Location A and B using the map or cell IDs.</li><li>Review descriptive evidence, missing utility capacity and required external verification.</li><li>Compare scenarios, export JSON to save, or download/print your report.</li></ol><p><strong>PUE:</strong> annual facility electricity divided by IT electricity. <strong>WUE:</strong> annual on-site water litres divided by IT electricity in kWh. Average annual assumptions do not determine peak requirements.</p><p>Reported facility development capacity is not current consumption. Nearby substations or roads do not establish deliverable utility service. Water availability, reclaimed-water access, fibre routes and land availability require provider or site-specific evidence.</p></details>
+  <p class="planner-footnote">Research and pre-feasibility information only. No engineering feasibility, investment suitability, statutory approval, legal compliance or best-site recommendation is established. The frozen screening model and synthetic Decision Logic Sandbox policies are unchanged.</p>
+</section>
+<section id="registry-panel" role="tabpanel" aria-labelledby="registry-tab">
+ <p class="registry-eyebrow">FACILITY REGISTRY · V1.1</p>
+ <h2 id="registry-title">Development evidence,<br><span>with its limits visible.</span></h2>
+ <p class="registry-intro">Browse the sourced Malaysian directory alongside the preserved screening evidence. Directory rows can describe campuses, buildings, phases or grouped projects.</p>
+ <div id="registry-metrics" class="registry-metrics"></div>
+ <p id="registry-map-summary" class="registry-warning" role="status"></p>
+ <details class="registry-overview"><summary>Coverage, capacity &amp; evidence completeness</summary><div id="registry-dashboard"></div></details>
+ <form id="registry-filters" class="registry-filters" role="search" aria-label="Search facility directory">
+  <label class="registry-search-label" for="facility-search">Search facility, operator or locality</label>
+  <input id="facility-search" type="search" placeholder="e.g. AirTrunk, Kulai, Cyberjaya" autocomplete="off">
+  <div class="registry-filter-grid">
+   <label for="facility-operator">Operator<select id="facility-operator"><option value="">All operators</option></select></label>
+   <label for="facility-status">Development status<select id="facility-status"><option value="">All statuses</option></select></label>
+   <label for="facility-location">Location evidence<select id="facility-location"><option value="">All location classes</option></select></label>
+   <label for="facility-state">State<select id="facility-state"><option value="">All states</option></select></label>
+  </div>
+  <div class="registry-filter-actions"><label for="facility-unlocated"><input id="facility-unlocated" type="checkbox"> Unlocated register only</label><button id="facility-reset" type="button">Reset filters</button></div>
+ </form>
+ <p id="facility-result-count" class="registry-result-count" aria-live="polite"></p>
+ <div id="facility-details" class="facility-details" hidden tabindex="-1"></div>
+ <div id="facility-results" class="facility-results"></div>
+ <details class="registry-overview"><summary>Publication rules &amp; original sources</summary><div id="registry-sources"></div></details>
+ <p class="registry-footnote">Source records are not a verified national facility count. Capacity announcements are not measured electricity use. Resource estimates held for internal research are excluded from this public interface. No facility evidence changes the frozen screening index.</p>
+</section>
+<div id="preserved-comparison" role="tabpanel" aria-labelledby="comparison-tab" hidden>
+      <div class="panel-heading"><p class="eyebrow">Explore · compare · inspect</p><h2 id="comparison-title">Two locations.<br><span>One evidence view.</span></h2><p>Click a cell to assign it to the active location, or find a cell below.</p></div>
+      <fieldset class="map-target"><legend>Assign map clicks to</legend><label class="target-a"><input type="radio" name="map-slot" value="A" checked> Location A</label><label class="target-b"><input type="radio" name="map-slot" value="B"> Location B</label></fieldset>
+      <div class="selection-grid">
+        <section class="location-selector location-a" aria-labelledby="title-A"><div class="location-topline"><h3 id="title-A"><span class="location-letter letter-a">A</span>Location A</h3><button id="clear-A" class="text-button" type="button">Clear</button></div><label class="sr-only" for="filter-A">Find Location A by cell ID or state</label><input id="filter-A" type="search" placeholder="Find cell ID or state" autocomplete="off" aria-describedby="selection-help"><label class="sr-only" for="select-A">Choose Location A</label><select id="select-A" aria-label="Choose Location A"><option value="">Choose a cell…</option></select><div id="selected-A" class="selection-summary"></div><button id="fit-A" class="fit-button" type="button">Show A on map</button></section>
+        <section class="location-selector location-b" aria-labelledby="title-B"><div class="location-topline"><h3 id="title-B"><span class="location-letter letter-b">B</span>Location B</h3><button id="clear-B" class="text-button" type="button">Clear</button></div><label class="sr-only" for="filter-B">Find Location B by cell ID or state</label><input id="filter-B" type="search" placeholder="Find cell ID or state" autocomplete="off" aria-describedby="selection-help"><label class="sr-only" for="select-B">Choose Location B</label><select id="select-B" aria-label="Choose Location B"><option value="">Choose a cell…</option></select><div id="selected-B" class="selection-summary"></div><button id="fit-B" class="fit-button" type="button">Show B on map</button></section>
+      </div>
+      <div class="selection-footer"><p id="selection-help">Choose distinct cells. Selections are temporary and do not change source data.</p><button id="clear-both" type="button">Clear both</button></div>
+      <p id="selection-status" class="selection-status" role="status" aria-live="polite">Choose two locations to begin.</p>
+      <section class="summary-section" aria-labelledby="summary-title"><h3 id="summary-title">At a glance</h3><div id="summary-content"></div></section>
+      <div class="evidence-sections">
+        <details class="evidence-details"><summary>Recorded indicators &amp; score scenarios<span>Frozen v1.1 values</span></summary><div class="detail-body"><p class="section-description">Existing experimental weights and transforms are preserved. Differences use full-precision records; displayed rounded values may subtract differently.</p><div id="comparison-content" class="table-scroll" tabindex="0" role="region" aria-label="Full indicator comparison, scroll horizontally if needed"></div><div id="difference-content" class="difference-content"></div></div></details>
+        <details class="evidence-details"><summary>Flood-data support<span>Four separate Phase 2A products</span></summary><div class="detail-body"><p class="section-description">Coverage describes available source support, not hazard severity. Full support does not establish model accuracy or flood safety. Modelled zero and unknown NoData remain distinct.</p><section><h3 class="slot-heading">Location A</h3><div id="flood-A"></div></section><section><h3 class="slot-heading">Location B</h3><div id="flood-B"></div></section></div></details>
+        <details class="evidence-details" id="modelled-exposure"><summary>Modelled flood exposure &amp; bounds<span>Validated Phase 2B summaries</span></summary><div class="detail-body"><p class="section-description"><strong>Historical global-model summaries, not parcel-level flood-safety findings.</strong> Valid-support means and percentiles include modelled zeros. Positive-only measures have a different denominator. Unknown support remains unknown.</p><p class="section-description">Full-cell bounds describe assumptions, not estimates or confidence intervals. No finite upper depth cap is invented. The strict depth &gt; 0 m diagnostic repeats the positive category; it is not a regulatory threshold. Scroll full tables horizontally if needed.</p><div id="exposure-content"></div></div></details>
+        <details class="evidence-details"><summary>Evidence quality &amp; limitations<span>Known, proxy and unavailable information</span></summary><div class="detail-body"><section><h3 class="slot-heading">Location A</h3><div id="evidence-A"></div></section><section><h3 class="slot-heading">Location B</h3><div id="evidence-B"></div></section></div></details>
+        <details class="evidence-details" id="verification"><summary>Authoritative verification needed<span>Requirements, not confirmed deficiencies</span></summary><div id="checklist-content" class="detail-body"></div></details>
+        <details class="evidence-details"><summary>Sources, dates &amp; provenance<span>Mixed reference periods · local identity</span></summary><div class="detail-body"><p id="temporal-note" class="section-description"></p><div id="sources-content"></div><section class="geography-provenance"><h3>Geographical display layers</h3><div id="geography-sources"></div><p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>. Online tiles provide geographical context; mapped infrastructure is a separate preserved snapshot.</p></section></div></details>
+      </div>
+      <p class="panel-footnote">S.I.T.E. Malaysia · Unified Explorer v4<br>No automatic shortlist, feasibility or approval decision. This interface does not run the Decision Logic Sandbox.</p>
+</div>    </aside>
+  </main>
+  <noscript><p class="noscript-note">JavaScript is needed for the map and comparison. All analytical data and vector layers are embedded; the optional online basemap requires an internet connection and an HTTP-served page.</p></noscript>
+  <!--SITE_BLOCK_008-->
+  <!--SITE_BLOCK_009-->
+  <!--SITE_BLOCK_010-->
+  <!--SITE_BLOCK_011-->
+<!--SITE_BLOCK_012--><!--SITE_BLOCK_013--><!--SITE_BLOCK_014--><!--SITE_BLOCK_015--><!--SITE_BLOCK_016--><!--SITE_BLOCK_017--><!--SITE_BLOCK_018--><!--SITE_BLOCK_019--><!--SITE_BLOCK_020--><!--SITE_BLOCK_021--><!--SITE_BLOCK_022--><!--SITE_BLOCK_023--><!--SITE_BLOCK_024--><!--SITE_BLOCK_025--><!--SITE_BLOCK_026--><!--SITE_BLOCK_027--><!--SITE_BLOCK_028--><!--SITE_BLOCK_029--><!--SITE_BLOCK_030--><!--SITE_BLOCK_031--><!--SITE_BLOCK_032--></body>
+</html>

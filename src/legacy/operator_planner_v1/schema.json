@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://site-malaysia.invalid/schemas/operator-project-v1.json",
+  "title": "S.I.T.E. Malaysia Operator Project Brief v1",
+  "description": "Local operator inputs and illustrative assumptions. Nullable numerical values mean unknown. This contract establishes no utility serviceability, land availability or engineering acceptance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "fictional",
+    "identity",
+    "electrical",
+    "water",
+    "cooling",
+    "telecom",
+    "land",
+    "selected_cells"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "site.operator.project.v1"
+      ]
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "fictional": {
+      "type": "boolean"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "category",
+        "development_type",
+        "commissioning_year",
+        "preferred_state",
+        "description"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "unspecified",
+            "hyperscale",
+            "colocation",
+            "enterprise_private",
+            "edge",
+            "ai_hpc",
+            "other"
+          ]
+        },
+        "development_type": {
+          "type": "string",
+          "enum": [
+            "unspecified",
+            "new_development",
+            "expansion"
+          ]
+        },
+        "commissioning_year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "preferred_state": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    },
+    "electrical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "it_design_load_mw",
+        "peak_facility_demand_mw",
+        "requested_grid_connection_mw",
+        "contracted_utility_capacity_mw",
+        "redundancy_preference",
+        "preferred_connection_voltage_kv",
+        "annual_average_utilisation_pct",
+        "annual_pue",
+        "onsite_renewable_capacity_mw",
+        "onsite_renewable_annual_mwh",
+        "backup_generation_capacity_mw"
+      ],
+      "properties": {
+        "it_design_load_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW"
+        },
+        "peak_facility_demand_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW"
+        },
+        "requested_grid_connection_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW"
+        },
+        "contracted_utility_capacity_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW"
+        },
+        "redundancy_preference": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "preferred_connection_voltage_kv": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "kV"
+        },
+        "annual_average_utilisation_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "x-unit": "%"
+        },
+        "annual_pue": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1,
+          "x-unit": "ratio"
+        },
+        "onsite_renewable_capacity_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW nameplate"
+        },
+        "onsite_renewable_annual_mwh": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MWh/year"
+        },
+        "backup_generation_capacity_mw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "MW emergency nameplate"
+        }
+      }
+    },
+    "water": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "average_daily_demand_m3",
+        "peak_daily_supply_m3",
+        "annual_wue_l_per_kwh",
+        "preferred_sources",
+        "minimum_reclaimed_share_pct",
+        "cooling_water_quality",
+        "supply_redundancy"
+      ],
+      "properties": {
+        "average_daily_demand_m3": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "m³/day"
+        },
+        "peak_daily_supply_m3": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "m³/day"
+        },
+        "annual_wue_l_per_kwh": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "L/kWh IT electricity"
+        },
+        "preferred_sources": {
+          "type": "array",
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "potable_utility",
+              "reclaimed",
+              "onsite_treated",
+              "mixed",
+              "undecided"
+            ]
+          }
+        },
+        "minimum_reclaimed_share_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "x-unit": "%"
+        },
+        "cooling_water_quality": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "supply_redundancy": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "cooling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system_type",
+        "operating_conditions",
+        "redundancy_requirements",
+        "efficiency_assumptions"
+      ],
+      "properties": {
+        "system_type": {
+          "type": "string",
+          "enum": [
+            "undecided",
+            "air",
+            "evaporative",
+            "liquid",
+            "hybrid"
+          ]
+        },
+        "operating_conditions": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "redundancy_requirements": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "efficiency_assumptions": {
+          "type": "string",
+          "maxLength": 1000
+        }
+      }
+    },
+    "telecom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minimum_carrier_count",
+        "route_diversity_requirements",
+        "latency_requirement_ms",
+        "redundancy_preference"
+      ],
+      "properties": {
+        "minimum_carrier_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "route_diversity_requirements": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "latency_requirement_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "ms"
+        },
+        "redundancy_preference": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "land": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_area_ha",
+        "expansion_area_ha",
+        "phase_count",
+        "phases"
+      ],
+      "properties": {
+        "required_area_ha": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "ha"
+        },
+        "expansion_area_ha": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "x-unit": "ha"
+        },
+        "phase_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "phases": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "future_power_demand_mw",
+              "commissioning_year"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "maxLength": 160
+              },
+              "future_power_demand_mw": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "x-unit": "MW, phase requirement; not aggregated with campus demand"
+              },
+              "commissioning_year": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 9999
+              }
+            }
+          }
+        }
+      }
+    },
+    "selected_cells": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "A",
+        "B"
+      ],
+      "properties": {
+        "A": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80,
+          "pattern": "^JNS-[0-9]{5}$"
+        },
+        "B": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80,
+          "pattern": "^JNS-[0-9]{5}$"
+        }
+      }
+    }
+  }
+}

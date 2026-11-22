@@ -1,0 +1,204 @@
+{
+  "schema_version": "site.management.workspace.v1",
+  "workspace_id": "fictional-management-workspace",
+  "active_project_id": "fictional-colocation",
+  "projects": [
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "fictional-colocation",
+        "fictional": true,
+        "identity": {
+          "name": "Fictional medium colocation scenario",
+          "category": "colocation",
+          "development_type": "new_development",
+          "commissioning_year": 2029,
+          "preferred_state": "",
+          "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design. Fictional due-diligence case; provider responses and references are invented training text, not verified evidence or a site recommendation."
+        },
+        "electrical": {
+          "it_design_load_mw": 20,
+          "peak_facility_demand_mw": 35,
+          "requested_grid_connection_mw": 40,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 65,
+          "annual_pue": 1.4,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "water": {
+          "average_daily_demand_m3": 350,
+          "peak_daily_supply_m3": 700,
+          "annual_wue_l_per_kwh": 1.0,
+          "preferred_sources": [
+            "undecided"
+          ],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "cooling": {
+          "system_type": "hybrid",
+          "operating_conditions": "Not specified in this fictional example",
+          "redundancy_requirements": "To be developed with an engineering team",
+          "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+        },
+        "telecom": {
+          "minimum_carrier_count": 2,
+          "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "land": {
+          "required_area_ha": 12,
+          "expansion_area_ha": 8,
+          "phase_count": 1,
+          "phases": [
+            {
+              "name": "Fictional initial phase",
+              "future_power_demand_mw": 40,
+              "commissioning_year": 2029
+            }
+          ]
+        },
+        "selected_cells": {
+          "A": "JNS-01113",
+          "B": "JNS-00614"
+        }
+      },
+      "register": {
+        "schema_version": "site.due_diligence.register.v1",
+        "project_id": "fictional-colocation",
+        "tasks": [
+          {
+            "schema_version": "site.due_diligence.task.v1",
+            "task_id": "fictional-enquiry-2",
+            "project_id": "fictional-colocation",
+            "scenario_reference": "Fictional medium colocation scenario",
+            "origin": "suggested",
+            "scope": "A",
+            "linked_cell_id": "JNS-01113",
+            "domain": "water",
+            "requirement_key": "operator.v1/water",
+            "title": "Fictional case 2: obtain deliverable water and reclaimed-service evidence",
+            "information_needed": "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share.",
+            "reason": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+            "available_evidence_summary": "Flood evidence describes historical modelled hazard/support, not water-network supply.\nNo verified deliverable supply or reclaimed-water network dataset is supplied.",
+            "unresolved_fact": "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share.",
+            "suggested_role": "Water/reclamation provider and water engineer",
+            "dependency_snapshot": {
+              "requirements": {
+                "identity": {
+                  "category": "colocation",
+                  "development_type": "new_development",
+                  "commissioning_year": 2029
+                },
+                "electrical": {
+                  "it_design_load_mw": 20,
+                  "peak_facility_demand_mw": 35,
+                  "requested_grid_connection_mw": 40,
+                  "contracted_utility_capacity_mw": null,
+                  "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+                  "preferred_connection_voltage_kv": null,
+                  "annual_average_utilisation_pct": 65,
+                  "annual_pue": 1.4,
+                  "onsite_renewable_capacity_mw": null,
+                  "onsite_renewable_annual_mwh": null,
+                  "backup_generation_capacity_mw": null
+                },
+                "water": {
+                  "average_daily_demand_m3": 350,
+                  "peak_daily_supply_m3": 700,
+                  "annual_wue_l_per_kwh": 1.0,
+                  "preferred_sources": [
+                    "undecided"
+                  ],
+                  "minimum_reclaimed_share_pct": null,
+                  "cooling_water_quality": "",
+                  "supply_redundancy": ""
+                },
+                "cooling": {
+                  "system_type": "hybrid",
+                  "operating_conditions": "Not specified in this fictional example",
+                  "redundancy_requirements": "To be developed with an engineering team",
+                  "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+                },
+                "telecom": null,
+                "land": {
+                  "required_area_ha": 12,
+                  "expansion_area_ha": 8,
+                  "phase_count": 1,
+                  "phases": [
+                    {
+                      "name": "Fictional initial phase",
+                      "future_power_demand_mw": 40,
+                      "commissioning_year": 2029
+                    }
+                  ]
+                },
+                "preferred_state": null
+              },
+              "cell": {
+                "scope": "A",
+                "selected_cell_id": "JNS-01113",
+                "state": "Johor"
+              },
+              "sources": {
+                "grid_sha256": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+                "grid_version": "v1.1-7abe2c41fdddedb7",
+                "phase2b_run_id": null,
+                "context_json": "{\"boundaries\":{\"file\":\"data_cache/states_adm1.geojson\",\"file_sha256\":\"de8b44337315de60019951d76744765ebdd5efc9c5823e0933b4dc15a0ed20d4\",\"provider_reference\":\"https://www.geoboundaries.org/\",\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson\"}}",
+                "products": []
+              },
+              "evidence": {
+                "requirement_key": "operator.v1/water",
+                "row_status": "missing_evidence",
+                "requirement_value_json": "{\"annual_wue_l_per_kwh\":1,\"average_daily_demand_m3\":350,\"cooling_water_quality\":\"\",\"minimum_reclaimed_share_pct\":null,\"peak_daily_supply_m3\":700,\"preferred_sources\":[\"undecided\"],\"supply_redundancy\":\"\"}",
+                "evidence_json": "{\"row\":[\"Flood evidence describes historical modelled hazard/support, not water-network supply.\",\"No verified deliverable supply or reclaimed-water network dataset is supplied.\"]}",
+                "finding": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+                "verification": [
+                  "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share."
+                ],
+                "source_product_id": null
+              }
+            },
+            "responsible_organisation": "Fictional water verification team (training only)",
+            "assigned_contact": "",
+            "enquiry_status": "under_review",
+            "evidence_status": "received_unvalidated",
+            "request_date": "2026-11-01",
+            "follow_up_date": "2026-11-21",
+            "response_date": "2026-11-10",
+            "analyst_notes": "Invented response received for testing. No real provider has been contacted.",
+            "evidence_review_notes": "The fictional reference has not been authenticated and does not establish deliverable supply.",
+            "not_applicable_reason": "",
+            "manual_review_reason": "",
+            "evidence_references": [
+              {
+                "reference_id": "fictional-water-reference",
+                "title": "FICTIONAL water enquiry response — no actual document",
+                "provider": "Fictional training provider",
+                "reference_date": "2026-11-10",
+                "source_url_or_local_reference": "fictional-water-response-training.txt",
+                "document_reviewed": false,
+                "limitations": "Invented metadata only. No document exists or has been uploaded; no water capacity is established.",
+                "authority": "",
+                "instrument_identifier": "",
+                "jurisdiction": "",
+                "applicability_enquiry": ""
+              }
+            ],
+            "priority": "none",
+            "archived": false,
+            "created_at": "2026-11-14T00:00:00Z",
+            "updated_at": "2026-11-14T00:00:00Z",
+            "review_history": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "site.product.preservation-result.v1",
+  "checked_files": 1305,
+  "changed": [],
+  "missing": [],
+  "git_head_unchanged": true,
+  "git_status_unchanged": false,
+  "git_status_baseline_preserved": true,
+  "new_git_status_entries": [
+    "?? OPEN_PRODUCT_WORKSPACE.md"
+  ],
+  "passed": true
+}

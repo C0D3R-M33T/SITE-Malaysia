@@ -1,0 +1,870 @@
+{
+  "schema_version": "site.product.source-catalogue.v1",
+  "note": "Exact metadata projection of frozen public payloads. No new provider verification or live acquisition was performed.",
+  "evidence": {
+    "baseline": {
+      "generated_at_utc": "2026-10-25T10:21:19+00:00",
+      "model_version": "1.1",
+      "osm_snapshot_utc": "2026-10-25T09:03:36Z",
+      "population_year": 2020,
+      "weights": {
+        "baseline": {
+          "population": 0.35,
+          "power": 0.4,
+          "road": 0.25
+        },
+        "population_priority": {
+          "population": 0.55,
+          "power": 0.25,
+          "road": 0.2
+        },
+        "power_priority": {
+          "population": 0.2,
+          "power": 0.6,
+          "road": 0.2
+        },
+        "road_priority": {
+          "population": 0.2,
+          "power": 0.25,
+          "road": 0.55
+        }
+      }
+    },
+    "inputs": {
+      "Datasets/inuncoast_historical_nosub_hist_rp0050_0.tif": "80af82ac7d65fff552be9e7ddec3f8e6e3006d959ae94dbcb438b4d33c80ae16",
+      "Datasets/inuncoast_historical_nosub_hist_rp0100_0.tif": "03886accac54b4a6f7ebaff05e657aea115f05714d2376029edc3629ac871cb1",
+      "Datasets/inunriver_historical_000000000WATCH_1980_rp00050.tif": "3cfd0099b3c0b59c418e8854cedf0a701fc4f516eb232e5252ad8513729e2fb2",
+      "Datasets/inunriver_historical_000000000WATCH_1980_rp00100.tif": "a63c94a3c7787f937d923e93465571c53cc4b2765678336c3ece78a491f2a5d7",
+      "config/phase2_sources.json": "702976bb1871fbdfb4a801781086c75ae515b0171ea5f08eb1c71771c6037f4b",
+      "config/phase2b_v1.json": "a1a71f8078501bc20709bab2701cdb0da112158998e8bfa4a09b590029aaac03",
+      "data_cache/geoBoundaries_metadata.json": "53693f901a1425d82d5dca66e50fc1541dcb6d30bb88fe02ba4409bed01e318c",
+      "docs/PHASE2B_V1_INTEGRATION_PLAN.md": "855b6d58af12c5eb61814cfa94a45da933cbff07dcfaed32736133902ebea4f6",
+      "docs/PHASE2B_V1_METHODOLOGY.md": "6b85468e7c64e5932337e1baefda85acc35d0f8381d5ff9c91ba88c73b54e7e2",
+      "outputs/phase2/cell_coverage.csv": "0205871378099a5776d12f0061d9e56b2c3ad94c15f86b4b371614cd59dba0d8",
+      "outputs/phase2/coverage_schema.json": "a497fd3268fc00f18dd0fc238a5a808622291d0d51b1a59baee4832d82f4e200",
+      "outputs/phase2/grid_reference.json": "f13fb4ef9ae89326045f3f1d31311c42814beb8d028be58225885c3da1793d9f",
+      "outputs/phase2/preprocessed/coastal_rp100.tif": "48dd1a3fa4df3a0f1c4e7319a0202752cde9651c3c5267ee1c799477e112be98",
+      "outputs/phase2/preprocessed/coastal_rp100_footprint_mask.tif": "dd90188a455d8eb5b3a66b79590bc654333e3e1eb49bfeb4ba0a4ad86db688cd",
+      "outputs/phase2/preprocessed/coastal_rp100_pilot_domain_mask.tif": "036e7c51338b6c14cc1be2358e4d21b4ad33392518edff1656d189e275fafc7c",
+      "outputs/phase2/preprocessed/coastal_rp100_support_classes.tif": "0c2144ea12d15926292aa67bc6539ca6852ca5cf18626229c2bfd816ed3abefa",
+      "outputs/phase2/preprocessed/coastal_rp100_valid_mask.tif": "acbf45e7ad4839712a8aea9c4a31e471bbba977d28a5772e744f3dc1812e1bf5",
+      "outputs/phase2/preprocessed/coastal_rp50.tif": "540546633efc838e7469d8f70ed11e8b53e9ee93e27298af2f33aac806521910",
+      "outputs/phase2/preprocessed/coastal_rp50_footprint_mask.tif": "1bdedbd94307cbbf05f9ed890c303e330df5190b1a5b44637657ed3aad7234d3",
+      "outputs/phase2/preprocessed/coastal_rp50_pilot_domain_mask.tif": "88ae7f07c947aa7f924ee922156de17d72fea4e47c5501b10e4e1850a87115b7",
+      "outputs/phase2/preprocessed/coastal_rp50_support_classes.tif": "4b631d85ae8f34bc2bbef0306b7c74c8f4da3e7aba6f4c44fb259abd533502e3",
+      "outputs/phase2/preprocessed/coastal_rp50_valid_mask.tif": "b3744aa73984f2f8afee3d93f3d1b4f570d652d772804e4021d9ba9424ad0b18",
+      "outputs/phase2/preprocessed/riverine_rp100.tif": "7c4585009b21960f753652f125be0a7d64b9a59308534d603a3185c5a10d6db2",
+      "outputs/phase2/preprocessed/riverine_rp100_footprint_mask.tif": "a49fde59042f0065d6971f37a14f330dd013a6583767cee496aff4354ceb4989",
+      "outputs/phase2/preprocessed/riverine_rp100_pilot_domain_mask.tif": "4d7a9933451c5bd17810d6f147823c235b7fb17ef4ef1dc27a08a0f0988962a6",
+      "outputs/phase2/preprocessed/riverine_rp100_support_classes.tif": "a8f098eea6042c97894ee5425c9b781ace9ff632dc8842829384faf693f6772d",
+      "outputs/phase2/preprocessed/riverine_rp100_valid_mask.tif": "edfcded33d38b086169c2baae080a8e9cce401c85262291608347c11ebd2d4d5",
+      "outputs/phase2/preprocessed/riverine_rp50.tif": "588638259d79baee23a10f271d21394ead32576ddd5b941b235b4a0beee9c29a",
+      "outputs/phase2/preprocessed/riverine_rp50_footprint_mask.tif": "7d9b71f316aedb8afc408b037c300c3a55d324142c39a1259fc29da9e5602a69",
+      "outputs/phase2/preprocessed/riverine_rp50_pilot_domain_mask.tif": "4eb08a4ab84b341aeeae75ed10dedaf61afa59d3a5450a0e666a40326665a926",
+      "outputs/phase2/preprocessed/riverine_rp50_support_classes.tif": "e70e7fc257fa46d5cd3c715b840d06f3f596d47525f86dd650c716ce0abce5cf",
+      "outputs/phase2/preprocessed/riverine_rp50_valid_mask.tif": "e711d8dcdaae2453a570e3878141026940846cb41e619d73e1b0d2e34c68dd53",
+      "outputs/phase2/processing_manifest.json": "d5ed254d9701bed45a133562b1fef0b7b6505d5b519ee767bac5b5b712c5fa84",
+      "outputs/phase2/reference/cells_reference.gpkg": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+      "outputs/phase2/source_registry.json": "e010c06ca7d5958681953a9a7859aa46237293dc84ff2a6380692bc7484d38a6",
+      "outputs/phase2/validation_report.json": "96b557cef63f3fc93b9078bebca118bb751c9b50bf4b2e265baa19d8f0f4f90f",
+      "outputs/phase2b_v1/QA_REPORT.md": "fb65be3835bf6d233b8a830686e82e4d3f9116d937964d1ea50620b4946cd4bc",
+      "outputs/phase2b_v1/complete_table_validation.json": "176d3c984f97df2edec90b19f758101674794eadb4b9d8dadf5267614ff432e2",
+      "outputs/phase2b_v1/git_status_after.txt": "4db0c4b1212933554ae61b1cf520c7f496c01ee3c9a681498618ea3547c7cbdf",
+      "outputs/phase2b_v1/independent_validation.json": "bc1beeaae8a915575c1726a9bfc7fa240bb800a531b3387a9b8c228b8b90a8a1",
+      "outputs/phase2b_v1/javascript_evidence_v1.log": "2c4289cdd5c9eb6f456386941b644b7ec5615c98c901d9c15b997a01c3363ae2",
+      "outputs/phase2b_v1/javascript_evidence_v2.log": "4f87162ea435c37248e433dd7af9f1d55b67c49f69075f087b3c01d0de0584a6",
+      "outputs/phase2b_v1/new_tests.log": "0da45451a1b0cc6ec4d26c5b2f2d542b93e307c693aefc973bf6af48c35bd99d",
+      "outputs/phase2b_v1/preservation_before.json": "caa78f66abd75d960e2d397e181e78703d3dd4185d131d6b42b72cb614059b3a",
+      "outputs/phase2b_v1/preservation_verification.json": "3a3c1ea02f7bd49da8ae1b95816026c91ff1e39adf3e5755e07c40f4d96df55a",
+      "outputs/phase2b_v1/qa_manifest.json": "856d94d5e3c4374d15529060b6ccd844b8a79fd671f3974cd7daa8b3fd7b0e30",
+      "outputs/phase2b_v1/qa_status.json": "9f32a182bec1f7323e17183e49bd01b0a11e31528fc92760a7ad2cfc1e5a59e9",
+      "outputs/phase2b_v1/reproducibility_report.json": "109125d9ca0e77ce7c464c56551dc9ba0017011db2af584ab4909dff4d4bdfb6",
+      "outputs/phase2b_v1/results/cell_flood_exposure.csv": "29ec2bd489f21415ea42e8eab52ca50464075c798a6e88678915022f6805bac0",
+      "outputs/phase2b_v1/results/cell_threshold_exceedance.csv": "3771a991809793125a7985491925e719b23a3ab3a4f6badb85e80a8a38c02396",
+      "outputs/phase2b_v1/results/environment.json": "e39695541c14f36ea61406b558961b6330f1f99c7da40e037fb148b550939505",
+      "outputs/phase2b_v1/results/output_schema.json": "c892c326c170eb393c858940959a16b704e067c60ebd08a8eda7e08964b8e15a",
+      "outputs/phase2b_v1/results/processing_manifest.json": "07bc32fa849a22b9d480491ffa1e74bddaa8ae4435e33df245a776904508bc05",
+      "outputs/phase2b_v1/results/processing_validation.json": "b34d0e46bc31bdd79cc3901bca7545b971d83f063ece7db491c4b975c44781f6",
+      "outputs/phase2b_v1/results/source_metadata.json": "561d4628d2f1dee42e6a13a7119dbd0f5e56bbc1529216ae0ded45763c1b22a6",
+      "outputs/phase2b_v1/test_report.json": "72bf7f523df8adfef2d4304ce3910725796a442a9e69b94f96ee9578fd6e6f6f",
+      "outputs/phase2b_v1/tests.log": "2f9ee9216bef7fa426bf2e9155f05a31d3cd9a167e9cfde5f97e7b752223f990",
+      "outputs/phase2b_v1/tests_phase2.log": "91099c328bb7c8fa9e5ae1ad88f535934d8019670a997d1b520d1266a94f08f9",
+      "outputs/phase2b_v1/tests_phase2b_v1.log": "d869438a6be4f0875dbaf6fd3d15a1fd86aea14f37d19bae9d4a5b9cfb40302c",
+      "outputs/phase2b_v1/tests_scientific_audit_v1.log": "ed8dc48cd094ca8c0776ae67c2f7c0e0c622d89f6ea5c46f9a27159635dc419f",
+      "outputs/phase2b_v1/tests_site_evidence.log": "2ed9c2743c5780c1deb898fad1ca22b182fecaf519e6d9b8449a94eb00b7ce3e",
+      "outputs/quality_report.json": "36cd11de22141539abda250af8e939b897351db6e33e9af8346f520f430135e3",
+      "outputs/screening_cells.geojson": "dfa7d8020c57626a273ff77bf438df8fba26a2c782902c6654c2f84b13b4ab84",
+      "outputs/screening_cells.gpkg": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+      "phase2/raster_support.py": "01dafe6e389cd223ce9788ab7c567024915d4f89332c07204af11e9033566422",
+      "phase2/source_registry.py": "bd45e8188478644ecdd2981f9775ad9b46ffe959ed46d9403e3f86edeae7ad5b",
+      "phase2b_v1/README.md": "89134475671ce59e13e79218839342a2a5318e0c943cf59520e5e9290d0db1ac",
+      "phase2b_v1/__init__.py": "7e1dbfe31df0ee563e916f13163cdeefca5d420dd209e0c22fe5e4c71213ca1d",
+      "phase2b_v1/contracts.py": "76e492eaef0c3f3e3a790527bc8933f2d3feaa249eb4e62dcfc883ac39667b6b",
+      "phase2b_v1/pipeline.py": "5192cc2932fa30f9e10643198519215ec0a3124358c0bef8fdc65344115ec796",
+      "phase2b_v1/preservation.py": "78d0f2ff3c8b4051a660ce946769b839cedd8e4f692a599a473619390e74c10b",
+      "phase2b_v1/qa.py": "ebf6937fa716140aa49a60e3a4a725c0faf85b228d40fbccc250ba32aff5db90",
+      "phase2b_v1/statistics.py": "38704a1c438cd93c377a6fa1e3949c3f1125ef73a58c0c86e64b6524d06265b3",
+      "phase2b_v1/validation.py": "acf7688b8bab54cd54ffadde938990f43fc2c35d6ac94918341567452af4b2c2",
+      "scripts/build_phase2b_v1.py": "1b212665129c1052439e562d332af2d411e77428a128683e24989699ff213a13",
+      "scripts/validate_phase2b_v1.py": "f147c73c5849944740464e4ed8fed7ab723637b4d1f00b3c084cfd5022e606b2",
+      "tests_phase2b_v1/test_contracts.py": "5a62ed24239323e1ce6add583888aab878d276347102d8eb63ecafe5bb1c1432",
+      "tests_phase2b_v1/test_geometry.py": "df7b93c7768a7df06dea66cc4993079eac1b15512f52b6de29532f398630c57a",
+      "tests_phase2b_v1/test_preservation.py": "4a63d9d3300675c76b29644c1720d62342d9c366d873aa66b9fbf999e3e341b1",
+      "tests_phase2b_v1/test_publication.py": "09a438c18a92d7eb7661591721f4d1cbe9921846724ca3d98e693b17db857312",
+      "tests_phase2b_v1/test_statistics.py": "3e857f0c7958945ccab1a5a65c176058ae7e9b4e5a9e5374153a9194fc319347",
+      "tests_phase2b_v1/test_validation.py": "cefb102db5617a7275f605c9e912c3a55e959e9b0b5fdb283e4fe1969d59d5f0"
+    },
+    "sources": {
+      "boundaries": {
+        "file": "data_cache/states_adm1.geojson",
+        "file_sha256": "de8b44337315de60019951d76744765ebdd5efc9c5823e0933b4dc15a0ed20d4",
+        "provider_reference": "https://www.geoboundaries.org/",
+        "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson"
+      },
+      "boundary_metadata": {
+        "Continent": "Asia",
+        "UNSDG-region": "Eastern and South-Eastern Asia",
+        "UNSDG-subregion": "South-Eastern Asia",
+        "admUnitCount": "16",
+        "boundaryCanonical": "Unknown",
+        "boundaryID": "MYS-ADM1-15666254",
+        "boundaryISO": "MYS",
+        "boundaryLicense": "Open Data Commons Open Database License 1.0",
+        "boundaryName": "Malaysia",
+        "boundarySource": "OpenStreetMap, Wambacher",
+        "boundarySourceURL": "wambachers-osm.website/boundaries/",
+        "boundaryType": "ADM1",
+        "boundaryYearRepresented": "2017",
+        "buildDate": "Dec 12, 2023",
+        "gjDownloadURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson",
+        "imagePreview": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1-PREVIEW.png",
+        "licenseDetail": "Open Data Commons Open Database License 1.0",
+        "licenseSource": "www.openstreetmap.org/copyright",
+        "maxAreaSqKM": "123769.30669347847",
+        "maxPerimeterLengthKM": "3914.111274653085",
+        "maxVertices": "30921",
+        "meanAreaSqKM": "20603.33696311561",
+        "meanPerimeterLengthKM": "1000.6903319337096",
+        "meanVertices": "6126.0",
+        "minAreaSqKM": "48.583174352871495",
+        "minPerimeterLengthKM": "42.91609585624799",
+        "minVertices": "124",
+        "simplifiedGeometryGeoJSON": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1_simplified.geojson",
+        "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+        "staticDownloadLink": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1-all.zip",
+        "tjDownloadURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.topojson",
+        "worldBankIncomeGroup": "Upper-middle-income Countries"
+      },
+      "dataset_source_licenses": {
+        "OSM": "ODbL 1.0",
+        "WorldPop": "check exact release; generally CC BY 4.0 or ODbL derivatives",
+        "geoBoundaries": "check per-country API metadata for licensing details"
+      },
+      "population": {
+        "file": "data_cache/mys_ppp_2020_1km_Aggregated.tif",
+        "file_sha256": "5e4f625081490fe6f9b76fbae90409d0ecd36c8f07d8c1260affcf1d9055264d",
+        "provider_reference": "https://hub.worldpop.org/geodata/summary?id=32359",
+        "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km/2020/MYS/mys_ppp_2020_1km_Aggregated.tif"
+      },
+      "power_and_roads": {
+        "file": "data_cache/osm_pilot.json",
+        "file_sha256": "42471e39d9832235e7d64b92cb69e63af0378107dda5085ca26358b294a3d497",
+        "provider_reference": "https://www.openstreetmap.org/about",
+        "url": "https://overpass.private.coffee/api/interpreter"
+      }
+    },
+    "products": [
+      {
+        "annual_exceedance_probability": 0.02,
+        "area_or_point": "Area",
+        "audit_evidence": {
+          "audited_path": "Datasets/inunriver_historical_000000000WATCH_1980_rp00050.tif",
+          "audited_sha256": "3cfd0099b3c0b59c418e8854cedf0a701fc4f516eb232e5252ad8513729e2fb2",
+          "narrative_reports": [
+            "outputs/phase2_audit/raster_findings.md",
+            "outputs/phase2_audit/phase2_integration_plan.md"
+          ],
+          "reference_sections": [
+            "raster_validation.rasters",
+            "document_validation.wri_flood_metadata_review"
+          ],
+          "report": "outputs/phase2_audit/dataset_quality_report.json",
+          "review_date": "2026-10-30"
+        },
+        "band_description": null,
+        "band_units_in_file": null,
+        "bounds": [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ],
+        "count": 1,
+        "crs": "EPSG:4326",
+        "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "depth_units": "m",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "expected_raster": {
+          "bounds": [
+            -180.0,
+            -90.0,
+            180.0,
+            90.0
+          ],
+          "count": 1,
+          "crs": "EPSG:4326",
+          "dtype": "float32",
+          "height": 21600,
+          "nodata": -9999.0,
+          "offset": 0.0,
+          "pixel_resolution": [
+            0.008333333333333333,
+            0.008333333333333333
+          ],
+          "scale": 1.0,
+          "transform": [
+            0.008333333333333333,
+            0.0,
+            -180.0,
+            0.0,
+            -0.008333333333333333,
+            90.0
+          ],
+          "width": 43200
+        },
+        "expected_sha256": "3cfd0099b3c0b59c418e8854cedf0a701fc4f516eb232e5252ad8513729e2fb2",
+        "flood_type": "riverine",
+        "height": 21600,
+        "integrity_verification": "matches manifest SHA-256 and audited raster header",
+        "label": "Riverine RP50",
+        "licence": {
+          "attribution": "World Resources Institute, Aqueduct Floods Hazard Maps v2.0; Ward et al. (2020), Aqueduct Floods Methodology",
+          "basis": "WRI Aqueduct official policy, recorded by completed audit",
+          "name": "Creative Commons Attribution 4.0 International",
+          "reviewed_date": "2026-10-30"
+        },
+        "limitations": [
+          "Global model for preliminary screening, not verified site flood exposure or statutory hazard mapping.",
+          "Flood protection is omitted in hazard simulations.",
+          "Riverine/coastal interactions are not modelled; do not add depths or infer compound-flood effects.",
+          "NoData is unknown/unmodelled; valid zero is not proof of flood safety.",
+          "Thirty-arcsecond angular pixels are roughly kilometre-scale and have variable metric area.",
+          "Return period is a probability interpretation, not an event calendar or forecast.",
+          "Units, return periods and periods are provider-document semantics absent from local band tags."
+        ],
+        "mask_flags": [
+          "nodata"
+        ],
+        "model_reference_period": {
+          "end_year": 1999,
+          "forcing": "EUWATCH",
+          "interpretation": "1960–1999 forcing window; filename token 1980 is not a single-year observation",
+          "kind": "historical_baseline_model",
+          "start_year": 1960
+        },
+        "native_header_validation": "passed; no source pixel arrays read",
+        "nodata": -9999.0,
+        "nodata_rules": {
+          "declared_nodata": -9999.0,
+          "missing_is_zero": false,
+          "outside_footprint": "separate from source NoData; no supporting raster pixel",
+          "physical_reason_for_source_nodata": "unverified by reviewed provider documents",
+          "positive_depth": "unmasked finite depth greater than 0 m",
+          "source_mask": "raster GDAL validity mask and declared NoData; retain original -9999 samples",
+          "unmasked_nonfinite_or_negative": "invalid/unknown; never valid zero",
+          "valid_zero": "unmasked finite depth exactly 0 m, representing modelled zero under product assumptions"
+        },
+        "offset": 0.0,
+        "pixel_resolution": [
+          0.008333333333333333,
+          0.008333333333333333
+        ],
+        "product_id": "riverine_rp50",
+        "provider_authenticity": "unverified; no provider checksum or original download receipt supplied",
+        "provider_metadata_urls": {
+          "data_dictionary": "https://aqueduct.wridata.org/AqueductFloods20/_Aqueduct_Floods_Data_Dictionary.xlsx",
+          "distribution": "https://aqueduct.wridata.org/AqueductFloods20/index.html",
+          "licence_policy": "https://www.wri.org/aqueduct",
+          "methodology": "https://files.wri.org/d8/s3fs-public/aqueduct-floods-methodology.pdf"
+        },
+        "resolution_units": "degrees",
+        "return_period_years": 50,
+        "scale": 1.0,
+        "sha256": "3cfd0099b3c0b59c418e8854cedf0a701fc4f516eb232e5252ad8513729e2fb2",
+        "size_bytes": 91041052,
+        "source_path": "Datasets/inunriver_historical_000000000WATCH_1980_rp00050.tif",
+        "source_release": {
+          "local_release_authentication": "unverified: audited local file identity is known; provider checksum/download receipt absent",
+          "product": "Aqueduct Floods Hazard Maps",
+          "provider_distribution_update": "2020-10-20",
+          "reference": "Provider index notes correction to riverine downloadable hazard maps.",
+          "version": "2.0"
+        },
+        "source_sha256": "3cfd0099b3c0b59c418e8854cedf0a701fc4f516eb232e5252ad8513729e2fb2",
+        "transform": [
+          0.008333333333333333,
+          0.0,
+          -180.0,
+          0.0,
+          -0.008333333333333333,
+          90.0
+        ],
+        "width": 43200
+      },
+      {
+        "annual_exceedance_probability": 0.01,
+        "area_or_point": "Area",
+        "audit_evidence": {
+          "audited_path": "Datasets/inunriver_historical_000000000WATCH_1980_rp00100.tif",
+          "audited_sha256": "a63c94a3c7787f937d923e93465571c53cc4b2765678336c3ece78a491f2a5d7",
+          "narrative_reports": [
+            "outputs/phase2_audit/raster_findings.md",
+            "outputs/phase2_audit/phase2_integration_plan.md"
+          ],
+          "reference_sections": [
+            "raster_validation.rasters",
+            "document_validation.wri_flood_metadata_review"
+          ],
+          "report": "outputs/phase2_audit/dataset_quality_report.json",
+          "review_date": "2026-10-30"
+        },
+        "band_description": null,
+        "band_units_in_file": null,
+        "bounds": [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ],
+        "count": 1,
+        "crs": "EPSG:4326",
+        "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "depth_units": "m",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "expected_raster": {
+          "bounds": [
+            -180.0,
+            -90.0,
+            180.0,
+            90.0
+          ],
+          "count": 1,
+          "crs": "EPSG:4326",
+          "dtype": "float32",
+          "height": 21600,
+          "nodata": -9999.0,
+          "offset": 0.0,
+          "pixel_resolution": [
+            0.008333333333333333,
+            0.008333333333333333
+          ],
+          "scale": 1.0,
+          "transform": [
+            0.008333333333333333,
+            0.0,
+            -180.0,
+            0.0,
+            -0.008333333333333333,
+            90.0
+          ],
+          "width": 43200
+        },
+        "expected_sha256": "a63c94a3c7787f937d923e93465571c53cc4b2765678336c3ece78a491f2a5d7",
+        "flood_type": "riverine",
+        "height": 21600,
+        "integrity_verification": "matches manifest SHA-256 and audited raster header",
+        "label": "Riverine RP100",
+        "licence": {
+          "attribution": "World Resources Institute, Aqueduct Floods Hazard Maps v2.0; Ward et al. (2020), Aqueduct Floods Methodology",
+          "basis": "WRI Aqueduct official policy, recorded by completed audit",
+          "name": "Creative Commons Attribution 4.0 International",
+          "reviewed_date": "2026-10-30"
+        },
+        "limitations": [
+          "Global model for preliminary screening, not verified site flood exposure or statutory hazard mapping.",
+          "Flood protection is omitted in hazard simulations.",
+          "Riverine/coastal interactions are not modelled; do not add depths or infer compound-flood effects.",
+          "NoData is unknown/unmodelled; valid zero is not proof of flood safety.",
+          "Thirty-arcsecond angular pixels are roughly kilometre-scale and have variable metric area.",
+          "Return period is a probability interpretation, not an event calendar or forecast.",
+          "Units, return periods and periods are provider-document semantics absent from local band tags."
+        ],
+        "mask_flags": [
+          "nodata"
+        ],
+        "model_reference_period": {
+          "end_year": 1999,
+          "forcing": "EUWATCH",
+          "interpretation": "1960–1999 forcing window; filename token 1980 is not a single-year observation",
+          "kind": "historical_baseline_model",
+          "start_year": 1960
+        },
+        "native_header_validation": "passed; no source pixel arrays read",
+        "nodata": -9999.0,
+        "nodata_rules": {
+          "declared_nodata": -9999.0,
+          "missing_is_zero": false,
+          "outside_footprint": "separate from source NoData; no supporting raster pixel",
+          "physical_reason_for_source_nodata": "unverified by reviewed provider documents",
+          "positive_depth": "unmasked finite depth greater than 0 m",
+          "source_mask": "raster GDAL validity mask and declared NoData; retain original -9999 samples",
+          "unmasked_nonfinite_or_negative": "invalid/unknown; never valid zero",
+          "valid_zero": "unmasked finite depth exactly 0 m, representing modelled zero under product assumptions"
+        },
+        "offset": 0.0,
+        "pixel_resolution": [
+          0.008333333333333333,
+          0.008333333333333333
+        ],
+        "product_id": "riverine_rp100",
+        "provider_authenticity": "unverified; no provider checksum or original download receipt supplied",
+        "provider_metadata_urls": {
+          "data_dictionary": "https://aqueduct.wridata.org/AqueductFloods20/_Aqueduct_Floods_Data_Dictionary.xlsx",
+          "distribution": "https://aqueduct.wridata.org/AqueductFloods20/index.html",
+          "licence_policy": "https://www.wri.org/aqueduct",
+          "methodology": "https://files.wri.org/d8/s3fs-public/aqueduct-floods-methodology.pdf"
+        },
+        "resolution_units": "degrees",
+        "return_period_years": 100,
+        "scale": 1.0,
+        "sha256": "a63c94a3c7787f937d923e93465571c53cc4b2765678336c3ece78a491f2a5d7",
+        "size_bytes": 92162308,
+        "source_path": "Datasets/inunriver_historical_000000000WATCH_1980_rp00100.tif",
+        "source_release": {
+          "local_release_authentication": "unverified: audited local file identity is known; provider checksum/download receipt absent",
+          "product": "Aqueduct Floods Hazard Maps",
+          "provider_distribution_update": "2020-10-20",
+          "reference": "Provider index notes correction to riverine downloadable hazard maps.",
+          "version": "2.0"
+        },
+        "source_sha256": "a63c94a3c7787f937d923e93465571c53cc4b2765678336c3ece78a491f2a5d7",
+        "transform": [
+          0.008333333333333333,
+          0.0,
+          -180.0,
+          0.0,
+          -0.008333333333333333,
+          90.0
+        ],
+        "width": 43200
+      },
+      {
+        "annual_exceedance_probability": 0.02,
+        "area_or_point": "Area",
+        "audit_evidence": {
+          "audited_path": "Datasets/inuncoast_historical_nosub_hist_rp0050_0.tif",
+          "audited_sha256": "80af82ac7d65fff552be9e7ddec3f8e6e3006d959ae94dbcb438b4d33c80ae16",
+          "narrative_reports": [
+            "outputs/phase2_audit/raster_findings.md",
+            "outputs/phase2_audit/phase2_integration_plan.md"
+          ],
+          "reference_sections": [
+            "raster_validation.rasters",
+            "document_validation.wri_flood_metadata_review"
+          ],
+          "report": "outputs/phase2_audit/dataset_quality_report.json",
+          "review_date": "2026-10-30"
+        },
+        "band_description": null,
+        "band_units_in_file": null,
+        "bounds": [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ],
+        "count": 1,
+        "crs": "EPSG:4326",
+        "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "depth_units": "m",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "expected_raster": {
+          "bounds": [
+            -180.0,
+            -90.0,
+            180.0,
+            90.0
+          ],
+          "count": 1,
+          "crs": "EPSG:4326",
+          "dtype": "float32",
+          "height": 21600,
+          "nodata": -9999.0,
+          "offset": 0.0,
+          "pixel_resolution": [
+            0.008333333333333333,
+            0.008333333333333333
+          ],
+          "scale": 1.0,
+          "transform": [
+            0.008333333333333333,
+            0.0,
+            -180.0,
+            0.0,
+            -0.008333333333333333,
+            90.0
+          ],
+          "width": 43200
+        },
+        "expected_sha256": "80af82ac7d65fff552be9e7ddec3f8e6e3006d959ae94dbcb438b4d33c80ae16",
+        "flood_type": "coastal",
+        "height": 21600,
+        "integrity_verification": "matches manifest SHA-256 and audited raster header",
+        "label": "Coastal RP50",
+        "licence": {
+          "attribution": "World Resources Institute, Aqueduct Floods Hazard Maps v2.0; Ward et al. (2020), Aqueduct Floods Methodology",
+          "basis": "WRI Aqueduct official policy, recorded by completed audit",
+          "name": "Creative Commons Attribution 4.0 International",
+          "reviewed_date": "2026-10-30"
+        },
+        "limitations": [
+          "Global model for preliminary screening, not verified site flood exposure or statutory hazard mapping.",
+          "Flood protection is omitted in hazard simulations.",
+          "Riverine/coastal interactions are not modelled; do not add depths or infer compound-flood effects.",
+          "NoData is unknown/unmodelled; valid zero is not proof of flood safety.",
+          "Thirty-arcsecond angular pixels are roughly kilometre-scale and have variable metric area.",
+          "Return period is a probability interpretation, not an event calendar or forecast.",
+          "Units, return periods and periods are provider-document semantics absent from local band tags.",
+          "No land subsidence included."
+        ],
+        "mask_flags": [
+          "nodata"
+        ],
+        "model_reference_period": {
+          "end_year": 2014,
+          "forcing": "GTSR",
+          "interpretation": "1979–2014 historical forcing window; no land subsidence included",
+          "kind": "historical_baseline_model",
+          "start_year": 1979
+        },
+        "native_header_validation": "passed; no source pixel arrays read",
+        "nodata": -9999.0,
+        "nodata_rules": {
+          "declared_nodata": -9999.0,
+          "missing_is_zero": false,
+          "outside_footprint": "separate from source NoData; no supporting raster pixel",
+          "physical_reason_for_source_nodata": "unverified by reviewed provider documents",
+          "positive_depth": "unmasked finite depth greater than 0 m",
+          "source_mask": "raster GDAL validity mask and declared NoData; retain original -9999 samples",
+          "unmasked_nonfinite_or_negative": "invalid/unknown; never valid zero",
+          "valid_zero": "unmasked finite depth exactly 0 m, representing modelled zero under product assumptions"
+        },
+        "offset": 0.0,
+        "pixel_resolution": [
+          0.008333333333333333,
+          0.008333333333333333
+        ],
+        "product_id": "coastal_rp50",
+        "provider_authenticity": "unverified; no provider checksum or original download receipt supplied",
+        "provider_metadata_urls": {
+          "data_dictionary": "https://aqueduct.wridata.org/AqueductFloods20/_Aqueduct_Floods_Data_Dictionary.xlsx",
+          "distribution": "https://aqueduct.wridata.org/AqueductFloods20/index.html",
+          "licence_policy": "https://www.wri.org/aqueduct",
+          "methodology": "https://files.wri.org/d8/s3fs-public/aqueduct-floods-methodology.pdf"
+        },
+        "resolution_units": "degrees",
+        "return_period_years": 50,
+        "scale": 1.0,
+        "sha256": "80af82ac7d65fff552be9e7ddec3f8e6e3006d959ae94dbcb438b4d33c80ae16",
+        "size_bytes": 46175010,
+        "source_path": "Datasets/inuncoast_historical_nosub_hist_rp0050_0.tif",
+        "source_release": {
+          "local_release_authentication": "unverified: audited local file identity is known; provider checksum/download receipt absent",
+          "product": "Aqueduct Floods Hazard Maps",
+          "provider_distribution_update": "2020-10-20",
+          "reference": "Provider index notes correction to riverine downloadable hazard maps.",
+          "version": "2.0"
+        },
+        "source_sha256": "80af82ac7d65fff552be9e7ddec3f8e6e3006d959ae94dbcb438b4d33c80ae16",
+        "transform": [
+          0.008333333333333333,
+          0.0,
+          -180.0,
+          0.0,
+          -0.008333333333333333,
+          90.0
+        ],
+        "width": 43200
+      },
+      {
+        "annual_exceedance_probability": 0.01,
+        "area_or_point": "Area",
+        "audit_evidence": {
+          "audited_path": "Datasets/inuncoast_historical_nosub_hist_rp0100_0.tif",
+          "audited_sha256": "03886accac54b4a6f7ebaff05e657aea115f05714d2376029edc3629ac871cb1",
+          "narrative_reports": [
+            "outputs/phase2_audit/raster_findings.md",
+            "outputs/phase2_audit/phase2_integration_plan.md"
+          ],
+          "reference_sections": [
+            "raster_validation.rasters",
+            "document_validation.wri_flood_metadata_review"
+          ],
+          "report": "outputs/phase2_audit/dataset_quality_report.json",
+          "review_date": "2026-10-30"
+        },
+        "band_description": null,
+        "band_units_in_file": null,
+        "bounds": [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ],
+        "count": 1,
+        "crs": "EPSG:4326",
+        "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "depth_units": "m",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "expected_raster": {
+          "bounds": [
+            -180.0,
+            -90.0,
+            180.0,
+            90.0
+          ],
+          "count": 1,
+          "crs": "EPSG:4326",
+          "dtype": "float32",
+          "height": 21600,
+          "nodata": -9999.0,
+          "offset": 0.0,
+          "pixel_resolution": [
+            0.008333333333333333,
+            0.008333333333333333
+          ],
+          "scale": 1.0,
+          "transform": [
+            0.008333333333333333,
+            0.0,
+            -180.0,
+            0.0,
+            -0.008333333333333333,
+            90.0
+          ],
+          "width": 43200
+        },
+        "expected_sha256": "03886accac54b4a6f7ebaff05e657aea115f05714d2376029edc3629ac871cb1",
+        "flood_type": "coastal",
+        "height": 21600,
+        "integrity_verification": "matches manifest SHA-256 and audited raster header",
+        "label": "Coastal RP100",
+        "licence": {
+          "attribution": "World Resources Institute, Aqueduct Floods Hazard Maps v2.0; Ward et al. (2020), Aqueduct Floods Methodology",
+          "basis": "WRI Aqueduct official policy, recorded by completed audit",
+          "name": "Creative Commons Attribution 4.0 International",
+          "reviewed_date": "2026-10-30"
+        },
+        "limitations": [
+          "Global model for preliminary screening, not verified site flood exposure or statutory hazard mapping.",
+          "Flood protection is omitted in hazard simulations.",
+          "Riverine/coastal interactions are not modelled; do not add depths or infer compound-flood effects.",
+          "NoData is unknown/unmodelled; valid zero is not proof of flood safety.",
+          "Thirty-arcsecond angular pixels are roughly kilometre-scale and have variable metric area.",
+          "Return period is a probability interpretation, not an event calendar or forecast.",
+          "Units, return periods and periods are provider-document semantics absent from local band tags.",
+          "No land subsidence included."
+        ],
+        "mask_flags": [
+          "nodata"
+        ],
+        "model_reference_period": {
+          "end_year": 2014,
+          "forcing": "GTSR",
+          "interpretation": "1979–2014 historical forcing window; no land subsidence included",
+          "kind": "historical_baseline_model",
+          "start_year": 1979
+        },
+        "native_header_validation": "passed; no source pixel arrays read",
+        "nodata": -9999.0,
+        "nodata_rules": {
+          "declared_nodata": -9999.0,
+          "missing_is_zero": false,
+          "outside_footprint": "separate from source NoData; no supporting raster pixel",
+          "physical_reason_for_source_nodata": "unverified by reviewed provider documents",
+          "positive_depth": "unmasked finite depth greater than 0 m",
+          "source_mask": "raster GDAL validity mask and declared NoData; retain original -9999 samples",
+          "unmasked_nonfinite_or_negative": "invalid/unknown; never valid zero",
+          "valid_zero": "unmasked finite depth exactly 0 m, representing modelled zero under product assumptions"
+        },
+        "offset": 0.0,
+        "pixel_resolution": [
+          0.008333333333333333,
+          0.008333333333333333
+        ],
+        "product_id": "coastal_rp100",
+        "provider_authenticity": "unverified; no provider checksum or original download receipt supplied",
+        "provider_metadata_urls": {
+          "data_dictionary": "https://aqueduct.wridata.org/AqueductFloods20/_Aqueduct_Floods_Data_Dictionary.xlsx",
+          "distribution": "https://aqueduct.wridata.org/AqueductFloods20/index.html",
+          "licence_policy": "https://www.wri.org/aqueduct",
+          "methodology": "https://files.wri.org/d8/s3fs-public/aqueduct-floods-methodology.pdf"
+        },
+        "resolution_units": "degrees",
+        "return_period_years": 100,
+        "scale": 1.0,
+        "sha256": "03886accac54b4a6f7ebaff05e657aea115f05714d2376029edc3629ac871cb1",
+        "size_bytes": 46382660,
+        "source_path": "Datasets/inuncoast_historical_nosub_hist_rp0100_0.tif",
+        "source_release": {
+          "local_release_authentication": "unverified: audited local file identity is known; provider checksum/download receipt absent",
+          "product": "Aqueduct Floods Hazard Maps",
+          "provider_distribution_update": "2020-10-20",
+          "reference": "Provider index notes correction to riverine downloadable hazard maps.",
+          "version": "2.0"
+        },
+        "source_sha256": "03886accac54b4a6f7ebaff05e657aea115f05714d2376029edc3629ac871cb1",
+        "transform": [
+          0.008333333333333333,
+          0.0,
+          -180.0,
+          0.0,
+          -0.008333333333333333,
+          90.0
+        ],
+        "width": 43200
+      }
+    ],
+    "limitations": [
+      "The raster population source represents estimates for 2020, not 2026.",
+      "Missing / incomplete OSM high-voltage infrastructure may distort rankings.",
+      "Only OSM metadata indicating >=132kV or explicitly transmission-tagged mapped substations are used; electrical capacity is unverified.",
+      "Conservative modelling assumption: retain mapped substation representative points intersecting the combined Johor and Negeri Sembilan boundary (including its edge); clip major roads to that boundary in EPSG:3375. Infrastructure outside the study area is excluded from all proximity indicators and overlays. This does not imply that infrastructure outside state boundaries cannot physically serve a data centre.",
+      "All highway distances are geometric straight-line distances, not journey times.",
+      "No protected land or flood exclusion is implemented: the model MUST NOT imply regulatory site suitability.",
+      "Weights and exponential score functions are illustrative parameters, not validated preferences.",
+      "Flood coverage describes source support, not flood exposure or safety.",
+      "Local checksums establish input identity, not independent accuracy or utility verification.",
+      "Population partial support is not fully quantified by the baseline.",
+      "No authoritative power, water, fibre, zoning or environmental determination is supplied.",
+      "Experimental scores do not identify better investments or development-ready sites."
+    ],
+    "temporal_notice": "These sources do not describe one common year: WorldPop population is a 2020 modelled estimate; OSM infrastructure is the 25 October 2026 snapshot; WRI riverine/coastal forcing periods are 1960–1999 and 1979–2014; the boundary metadata represents 2017, with 2023 source update/build dates. Processing or publication dates do not make the underlying conditions current."
+  },
+  "facility_sources": [
+    {
+      "as_of": "2026-10-25",
+      "inclusion": "59 Rummah source listing rows in public directory",
+      "licence": "CC BY 4.0",
+      "licence_independently_confirmed": false,
+      "name": "Rummah Malaysia Data Centre Map",
+      "record_type": "workbook_source_assertion",
+      "rights_or_limit": "Attribution required; public directory only; original CSV/GeoJSON not obtained here.",
+      "source_id": "workbook-1",
+      "url": "https://rummah.my/explore/data-centres"
+    },
+    {
+      "as_of": "2026-11-11",
+      "inclusion": "16 coordinate references in internal research only",
+      "licence": "Atlas authored dataset CC BY 4.0; per-geometry licence differs",
+      "licence_independently_confirmed": false,
+      "name": "Data Center Atlas",
+      "record_type": "workbook_source_assertion",
+      "rights_or_limit": "Location scope and upstream licence must be cleared per record before map publication.",
+      "source_id": "workbook-2",
+      "url": "https://github.com/kiankyars/datacenter-atlas"
+    },
+    {
+      "as_of": "mid-2026 public research output",
+      "inclusion": "71 user-provided source evidence records in INTERNAL_REVIEW only",
+      "licence": "NOT SPECIFIED",
+      "licence_independently_confirmed": false,
+      "name": "Sinar Project GSA Resource Security",
+      "record_type": "workbook_source_assertion",
+      "rights_or_limit": "Do not republish; resource numbers are estimates; request permission.",
+      "source_id": "workbook-3",
+      "url": "https://github.com/Sinar/GSA_ResourceSecurity"
+    },
+    {
+      "as_of": "2026-10 quarterly tracker",
+      "inclusion": "Reference only; zero records imported",
+      "licence": "Site data CC BY 4.0; some geometry and map overlays have other rights",
+      "licence_independently_confirmed": false,
+      "name": "SEAFIC Malaysia Data Centre Tracker",
+      "record_type": "workbook_source_assertion",
+      "rights_or_limit": "Get downloadable site data; avoid grid/cable layers without separate rights review.",
+      "source_id": "workbook-4",
+      "url": "https://seafic.org/data-center-mapping/"
+    },
+    {
+      "as_of": "not established",
+      "inclusion": "Reference only; zero records imported",
+      "licence": "NOT CONFIRMED",
+      "licence_independently_confirmed": false,
+      "name": "RimbaWatch",
+      "record_type": "workbook_source_assertion",
+      "rights_or_limit": "Get re-use permission/terms before bulk import.",
+      "source_id": "workbook-5",
+      "url": "https://aliran.com/civil-society-voices/data-centres-are-driving-up-malaysias-emissions"
+    },
+    {
+      "attribution": "Malaysia Data Centre Map, Rummah (rummah.my/explore/data-centres), 25 October 2026. Adapted for S.I.T.E. Malaysia; coordinates classified conservatively.",
+      "download_url": "https://rummah.my/explore/data/malaysia-data-centres.geojson",
+      "geometry_licence": "CC0 Wikidata; no OSM geometry",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "53 town, 5 park and 1 publisher-labelled campus references; no independent physical-site verification; mixed capacity bases; includes grouped facilities and undisclosed cloud regions.",
+      "public": true,
+      "publisher": "Rummah",
+      "record_count": 59,
+      "retrieved_at_utc": "2026-11-11T04:00:33.096364+00:00",
+      "source_id": "rummah",
+      "source_type": "sourced public secondary directory",
+      "title": "Malaysia Data Centre Map",
+      "url": "https://rummah.my/explore/data-centres",
+      "version": "2026-10-25"
+    },
+    {
+      "attribution": "Site data © SEAFIC, compiled and designed by Seow E Kin Zane Ryan; some locations © Ringmast4r Global-Data-Center-Map.",
+      "imported": false,
+      "licence": "CC BY 4.0 site data only",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "105 anonymised project labels; source/operator links absent in public DATA. No defensible crosswalk to named workbook campuses. Grid/cable overlays have separate licences and were excluded.",
+      "public": true,
+      "publisher": "SEAFIC",
+      "record_count": 142,
+      "retrieved_at_utc": "2026-11-11T04:00:33.921367+00:00",
+      "source_id": "seafic",
+      "url": "https://seafic.org/data-center-mapping/",
+      "version": "October 2026 (publisher page)"
+    },
+    {
+      "imported": false,
+      "licence": "Atlas-authored content CC BY 4.0; per-geometry terms vary",
+      "limitations": "Most Malaysian geometry rights unknown or restricted. No Atlas geometry or underlying records republished. Workbook references remain internal.",
+      "public": false,
+      "publisher": "Data Center Atlas / Kian Kyars",
+      "record_count": 16,
+      "retrieved_at_utc": "2026-11-11T04:00:34.070141+00:00",
+      "source_id": "atlas",
+      "url": "https://kiankyars.github.io/datacenter-atlas/?country=MY",
+      "version": "2026-11-07 / c93da33"
+    },
+    {
+      "imported": false,
+      "licence": "Not specified; contact Sinar before reuse or redistribution",
+      "limitations": "README confirms out-of-country geocoding errors, unvalidated resource coefficients and fixed-term observations. No underlying records/images acquired or published.",
+      "public": false,
+      "publisher": "Sinar Project",
+      "retrieved_at_utc": "2026-11-11T04:00:34.833871+00:00",
+      "source_id": "sinar",
+      "url": "https://github.com/Sinar/GSA_ResourceSecurity",
+      "version": "fixed-term March–September 2026 prototype"
+    },
+    {
+      "imported": false,
+      "licence": "Reuse terms and original export not established",
+      "limitations": "Public site HTTP 200 but JavaScript shell; no documented reusable original coordinate export established. No data, imagery or emissions estimates imported.",
+      "public": false,
+      "publisher": "RimbaWatch",
+      "retrieved_at_utc": "2026-11-11T04:00:34.778401+00:00",
+      "source_id": "rimbawatch",
+      "url": "https://rimbawatchmy.com/",
+      "version": "public site observed 2026-11-11; dataset version not established"
+    }
+  ]
+}

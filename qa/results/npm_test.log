@@ -1,0 +1,42 @@
+
+> site-malaysia@2.0.0-alpha.1 test
+> node --test tests/*.test.cjs && python3 -B -m unittest discover -s tests -p 'test_*.py'
+
+✔ blank project does not add numerical engineering assumptions (5.284625ms)
+✔ annual IT energy follows MW times 8760 hours times utilisation fraction (0.548542ms)
+✔ annual facility energy uses annual PUE on IT energy (0.332166ms)
+✔ annual water uses IT-energy WUE boundary and litres per kWh (0.336333ms)
+✔ daily average water converts litres to cubic metres over 365 days (0.305875ms)
+✔ explicit zero is preserved without treating missing inputs as zero (0.351916ms)
+✔ renewables and contracted capacity do not offset the four arithmetic results (0.420625ms)
+✔ out-of-range utilisation remains invalid (0.235583ms)
+✔ legacy project roundtrip keeps independent user inputs (1.849333ms)
+✔ malformed or prototype-polluting input rejects without mutation (1.171333ms)
+✔ scenario comparison produces no attractiveness ranking (2.117125ms)
+✔ frozen evidence contains all 1144 unique original screening cells (0.451417ms)
+✔ frozen experimental weight sets are unchanged (0.205167ms)
+✔ flood source products stay distinct by type and return period (0.151167ms)
+✔ all four modelled exposure records remain attached to every cell (2.550792ms)
+✔ public facility context retains its approximate marker limitation (4.75625ms)
+✔ enquiry workflow and evidence-review status remain separate contracts (0.154583ms)
+✔ assessment dispositions remain analyst actions, without investment approval (0.171458ms)
+✔ full assessment workspace validates with exact frozen cell identities (456.120416ms)
+✔ workspace export/import preserves finalised historical snapshots (417.330667ms)
+✔ independent import remaps project and assessment ownership coherently (12.210292ms)
+✔ management report retains historical 80 MW with current 150 MW separately (142.698833ms)
+✔ a draft cannot become the authoritative report source (1.542ms)
+✔ editing finalised judgement without a revision is rejected (22.316875ms)
+✔ project-level assessment options do not imply geographical evidence links (3.678834ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1468.048417
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 8.632s
+
+OK

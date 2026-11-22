@@ -1,0 +1,190 @@
+{
+  "schema_version": "site.management.workspace.v1",
+  "workspace_id": "fictional-management-workspace",
+  "active_project_id": "fictional-hyperscale",
+  "projects": [
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "fictional-hyperscale",
+        "fictional": true,
+        "identity": {
+          "name": "Fictional hyperscale scenario",
+          "category": "hyperscale",
+          "development_type": "new_development",
+          "commissioning_year": 2030,
+          "preferred_state": "",
+          "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design. Fictional due-diligence case; provider responses and references are invented training text, not verified evidence or a site recommendation."
+        },
+        "electrical": {
+          "it_design_load_mw": 80,
+          "peak_facility_demand_mw": 110,
+          "requested_grid_connection_mw": 150,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 75,
+          "annual_pue": 1.35,
+          "onsite_renewable_capacity_mw": 20,
+          "onsite_renewable_annual_mwh": 28000,
+          "backup_generation_capacity_mw": 100
+        },
+        "water": {
+          "average_daily_demand_m3": 900,
+          "peak_daily_supply_m3": 1800,
+          "annual_wue_l_per_kwh": 0.6,
+          "preferred_sources": [
+            "undecided"
+          ],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "cooling": {
+          "system_type": "liquid",
+          "operating_conditions": "Not specified in this fictional example",
+          "redundancy_requirements": "To be developed with an engineering team",
+          "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+        },
+        "telecom": {
+          "minimum_carrier_count": 2,
+          "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "land": {
+          "required_area_ha": 50,
+          "expansion_area_ha": 30,
+          "phase_count": 1,
+          "phases": [
+            {
+              "name": "Fictional initial phase",
+              "future_power_demand_mw": 120,
+              "commissioning_year": 2030
+            }
+          ]
+        },
+        "selected_cells": {
+          "A": "JNS-01113",
+          "B": "JNS-00614"
+        }
+      },
+      "register": {
+        "schema_version": "site.due_diligence.register.v1",
+        "project_id": "fictional-hyperscale",
+        "tasks": [
+          {
+            "schema_version": "site.due_diligence.task.v1",
+            "task_id": "fictional-enquiry-3",
+            "project_id": "fictional-hyperscale",
+            "scenario_reference": "Fictional hyperscale scenario",
+            "origin": "suggested",
+            "scope": "A",
+            "linked_cell_id": "JNS-01113",
+            "domain": "electricity",
+            "requirement_key": "operator.v1/electricity",
+            "title": "Fictional case 3: revisit an 80 MW enquiry after revision to 150 MW",
+            "information_needed": "Utility connection feasibility, deliverable capacity, connection voltage, redundancy, timing and contractual evidence. Independently specify peak facility demand; annual PUE cannot establish peak demand or firm connection capacity.",
+            "reason": "Infrastructure proximity is described. Available connection capacity, contracted capacity verification and network headroom are unknown.",
+            "available_evidence_summary": "Frozen qualifying-substation straight-line proximity: 2.818 km.\nMapped qualifying infrastructure uses preserved voltage/transmission tags; the map is not a utility supply or serviceability commitment.",
+            "unresolved_fact": "Utility connection feasibility, deliverable capacity, connection voltage, redundancy, timing and contractual evidence. Independently specify peak facility demand; annual PUE cannot establish peak demand or firm connection capacity.",
+            "suggested_role": "Electricity network operator and electrical engineer",
+            "dependency_snapshot": {
+              "requirements": {
+                "identity": {
+                  "category": "hyperscale",
+                  "development_type": "new_development",
+                  "commissioning_year": 2030
+                },
+                "electrical": {
+                  "it_design_load_mw": 80,
+                  "peak_facility_demand_mw": 110,
+                  "requested_grid_connection_mw": 80,
+                  "contracted_utility_capacity_mw": null,
+                  "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+                  "preferred_connection_voltage_kv": null,
+                  "annual_average_utilisation_pct": 75,
+                  "annual_pue": 1.35,
+                  "onsite_renewable_capacity_mw": 20,
+                  "onsite_renewable_annual_mwh": 28000,
+                  "backup_generation_capacity_mw": 100
+                },
+                "water": null,
+                "cooling": null,
+                "telecom": null,
+                "land": {
+                  "required_area_ha": 50,
+                  "expansion_area_ha": 30,
+                  "phase_count": 1,
+                  "phases": [
+                    {
+                      "name": "Fictional initial phase",
+                      "future_power_demand_mw": 120,
+                      "commissioning_year": 2030
+                    }
+                  ]
+                },
+                "preferred_state": null
+              },
+              "cell": {
+                "scope": "A",
+                "selected_cell_id": "JNS-01113",
+                "state": "Johor"
+              },
+              "sources": {
+                "grid_sha256": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+                "grid_version": "v1.1-7abe2c41fdddedb7",
+                "phase2b_run_id": null,
+                "context_json": "{\"boundaries\":{\"file\":\"data_cache/states_adm1.geojson\",\"file_sha256\":\"de8b44337315de60019951d76744765ebdd5efc9c5823e0933b4dc15a0ed20d4\",\"provider_reference\":\"https://www.geoboundaries.org/\",\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson\"},\"power_and_roads\":{\"file\":\"data_cache/osm_pilot.json\",\"file_sha256\":\"42471e39d9832235e7d64b92cb69e63af0378107dda5085ca26358b294a3d497\",\"provider_reference\":\"https://www.openstreetmap.org/about\",\"url\":\"https://overpass.private.coffee/api/interpreter\"}}",
+                "products": []
+              },
+              "evidence": {
+                "requirement_key": "operator.v1/electricity",
+                "row_status": "further_verification_required",
+                "requirement_value_json": "{\"annual_average_utilisation_pct\":75,\"annual_pue\":1.35,\"backup_generation_capacity_mw\":100,\"contracted_utility_capacity_mw\":null,\"it_design_load_mw\":80,\"onsite_renewable_annual_mwh\":28000,\"onsite_renewable_capacity_mw\":20,\"peak_facility_demand_mw\":110,\"preferred_connection_voltage_kv\":null,\"redundancy_preference\":\"Operator preference: discuss redundant supply with utility; no available capacity assumed\",\"requested_grid_connection_mw\":80}",
+                "evidence_json": "{\"power_km\":2.8179462942160067,\"row\":[\"Frozen qualifying-substation straight-line proximity: 2.818 km.\",\"Mapped qualifying infrastructure uses preserved voltage/transmission tags; the map is not a utility supply or serviceability commitment.\"]}",
+                "finding": "Infrastructure proximity is described. Available connection capacity, contracted capacity verification and network headroom are unknown.",
+                "verification": [
+                  "Utility connection feasibility, deliverable capacity, connection voltage, redundancy, timing and contractual evidence.",
+                  "Independently specify peak facility demand; annual PUE cannot establish peak demand or firm connection capacity."
+                ],
+                "source_product_id": null
+              }
+            },
+            "responsible_organisation": "Fictional electricity study coordinator (training only)",
+            "assigned_contact": "",
+            "enquiry_status": "closed",
+            "evidence_status": "reviewed_insufficient",
+            "request_date": null,
+            "follow_up_date": null,
+            "response_date": null,
+            "analyst_notes": "The fictional 80 MW enquiry was closed without sufficient evidence. Closing the task did not establish capacity.",
+            "evidence_review_notes": "No authoritative network study or offer. Revised requested capacity must be reviewed explicitly.",
+            "not_applicable_reason": "",
+            "manual_review_reason": "",
+            "evidence_references": [
+              {
+                "reference_id": "fictional-electricity-reference",
+                "title": "FICTIONAL incomplete 80 MW study memo — no actual document",
+                "provider": "Fictional training coordinator",
+                "reference_date": "2026-11-10",
+                "source_url_or_local_reference": "fictional-incomplete-80mw-memo-training.txt",
+                "document_reviewed": true,
+                "limitations": "Invented review assertion for training. This is not an actual engineering study and establishes no capacity.",
+                "authority": "",
+                "instrument_identifier": "",
+                "jurisdiction": "",
+                "applicability_enquiry": ""
+              }
+            ],
+            "priority": "none",
+            "archived": false,
+            "created_at": "2026-11-14T00:00:00Z",
+            "updated_at": "2026-11-14T00:00:00Z",
+            "review_history": []
+          }
+        ]
+      }
+    }
+  ]
+}

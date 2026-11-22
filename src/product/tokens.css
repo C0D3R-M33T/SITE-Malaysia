@@ -1,0 +1,61 @@
+/* S.I.T.E. Product Experience v2.0A — shared presentation tokens.
+   These tokens describe presentation only; no evidence or workflow meaning changes. */
+:root {
+  --site-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Arial, sans-serif;
+  --site-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --site-ink: #172b3a;
+  --site-muted: #536577;
+  --site-subtle: #708193;
+  --site-brand: #0b6665;
+  --site-brand-hover: #084c4b;
+  --site-brand-soft: #e7f3f0;
+  --site-canvas: #f5f7fa;
+  --site-surface: #ffffff;
+  --site-surface-subtle: #f8fafb;
+  --site-line: #dce3e9;
+  --site-line-strong: #bac8d3;
+  --site-nav: #172b3a;
+  --site-nav-muted: #b4c3ce;
+  --site-location-a: #0b6665;
+  --site-location-b: #6952a3;
+  --site-info: #275878;
+  --site-info-bg: #eef5fa;
+  --site-warning: #835111;
+  --site-warning-bg: #fff6e6;
+  --site-danger: #a53238;
+  --site-danger-bg: #fff0f0;
+  --site-neutral-bg: #edf1f5;
+  --site-focus: #2679b5;
+  --site-radius-sm: 5px;
+  --site-radius: 9px;
+  --site-radius-lg: 14px;
+  --site-shadow: 0 3px 18px rgba(23, 43, 58, .05);
+  --site-space-1: 4px;
+  --site-space-2: 8px;
+  --site-space-3: 12px;
+  --site-space-4: 16px;
+  --site-space-5: 20px;
+  --site-space-6: 24px;
+  --site-space-8: 32px;
+  --site-space-10: 40px;
+  --site-space-12: 48px;
+  --site-text-xs: 12px;
+  --site-text-sm: 13px;
+  --site-text-base: 14px;
+  --site-text-lg: 17px;
+  --site-text-xl: 22px;
+  --site-text-title: clamp(25px, 2.4vw, 34px);
+  --site-sidebar: 216px;
+  --site-content-max: 1360px;
+  --site-control-height: 40px;
+  --site-focus-ring: 0 0 0 3px rgba(38, 121, 181, .23);
+}
+
+/* Neutral status treatments describe record state, never feasibility or approval. */
+.site-badge {display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:4px 9px;border-radius:5px;background:var(--site-neutral-bg);color:var(--site-muted);font-size:var(--site-text-xs);font-weight:650;line-height:1.4;}
+.site-badge--demo {background:var(--site-warning-bg);color:var(--site-warning);}
+.site-badge--info {background:var(--site-info-bg);color:var(--site-info);}
+.site-badge--review {background:var(--site-warning-bg);color:var(--site-warning);}
+.site-badge--error {background:var(--site-danger-bg);color:var(--site-danger);}
+.site-sr-only {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto!important;}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;}}

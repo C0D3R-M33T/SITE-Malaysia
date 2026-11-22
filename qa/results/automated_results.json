@@ -1,0 +1,31 @@
+{
+  "schema_version": "site.product.automated-tests.v1",
+  "command": [
+    "npm",
+    "test"
+  ],
+  "started_at_utc": "2026-11-14T15:15:59.493129+00:00",
+  "completed_at_utc": "2026-11-14T15:16:10.412205+00:00",
+  "elapsed_seconds": 10.919,
+  "exit_code": 0,
+  "log": "qa/results/npm_test.log",
+  "log_sha256": "6f56b0e9ca42cecb7b68a523ea271ae7f6883786accf47757191c956564be648",
+  "suites": [
+    {
+      "name": "javascript",
+      "tests": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    {
+      "name": "python",
+      "tests": 15,
+      "passed": 15,
+      "successful": true
+    }
+  ],
+  "test_count": 40,
+  "passed_checks": 40,
+  "passed": true,
+  "parser_note": "Node emitted its spec reporter (\u2139 counts), not TAP; exact successful npm test output was parsed without re-execution."
+}

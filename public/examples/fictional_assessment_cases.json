@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "assessment_id": "fictional-screening-assessment-1",
+      "case": 1,
+      "changed_dependencies": [],
+      "disposition": "advance_due_diligence",
+      "fictional": true,
+      "project_id": "fictional-enterprise",
+      "requires_reassessment": false,
+      "task_id": "fictional-assessment-enquiry-1",
+      "title": "Advance investigation despite incomplete utility evidence"
+    },
+    {
+      "assessment_id": "fictional-screening-assessment-2",
+      "case": 2,
+      "changed_dependencies": [
+        "tasks_json"
+      ],
+      "disposition": "hold_pending_evidence",
+      "fictional": true,
+      "project_id": "fictional-colocation",
+      "requires_reassessment": true,
+      "task_id": "fictional-assessment-enquiry-2",
+      "title": "Hold, then record a later response requiring reassessment"
+    },
+    {
+      "assessment_id": "fictional-screening-assessment-3",
+      "case": 3,
+      "changed_dependencies": [
+        "project_requirements_json",
+        "evidence_json",
+        "tasks_json"
+      ],
+      "disposition": "hold_pending_evidence",
+      "fictional": true,
+      "project_id": "fictional-hyperscale",
+      "requires_reassessment": true,
+      "task_id": "fictional-assessment-enquiry-3",
+      "title": "An 80 MW assessment retained after revision to 150 MW"
+    }
+  ],
+  "notice": "Invented analyst reasoning and provider reference metadata for software demonstration only; no participants, real enquiries or site recommendations.",
+  "schema_version": "site.analyst.fictional-cases.v1"
+}

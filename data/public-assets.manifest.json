@@ -1,0 +1,89 @@
+{
+  "schema_version": "site.public-assets.v1",
+  "files": [
+    {
+      "path": "public/examples/fictional_assessment_case_1.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_assessment_case_1.json",
+      "sha256": "c4e1f7c78345d3b74afa9a58549036967e2a90f5c5d2050767c9fe256160fd10",
+      "bytes": 419941,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_assessment_case_2.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_assessment_case_2.json",
+      "sha256": "85429e9ab0ffd1485a30bc3be33675bfa9bd3144e38eff8763c792ef6b7ada4a",
+      "bytes": 418718,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_assessment_case_3.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_assessment_case_3.json",
+      "sha256": "baf5bdcbfd7a49c8e8e06ca69f4ceca8771d648a537ab7157c6ae577f1c8e4b5",
+      "bytes": 419745,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_assessment_cases.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_assessment_cases.json",
+      "sha256": "928cacfc88b1f98203b2268b223e5314284183700d9184f433345a172332d190",
+      "bytes": 1557,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_assessment_workspace.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_assessment_workspace.json",
+      "sha256": "9e92a440e6ff15936873fa600879d6b124770599ea57e35f6027d368fdd17383",
+      "bytes": 1258040,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_case_1_workspace.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_case_1_workspace.json",
+      "sha256": "5ee64394f8f2b88d5074710ebd988b3e56573f995a8193b0d8da7537539d19c0",
+      "bytes": 6801,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_case_2_workspace.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_case_2_workspace.json",
+      "sha256": "224f7874729286fb558d42b51ffa59d8d2613cae40c3e241e22037ede64a19cf",
+      "bytes": 10157,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_case_3_workspace.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_case_3_workspace.json",
+      "sha256": "28b9b737e8dd68b9f133c4f1d65c8097d618f1e14fee8fa2f9b21d676a89fd4c",
+      "bytes": 10453,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_due_diligence_cases.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_due_diligence_cases.json",
+      "sha256": "a3d6e2437731fb6d25688547a6867e5b6fc45812b2747775e327fda45f1067fa",
+      "bytes": 581,
+      "matches_original": true
+    },
+    {
+      "path": "public/examples/fictional_due_diligence_workspace.json",
+      "source_path": "outputs/site_management_report_v1/examples/fictional_due_diligence_workspace.json",
+      "sha256": "52849155f880b36c51934bb5dc398ffb98938a7254b4130378bb939e93a7f564",
+      "bytes": 27063,
+      "matches_original": true
+    },
+    {
+      "path": "public/facility_registry_v1_1/facility_directory.csv",
+      "source_path": "outputs/facility_registry_v1_1/facility_directory.csv",
+      "sha256": "b66ef111795eba8ebfc0a78e6681fcae5a54e3e438220c1cbab2bf120e2e1071",
+      "bytes": 155547,
+      "matches_original": true
+    },
+    {
+      "path": "public/facility_registry_v1_1/registry_statistics.json",
+      "source_path": "outputs/facility_registry_v1_1/registry_statistics.json",
+      "sha256": "c801413c5c516588457c201b39813436b03acd64309972cc812e74397810f1cc",
+      "bytes": 3574,
+      "matches_original": true
+    }
+  ]
+}

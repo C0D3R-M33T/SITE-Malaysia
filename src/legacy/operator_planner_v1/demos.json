@@ -1,0 +1,197 @@
+[
+  {
+    "schema_version": "site.operator.project.v1",
+    "project_id": "fictional-enterprise",
+    "fictional": true,
+    "identity": {
+      "name": "Fictional small enterprise scenario",
+      "category": "enterprise_private",
+      "development_type": "new_development",
+      "commissioning_year": 2028,
+      "preferred_state": "",
+      "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design."
+    },
+    "electrical": {
+      "it_design_load_mw": 2,
+      "peak_facility_demand_mw": 4,
+      "requested_grid_connection_mw": 5,
+      "contracted_utility_capacity_mw": null,
+      "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+      "preferred_connection_voltage_kv": null,
+      "annual_average_utilisation_pct": 50,
+      "annual_pue": 1.5,
+      "onsite_renewable_capacity_mw": null,
+      "onsite_renewable_annual_mwh": null,
+      "backup_generation_capacity_mw": null
+    },
+    "water": {
+      "average_daily_demand_m3": 20,
+      "peak_daily_supply_m3": 50,
+      "annual_wue_l_per_kwh": 0.8,
+      "preferred_sources": [
+        "undecided"
+      ],
+      "minimum_reclaimed_share_pct": null,
+      "cooling_water_quality": "",
+      "supply_redundancy": ""
+    },
+    "cooling": {
+      "system_type": "air",
+      "operating_conditions": "Not specified in this fictional example",
+      "redundancy_requirements": "To be developed with an engineering team",
+      "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+    },
+    "telecom": {
+      "minimum_carrier_count": 2,
+      "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+      "latency_requirement_ms": null,
+      "redundancy_preference": ""
+    },
+    "land": {
+      "required_area_ha": 2,
+      "expansion_area_ha": 1,
+      "phase_count": 1,
+      "phases": [
+        {
+          "name": "Fictional initial phase",
+          "future_power_demand_mw": 5,
+          "commissioning_year": 2028
+        }
+      ]
+    },
+    "selected_cells": {
+      "A": null,
+      "B": null
+    }
+  },
+  {
+    "schema_version": "site.operator.project.v1",
+    "project_id": "fictional-colocation",
+    "fictional": true,
+    "identity": {
+      "name": "Fictional medium colocation scenario",
+      "category": "colocation",
+      "development_type": "new_development",
+      "commissioning_year": 2029,
+      "preferred_state": "",
+      "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design."
+    },
+    "electrical": {
+      "it_design_load_mw": 20,
+      "peak_facility_demand_mw": 35,
+      "requested_grid_connection_mw": 40,
+      "contracted_utility_capacity_mw": null,
+      "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+      "preferred_connection_voltage_kv": null,
+      "annual_average_utilisation_pct": 65,
+      "annual_pue": 1.4,
+      "onsite_renewable_capacity_mw": null,
+      "onsite_renewable_annual_mwh": null,
+      "backup_generation_capacity_mw": null
+    },
+    "water": {
+      "average_daily_demand_m3": 350,
+      "peak_daily_supply_m3": 700,
+      "annual_wue_l_per_kwh": 1.0,
+      "preferred_sources": [
+        "undecided"
+      ],
+      "minimum_reclaimed_share_pct": null,
+      "cooling_water_quality": "",
+      "supply_redundancy": ""
+    },
+    "cooling": {
+      "system_type": "hybrid",
+      "operating_conditions": "Not specified in this fictional example",
+      "redundancy_requirements": "To be developed with an engineering team",
+      "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+    },
+    "telecom": {
+      "minimum_carrier_count": 2,
+      "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+      "latency_requirement_ms": null,
+      "redundancy_preference": ""
+    },
+    "land": {
+      "required_area_ha": 12,
+      "expansion_area_ha": 8,
+      "phase_count": 1,
+      "phases": [
+        {
+          "name": "Fictional initial phase",
+          "future_power_demand_mw": 40,
+          "commissioning_year": 2029
+        }
+      ]
+    },
+    "selected_cells": {
+      "A": null,
+      "B": null
+    }
+  },
+  {
+    "schema_version": "site.operator.project.v1",
+    "project_id": "fictional-hyperscale",
+    "fictional": true,
+    "identity": {
+      "name": "Fictional hyperscale scenario",
+      "category": "hyperscale",
+      "development_type": "new_development",
+      "commissioning_year": 2030,
+      "preferred_state": "",
+      "description": "Fictional illustrative planning inputs only. Values are deliberately entered assumptions, not category defaults, observed demand, a real proposal or a validated engineering design."
+    },
+    "electrical": {
+      "it_design_load_mw": 80,
+      "peak_facility_demand_mw": 110,
+      "requested_grid_connection_mw": 120,
+      "contracted_utility_capacity_mw": null,
+      "redundancy_preference": "Operator preference: discuss redundant supply with utility; no available capacity assumed",
+      "preferred_connection_voltage_kv": null,
+      "annual_average_utilisation_pct": 75,
+      "annual_pue": 1.35,
+      "onsite_renewable_capacity_mw": 20,
+      "onsite_renewable_annual_mwh": 28000,
+      "backup_generation_capacity_mw": 100
+    },
+    "water": {
+      "average_daily_demand_m3": 900,
+      "peak_daily_supply_m3": 1800,
+      "annual_wue_l_per_kwh": 0.6,
+      "preferred_sources": [
+        "undecided"
+      ],
+      "minimum_reclaimed_share_pct": null,
+      "cooling_water_quality": "",
+      "supply_redundancy": ""
+    },
+    "cooling": {
+      "system_type": "liquid",
+      "operating_conditions": "Not specified in this fictional example",
+      "redundancy_requirements": "To be developed with an engineering team",
+      "efficiency_assumptions": "PUE and WUE are independent fictional inputs; cooling category does not assign them."
+    },
+    "telecom": {
+      "minimum_carrier_count": 2,
+      "route_diversity_requirements": "Two geographically diverse routes preferred; provider evidence unavailable",
+      "latency_requirement_ms": null,
+      "redundancy_preference": ""
+    },
+    "land": {
+      "required_area_ha": 50,
+      "expansion_area_ha": 30,
+      "phase_count": 1,
+      "phases": [
+        {
+          "name": "Fictional initial phase",
+          "future_power_demand_mw": 120,
+          "commissioning_year": 2030
+        }
+      ]
+    },
+    "selected_cells": {
+      "A": null,
+      "B": null
+    }
+  }
+]

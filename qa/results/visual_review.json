@@ -1,0 +1,164 @@
+{
+  "schema_version": "site.product.visual-review.v1",
+  "product_version": "2.0A",
+  "reviewed_at_utc": "2026-11-14T15:16:03.990535+00:00",
+  "reviewer": "AI-assisted design review by product_design agent; not a human or practitioner evaluation",
+  "method": "Each of the 20 final native Chrome screenshot files was opened and visually inspected. Review covers the captured viewports and scroll positions.",
+  "result": "Accepted within the stated review scope; no unresolved material visual issue observed in these captures.",
+  "reviewed_screenshot_count": 20,
+  "artifact_sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11",
+  "browser_report": {
+    "path": "qa/results/browser_report.json",
+    "sha256": "16a69159bdcf1f3c95c09ce1235b51077dbad083aa96f09ec05f4652db82d9f2",
+    "passed_checks": 70,
+    "bundle_unchanged_during_execution": true
+  },
+  "source_styles": [
+    {
+      "path": "src/product/product.css",
+      "sha256": "6a5db287258a7f364fd62fa34e0a5185871000cd4c163bed1cfa418166bd8c53"
+    },
+    {
+      "path": "src/product/tokens.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "qa/browser/desktop_welcome.png",
+      "sha256": "184442c8b69c2a714708ea59f8586719bd8ceefeda3db68565da7b547c19d142",
+      "reviewed": true,
+      "finding": "First-use choices are distinct, typography and toolbar are aligned, and the primary action has clear emphasis."
+    },
+    {
+      "path": "qa/browser/desktop_overview.png",
+      "sha256": "4ab5fb5bcd71a9fbad86da012b7aaf388e3075778c2cc7d63452823d1a14ab0f",
+      "reviewed": true,
+      "finding": "Project summary, brief tabs and form hierarchy are readable with consistent spacing."
+    },
+    {
+      "path": "qa/browser/desktop_explore.png",
+      "sha256": "b78c8e23d082d74b9cac09374fad06454841187783ad6e89c438f6f20fe030a4",
+      "reviewed": true,
+      "finding": "Study-area controls, single map and location inspection panel fit the desktop layout."
+    },
+    {
+      "path": "qa/browser/desktop_compare.png",
+      "sha256": "d2e4dc93c68b50cfe9615bde357baeeac1f138ff825760aa4843c1b34b3f50b9",
+      "reviewed": true,
+      "finding": "A/B comparison retains visible geographical context and readable separate evidence columns."
+    },
+    {
+      "path": "qa/browser/desktop_facilities.png",
+      "sha256": "12eb30559b6fc44fde2c7c5904ee4b86d814ed9bead71ee223587a264c680bd7",
+      "reviewed": true,
+      "finding": "Search appears first; four filters align; the unlocated-register checkbox has a compact control and single-line label. Coverage counts remain in a disclosure."
+    },
+    {
+      "path": "qa/browser/desktop_empty_enquiries.png",
+      "sha256": "7dd18ad5ec562dec32f86ac7836fc39ba42a1ac70b357bd98b6b31dfbd096c39",
+      "reviewed": true,
+      "finding": "Empty state offers a clear next step without an artificial completion dashboard."
+    },
+    {
+      "path": "qa/browser/desktop_finalised_assessment.png",
+      "sha256": "f08859676e208885b11964fbb82815c7143ee45b5c4bdb889c67e8c9843ea57c",
+      "reviewed": true,
+      "finding": "Finalised judgement, historical context and revision actions remain visually distinct and readable."
+    },
+    {
+      "path": "qa/browser/desktop_reports.png",
+      "sha256": "fe68bd32a49b4bebe647f6e41a346346cdac0dc0c2d5862523f5f6b30c87b170",
+      "reviewed": true,
+      "finding": "Report source selection and report actions form a clear, readable workflow."
+    },
+    {
+      "path": "qa/browser/desktop_report_preview.png",
+      "sha256": "373b0212a239381e83f3ad246b12eb9b2f7063337b22d3760ffdf06efab2fdd1",
+      "reviewed": true,
+      "finding": "Original report typography and saved historical assumptions remain legible inside the preview."
+    },
+    {
+      "path": "qa/browser/desktop_assessment_fields.png",
+      "sha256": "0b309ee435e6b8aef26bd8d5bc1b9d8aee047cdd46357546558af7490a43a899",
+      "reviewed": true,
+      "finding": "Analyst/date controls align and narrative fields provide full-width writing space."
+    },
+    {
+      "path": "qa/browser/tablet_overview.png",
+      "sha256": "d92cc4e673cd137a283eec27705f3a9da2fb4d2b815b6ab248d8457305272927",
+      "reviewed": true,
+      "finding": "Project summary adapts to a full-width identity card and two compact context cards."
+    },
+    {
+      "path": "qa/browser/tablet_explore.png",
+      "sha256": "6a33ebd57775300aeefad6f4a43c9e7b2a744f3c02ba7a7a5958baffc4fbf2dc",
+      "reviewed": true,
+      "finding": "Navigation, area-selection controls and map context remain readable at tablet width."
+    },
+    {
+      "path": "qa/browser/tablet_map_detail.png",
+      "sha256": "81fe7edb08a3b94c0a7e9f89c1c8ab23f27c4f69b3382059ccdb8a37cead44a6",
+      "reviewed": true,
+      "finding": "Neutral grid, map markers, controls, attribution and evidence limitations remain visible."
+    },
+    {
+      "path": "qa/browser/tablet_investigate.png",
+      "sha256": "74dab8782d66e48b98f6171d64187847b6d689329624ae85073d812fbcc1ec43",
+      "reviewed": true,
+      "finding": "Assessment content follows a clear heading and disclosure hierarchy without clipping."
+    },
+    {
+      "path": "qa/browser/tablet_assessment_fields.png",
+      "sha256": "dacff641e4d189c79cc14fd813a80545433376929658b0ee133f8e95be594357",
+      "reviewed": true,
+      "finding": "Date and identity input row bottoms align despite wrapped labels; narratives remain full-width."
+    },
+    {
+      "path": "qa/browser/mobile_overview.png",
+      "sha256": "9b12bb09ffc428898c35cc0697d914b9c493974393df79c534cbe6155d2fef8d",
+      "reviewed": true,
+      "finding": "Five navigation destinations remain visible; project and summary cards fit the narrow viewport."
+    },
+    {
+      "path": "qa/browser/mobile_explore.png",
+      "sha256": "1b87459546bf2a4ad72c9494a6f23113f10c3d92f976fa997ce924e2a54b44c6",
+      "reviewed": true,
+      "finding": "Study-area and A/B controls wrap into usable rows; selected navigation and location are clear."
+    },
+    {
+      "path": "qa/browser/mobile_map_detail.png",
+      "sha256": "430e8138824b80c3d02fce7d8f308c956b6a5287eaa965f2090287f329c49b66",
+      "reviewed": true,
+      "finding": "Map controls, attribution, vector-only explanation and resize controls remain legible within the viewport."
+    },
+    {
+      "path": "qa/browser/mobile_investigate.png",
+      "sha256": "4341dd366e20487e60e1f5ebd5a9a84a2b468334e811c4c7635a9df569121628",
+      "reviewed": true,
+      "finding": "Investigation subnavigation and assessment introduction fit the viewport without horizontal clipping."
+    },
+    {
+      "path": "qa/browser/mobile_assessment_fields.png",
+      "sha256": "fac7124de757db03bd53ff247194ceab73a58e53f6f478504f34e21c8452f953",
+      "reviewed": true,
+      "finding": "Analyst/date fields stack cleanly; textareas and disclosures retain readable labels and usable width."
+    }
+  ],
+  "verified_refinements": [
+    "Compact always-visible mobile navigation",
+    "Consistent desktop context and heading alignment",
+    "Facility search-first layout with grouped coverage detail",
+    "Aligned facility filters and compact checkbox",
+    "Tablet analyst/date input alignment",
+    "Readable single-column mobile assessment fields"
+  ],
+  "map_capture_context": "The browser report verifies an initial live OpenStreetMap view. Optional tiles were subsequently disabled for automated navigation; later map screenshots deliberately show the labelled vector-only view.",
+  "limits": [
+    "A selected screenshot review does not certify every state, browser, device or zoom level.",
+    "This is not comprehensive accessibility certification, practitioner usability validation, engineering verification or production-security review.",
+    "Hashes bind the reviewed local files to the recorded browser run; they are not authenticated signatures or an independent audit trail."
+  ],
+  "source_edits_after_review": false,
+  "css_status": "Frozen; no further style changes requested by this review."
+}

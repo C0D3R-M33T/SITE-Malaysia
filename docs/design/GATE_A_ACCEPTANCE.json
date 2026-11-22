@@ -1,0 +1,53 @@
+{
+  "schema_version": "site.product.design-acceptance.v1",
+  "gate": "A",
+  "passed": true,
+  "reviewer": "Independent product QA agent",
+  "review_type": "Engineering and design review; not user or practitioner acceptance",
+  "recorded_at": "2026-11-14T14:44:50+00:00",
+  "browser_checks": 21,
+  "browser_errors": 0,
+  "prototype_screenshots_visually_inspected": [
+    "desktop_welcome.png",
+    "desktop_overview.png",
+    "desktop_explore.png",
+    "desktop_investigate.png",
+    "desktop_reports.png",
+    "tablet_explore.png",
+    "mobile_welcome.png",
+    "mobile_overview.png",
+    "mobile_explore.png"
+  ],
+  "functional_product_script_existed_at_acceptance": false,
+  "findings_resolved": [
+    "Reports empty-state action now opens the assessment subview.",
+    "Control mapping now locates concise evidence in Explore and detailed requirement evidence in Compare."
+  ],
+  "inputs": [
+    {
+      "path": "design/index.html",
+      "sha256": "a06bb5fc9ed879324ff28cd7b582e3a148831bee633177fa2ff0a6846ab09880"
+    },
+    {
+      "path": "src/product/tokens.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "path": "docs/design/PRODUCT_ARCHITECTURE.md",
+      "sha256": "2b49d3b4c4103870380e7c2e5284e4b64947d50730f9c826c400755eb4a295f8"
+    },
+    {
+      "path": "docs/design/CONTROL_MAPPING.md",
+      "sha256": "6410df5f9d4a9e14af8df8bce12ec6beac311124402de34af1376cfb4b991018"
+    },
+    {
+      "path": "docs/design/USER_JOURNEYS.md",
+      "sha256": "524f26a3dfee180d6bc1572cfb45b57b19850cc4e150e4c9dea7bf08fc60efbc"
+    },
+    {
+      "path": "qa/design/browser_review.json",
+      "sha256": "2cbc20fb3afe5f5ac7f80c90615931eca21b5af2542780f9ab3cca142e8ba98a"
+    }
+  ],
+  "scope": "Accepted information architecture and inspectable prototype for functional implementation. Prototype map is an explicit illustration, not scientific output. No claims of functional workflow or practitioner validation."
+}

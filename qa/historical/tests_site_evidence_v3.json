@@ -1,0 +1,13 @@
+{
+  "tests": 32,
+  "failures": 0,
+  "errors": 1,
+  "skipped": 0,
+  "failure_details": [],
+  "error_details": [
+    [
+      "test_protected_originals_remain_unchanged (test_generation.StandaloneTests.test_protected_originals_remain_unchanged)",
+      "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_site_evidence_v3/test_generation.py\", line 154, in test_protected_originals_remain_unchanged\n    result = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/site_evidence_v3/preservation.py\", line 25, in verify_preservation\n    raise ValueError(\"Pre-existing evidence changed: \" + json.dumps(report, sort_keys=True))\nValueError: Pre-existing evidence changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\", \"Datasets/Aqueduct40_waterrisk_download_Y2023M07D05/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"21484808eeef3e9939d953cf78fffd11fa2fe5a7bdbce718d8d95fcc1bb51a3c\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4187945198, \"protected_files\": 552, \"scope\": \"Every pre-v3 repository file except Git internals and the installed .venv; includes all scientific sources, outputs, tests, reports, snapshots and manifests. New v3 files are permitted additions.\", \"symlink_changes\": []}\n"
+    ]
+  ]
+}

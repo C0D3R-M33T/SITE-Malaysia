@@ -1,0 +1,305 @@
+{
+  "scope": "Read-only historical suites from preserved research archive; new product tests separate.",
+  "suites": 22,
+  "totals": {
+    "tests": 1080,
+    "passed": 1077,
+    "failures": 0,
+    "errors": 3,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "tests": 37,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests",
+      "exit_code": 0,
+      "seconds": 4.528,
+      "log": "tests.log",
+      "passed": 37
+    },
+    {
+      "tests": 99,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_analyst_assessment_v1",
+      "exit_code": 0,
+      "seconds": 46.901,
+      "log": "tests_analyst_assessment_v1.log",
+      "passed": 99
+    },
+    {
+      "suite": "tests_analyst_assessment_v1/test_interface.js",
+      "exit_code": 0,
+      "seconds": 8.183,
+      "log": "tests_analyst_assessment_v1_test_interface.log",
+      "output_tail": "nges below displayed rounding and source hash changes are detected\nPASS Full assessment workspace round trip retains final snapshots and linked IDs\nPASS Legacy project and Phase1 workspaces remain usable with initially empty histories\nPASS Duplicate IDs unknown fields invalid cells and bad ownership are rejected\nPASS Malformed duplicate-key prototype nonfinite and deeply nested JSON are rejected\nPASS Invalid dates and overlong draft fields are rejected independently of final snapshots\nPASS Unsafe reference text and final-snapshot rationale mismatch are rejected\nPASS Malformed embedded source task and scope containers reject safely without type crashes\nPASS Import copy remaps projects tasks references and assessment revision graph coherently\nPASS Actual Phase1 importer mappings propagate through historical task and reference links\nPASS Removed task historical snapshots survive import without live substitution\nPASS Fresh copied history remains fresh after remapping and retains original geography\nPASS Raw JSON import has a bounded byte limit before state application\nPASS Assessment history cap rejects new records without losing old drafts\nPASS Snapshot flood support exposure and approximate facility context stay unchanged\nPASS Self-declared observation cannot become independently authenticated evidence\nPASS Python-created final snapshots parse and remain fresh in JavaScript\nPASS JavaScript-created snapshots validate and remain fresh in Python\n{\"tests\":48,\"passed\":48,\"failed\":0}\n",
+      "tests": 48,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 48
+    },
+    {
+      "tests": 86,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [
+        [
+          "test_all_pre_sandbox_originals_are_unchanged (test_preservation.PreservationTests.test_all_pre_sandbox_originals_are_unchanged)",
+          "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_decision_sandbox_v1/test_preservation.py\", line 36, in test_all_pre_sandbox_originals_are_unchanged\n    report = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/decision_sandbox_v1/qa.py\", line 56, in verify_preservation\n    raise ValueError(\"Original research changed: \" + json.dumps(report, sort_keys=True))\nValueError: Original research changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"75bd65e1c8d2f5c1d7c85abd060c54f8b1748450f14b31b23bbdb329d4cb3025\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4240081260, \"protected_files\": 612, \"scope\": \"All pre-sandbox files excluding Git internals and installed .venv; includes decision-design documents, all GIS/Phase2/audit/comparison artifacts, datasets,caches,backups,tests and reports. New versioned sandbox files are additions only.\", \"symlink_changes\": []}\n"
+        ]
+      ],
+      "suite": "tests_decision_sandbox_v1",
+      "exit_code": 1,
+      "seconds": 5.525,
+      "log": "tests_decision_sandbox_v1.log",
+      "passed": 85
+    },
+    {
+      "tests": 87,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_due_diligence_register_v1",
+      "exit_code": 0,
+      "seconds": 15.214,
+      "log": "tests_due_diligence_register_v1.log",
+      "passed": 87
+    },
+    {
+      "suite": "tests_due_diligence_register_v1/test_interface.js",
+      "exit_code": 0,
+      "seconds": 1.156,
+      "log": "tests_due_diligence_register_v1_test_interface.log",
+      "output_tail": "\nPASS Geographical source metadata change triggers source-context review\nPASS Project-wide owner task does not gain site dependencies\nPASS Workspace explicit JSON roundtrip preserves all unchanged project fields\nPASS Original operator-only JSON remains unchanged and valid\nPASS Workspace rejects duplicate project/task/reference identities\nPASS Workspace rejects mismatched record ownership and unknown active project\nPASS Invalid versions extra fields and unknown selected cells are rejected\nPASS Suggested keys cannot spoof another domain or flood source product\nPASS Manual-only extension cannot masquerade as a system suggestion\nPASS Strict parser rejects malformed duplicate poison and oversized JSON\nPASS Calendar validation distinguishes invalid rollover from valid leap day\nPASS Nonfinite values cannot become accepted workspace numbers\nPASS References reject active URI schemes and binary-looking payload fields\nPASS Import cloning remaps project task and reference IDs without mutating source\nPASS Python and JavaScript resolve semantically identical real-cell snapshots\nPASS Python-created tasks stay fresh in JavaScript despite float text formatting\nPASS JavaScript-created tasks stay fresh in Python after explicit transfer\nPASS Raw power evidence changes remain detectable below display precision\nPASS Manual review flag is reasoned reversible and preserves old analyst states\nPASS Core has no implicit browser persistence or remote project transfer\n{\"tests\":42,\"passed\":42,\"failed\":0}\n",
+      "tests": 42,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 42
+    },
+    {
+      "tests": 59,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_facility_registry_v1_1",
+      "exit_code": 0,
+      "seconds": 10.056,
+      "log": "tests_facility_registry_v1_1.log",
+      "passed": 59
+    },
+    {
+      "suite": "tests_facility_registry_v1_1/test_interface.js",
+      "exit_code": 0,
+      "seconds": 0.349,
+      "log": "tests_facility_registry_v1_1_test_interface.log",
+      "output_tail": "PASS Search across actual name/operator/locality and stable IDs\nPASS Combined operator/status/state filters retain real source claims\nPASS Unlocated register finds withheld sites, with no invented feature\nPASS Evidence location filters respect 56 context points and no A/B/E rows\nPASS 1200 MW is labelled development capacity with source/period and caution\nPASS Missing capacity stays missing and never renders an invented zero\nPASS Every popup/detail capacity observation agrees with source lookup\nPASS Six status symbols and approximate precision semantics are distinguishable\nPASS Source HTML escapes source assertions and blocks unsafe URL schemes\nPASS Approximate detail denies a cell link even if an erroneous join is supplied\nPASS Public embedded artifacts exclude restricted source rows and estimates\nPASS Public map geography is the unchanged original source geometry\nPASS Embedded registry JSON agrees with generated CSV/JSON contract\n{\"tests\":13,\"passed\":13,\"failed\":0}\n",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 13
+    },
+    {
+      "tests": 93,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_management_report_v1",
+      "exit_code": 0,
+      "seconds": 157.751,
+      "log": "tests_management_report_v1.log",
+      "passed": 93
+    },
+    {
+      "suite": "tests_management_report_v1/test_interface.js",
+      "exit_code": 0,
+      "seconds": 23.986,
+      "log": "tests_management_report_v1_test_interface.log",
+      "output_tail": "S Mandatory authority scientific and saving limits cannot be removed\nPASS Unknown report generation options do not silently create approval semantics\nPASS Report identifiers are bounded inert metadata\nPASS A maximum-length source ID produces a valid default report ID\nPASS Invalid live inputs leave a valid historical memorandum available\nPASS Legacy-valid primitive facility source is rejected at the report boundary\nPASS Legacy-valid primitive facility record is rejected at the report boundary\nPASS Legacy-valid primitive flood phase is rejected at the report boundary\nPASS Legacy-valid primitive flood threshold is rejected at the report boundary\nPASS Legacy-valid primitive flood source is rejected at the report boundary\nPASS Legacy-valid numeric geographical product label is rejected at the report boundary\nPASS Legacy-valid numeric source product label is rejected at the report boundary\nPASS Legacy-valid list output schema is rejected at the report boundary\nPASS Legacy-valid primitive capacity observation is rejected at the report boundary\nPASS Report validation rejects malformed consumed source containers\nPASS Malformed report rendering and export use controlled rejection\nPASS Formatted annex preserves values bases and stages without raw schema or product dumps\nPASS Python and JavaScript construct semantically identical report data\nPASS Python-created report data validates in JavaScript\nPASS JavaScript-created report data validates in Python\n{\"tests\":68,\"passed\":68,\"failed\":0}\n",
+      "tests": 68,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 68
+    },
+    {
+      "tests": 72,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_operator_planner_v1",
+      "exit_code": 0,
+      "seconds": 28.598,
+      "log": "tests_operator_planner_v1.log",
+      "passed": 72
+    },
+    {
+      "suite": "tests_operator_planner_v1/test_interface.js",
+      "exit_code": 0,
+      "seconds": 2.485,
+      "log": "tests_operator_planner_v1_test_interface.log",
+      "output_tail": "e/m3 arithmetic oracle\nPASS Null assumptions remain unknown while explicit zeros calculate zero\nPASS Invalid numeric domains and unit-bearing text cannot be silently coerced\nPASS Direct peak/grid/backup/renewables remain separate and unchanged\nPASS Material independent average-water discrepancy requests reconciliation\nPASS Strict export/import round trip preserves missing fields and direct requirements\nPASS Malformed/duplicate-key/poison/oversized JSON is rejected without pollution\nPASS Unknown top-level and nested fields are rejected\nPASS At least three independently editable memory scenarios plus blank creation\nPASS Memory store clone boundaries, deletion, clear and instance isolation\nPASS Draft text stays editable but cannot be exported as valid numeric input\nPASS Scenario comparison describes requirements without ranking missing data\nPASS Cell identity, duplicate selection and unknown cell guard\nPASS Real flood products and original source denominators remain exact\nPASS Utilities, fibre, land and regulatory requirements do not gain satisfaction rules\nPASS Existing facilities remain region context with original MW definitions\nPASS Evidence matrix escapes malicious operator content as plain text\nPASS Project schema explicitly documents units rather than accepting implicit conversion\nPASS New project code has no remote transfer, URL persistence or implicit storage API\nPASS New HTML preserves frozen evidence and registry JSON byte-for-byte\n{\"tests\":20,\"passed\":20,\"failed\":0}\n",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 20
+    },
+    {
+      "tests": 61,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_phase2",
+      "exit_code": 0,
+      "seconds": 16.039,
+      "log": "tests_phase2.log",
+      "passed": 61
+    },
+    {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_phase2b_v1",
+      "exit_code": 0,
+      "seconds": 4.542,
+      "log": "tests_phase2b_v1.log",
+      "passed": 43
+    },
+    {
+      "tests": 46,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_scientific_audit_v1",
+      "exit_code": 0,
+      "seconds": 13.957,
+      "log": "tests_scientific_audit_v1.log",
+      "passed": 46
+    },
+    {
+      "suite": "tests_scientific_audit_v1/test_comparison.js",
+      "exit_code": 0,
+      "seconds": 0.68,
+      "log": "tests_scientific_audit_v1_test_comparison.log",
+      "output_tail": "tiny support into zero or partial into full (0.802292ms)\n\u2714 positive source area is not formatted as observed zero (3.614167ms)\n\u2714 partial support retains tiny missing area and exact source-area details (3.827666ms)\n\u2714 comparison labels population year, distances and original scenarios (3.754ms)\n\u2714 unrankable cells retain unavailable scores and a precise explanation (2.182083ms)\n\u2714 all four flood products show distinct support states without new exposure metrics (2.675125ms)\n\u2714 flood support labels never label an unsupported cell as zero hazard (12.659209ms)\n\u2714 comparison explains proximity differences while capacity remains unresolved (0.961208ms)\n\u2714 evidence panel distinguishes modelled values, proxies and authoritative information (1.271458ms)\n\u2714 checklist preserves globally unresolved requirements without a verification toggle (1.364208ms)\n\u2714 cell-specific support observations are separated from global evidence gaps (0.371708ms)\n\u2714 untrusted display fields are escaped rather than executable markup (8.856417ms)\n\u2714 pure renderers are deterministic and do not alter supplied scientific values (13.831042ms)\n\u2714 DOM event wiring selects, rejects duplicates, replaces, filters and clears two cells (55.804292ms)\n\u2714 DOM map assignment honours active A/B slot and updates selection highlight (19.941875ms)\n\u2714 public source references are rendered while exact source values stay unchanged (11.969667ms)\n\u2139 tests 21\n\u2139 suites 0\n\u2139 pass 21\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 290.382042\n",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 21
+    },
+    {
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [],
+      "suite": "tests_site_evidence",
+      "exit_code": 0,
+      "seconds": 17.61,
+      "log": "tests_site_evidence.log",
+      "passed": 33
+    },
+    {
+      "suite": "tests_site_evidence/test_interface.js",
+      "exit_code": 0,
+      "seconds": 0.335,
+      "log": "tests_site_evidence_test_interface.log",
+      "output_tail": "displayed as zero and missing as unavailable (41.807875ms)\n\u2714 support percentage precision does not turn tiny support into zero or partial into full (0.378958ms)\n\u2714 positive source area is not formatted as observed zero (0.195625ms)\n\u2714 partial support retains tiny missing area and exact source-area details (3.088208ms)\n\u2714 comparison labels population year, distances and original scenarios (3.658416ms)\n\u2714 unrankable cells retain unavailable scores and a precise explanation (1.174333ms)\n\u2714 all four flood products show distinct support states without new exposure metrics (1.8455ms)\n\u2714 flood support labels never label an unsupported cell as zero hazard (1.530084ms)\n\u2714 comparison explains proximity differences while capacity remains unresolved (0.460042ms)\n\u2714 evidence panel distinguishes modelled values, proxies and authoritative information (0.499291ms)\n\u2714 checklist preserves globally unresolved requirements without a verification toggle (0.7905ms)\n\u2714 cell-specific support observations are separated from global evidence gaps (0.25675ms)\n\u2714 untrusted display fields are escaped rather than executable markup (0.840833ms)\n\u2714 pure renderers are deterministic and do not alter supplied scientific values (5.8065ms)\n\u2714 DOM event wiring selects, rejects duplicates, replaces, filters and clears two cells (17.3875ms)\n\u2714 DOM map assignment honours active A/B slot and updates selection highlight (8.855875ms)\n\u2139 tests 20\n\u2139 suites 0\n\u2139 pass 20\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 102.782541\n",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 20
+    },
+    {
+      "tests": 32,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [
+        [
+          "test_protected_originals_remain_unchanged (test_generation.StandaloneTests.test_protected_originals_remain_unchanged)",
+          "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_site_evidence_v3/test_generation.py\", line 154, in test_protected_originals_remain_unchanged\n    result = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/site_evidence_v3/preservation.py\", line 25, in verify_preservation\n    raise ValueError(\"Pre-existing evidence changed: \" + json.dumps(report, sort_keys=True))\nValueError: Pre-existing evidence changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\", \"Datasets/Aqueduct40_waterrisk_download_Y2023M07D05/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"21484808eeef3e9939d953cf78fffd11fa2fe5a7bdbce718d8d95fcc1bb51a3c\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4187945198, \"protected_files\": 552, \"scope\": \"Every pre-v3 repository file except Git internals and the installed .venv; includes all scientific sources, outputs, tests, reports, snapshots and manifests. New v3 files are permitted additions.\", \"symlink_changes\": []}\n"
+        ]
+      ],
+      "suite": "tests_site_evidence_v3",
+      "exit_code": 1,
+      "seconds": 111.235,
+      "log": "tests_site_evidence_v3.log",
+      "passed": 31
+    },
+    {
+      "suite": "tests_site_evidence_v3/test_interface.js",
+      "exit_code": 0,
+      "seconds": 6.274,
+      "log": "tests_site_evidence_v3_test_interface.log",
+      "output_tail": " unknown percentage retains its original area value and explicit display conversion (2.292834ms)\n\u2714 threshold uses source t0 field and is explicitly a repeated diagnostic (38.607584ms)\n\u2714 four product tables keep flood type, return period and actual forcing periods separate (120.139167ms)\n\u2714 both positive-category zeros describe known support without certifying flood-free locations (90.500958ms)\n\u2714 source/checklist/evidence wording acknowledges implemented summaries and outstanding verification (3.202792ms)\n\u2714 maxima expose supporting area and conditional fraction, including small overlaps (6.7195ms)\n\u2714 renderers preserve exact scalar values, escape labels and do not mutate input (46.152875ms)\n\u2714 empty selections preserve all product tables without inventing default locations (3.120416ms)\n\u2714 representative real records retain full, partial, unsupported and positive states (10.155834ms)\n\u2714 the two investigated Johor cells preserve valid zero and undefined positive means for all products (6.01825ms)\n\u2714 actual tiny-positive mean remains positive while all-valid p90 legitimately equals zero (0.721542ms)\n\u2714 actual handlers select, replace, prevent duplicate, search and clear exposure tables (152.7895ms)\n\u2714 map assignment honours active slot and updates exposure and highlights (35.938625ms)\n\u2714 semantic tables, keyboard selectors and responsive regions are present in actual assets (22.614791ms)\n\u2139 tests 21\n\u2139 suites 0\n\u2139 pass 21\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 5206.905791\n",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 21
+    },
+    {
+      "tests": 49,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "failure_details": [],
+      "error_details": [
+        [
+          "test_all_674_pre_v4_originals_remain_unchanged (test_preservation.PreservationTests.test_all_674_pre_v4_originals_remain_unchanged)",
+          "Traceback (most recent call last):\n  File \"DC_MAP_Pilot_Project/tests_site_evidence_v4/test_preservation.py\", line 39, in test_all_674_pre_v4_originals_remain_unchanged\n    report = verify_preservation(ROOT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"DC_MAP_Pilot_Project/site_evidence_v4/qa.py\", line 54, in verify_preservation\n    raise ValueError(\"Pre-v4 research evidence changed: \" + json.dumps(report, sort_keys=True))\nValueError: Pre-v4 research evidence changed: {\"changed\": [\".DS_Store\", \"Datasets/.DS_Store\"], \"frozen_grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\", \"inventory_sha256\": \"1be594b9048ccc1482e63a5a3076c5f8641d540ca4a7869f48ed079348841612\", \"missing\": [], \"passed\": false, \"protected_bytes\": 4241645816, \"protected_files\": 674, \"scope\": \"Every pre-v4 file except Git internals and installed .venv; includes sandbox and all prior datasets, caches, sources, tests, documents, outputs, backups and QA records. Versioned v4 additions permitted.\", \"symlink_changes\": []}\n"
+        ]
+      ],
+      "suite": "tests_site_evidence_v4",
+      "exit_code": 1,
+      "seconds": 186.756,
+      "log": "tests_site_evidence_v4.log",
+      "passed": 48
+    },
+    {
+      "suite": "tests_site_evidence_v4/test_interface.js",
+      "exit_code": 0,
+      "seconds": 2.075,
+      "log": "tests_site_evidence_v4_test_interface.log",
+      "output_tail": "s)\n\u2714 file-opened page avoids referrerless tile requests but retains geographical selection (20.3955ms)\n\u2714 tile errors explain unavailable context without suppressing embedded data (15.674416ms)\n\u2714 actual navigation controls reset and fit each declared state without constraining context panning (5.902625ms)\n\u2714 panel toggle uses accessible expanded state and refreshes map sizing (1.803792ms)\n\u2714 mobile legend collapses on entry without repeatedly overriding a user's disclosure choice (3.077041ms)\n\u2714 resize and panel transitions close stale popups before refreshing map dimensions (1.635708ms)\n\u2714 UI interactions preserve all supplied scientific and geographical values (47.451292ms)\n\u2714 map target buttons remain usable with panel collapsed and synchronise sidebar radios (19.013041ms)\n\u2714 delegated verification links still open the disclosure after repeated evidence rerenders (84.03ms)\n\u2714 skip link reopens hidden comparison without losing the map selection (18.032334ms)\n\u2714 map-to-evidence identity rejection occurs before Leaflet is initialised (1.7415ms)\n\u2714 infrastructure popup distinguishes preserved baseline and audit parsing and escapes source labels (0.762667ms)\n\u2714 summary preserves independent conditional denominators and source means without a new risk class (11.604375ms)\n\u2714 actual templates provide native keyboard controls and responsive hooks, without claiming layout execution (2.57375ms)\n\u2139 tests 30\n\u2139 suites 0\n\u2139 pass 30\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 1168.952166\n",
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 30
+    }
+  ]
+}

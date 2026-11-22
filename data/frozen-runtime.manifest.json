@@ -1,0 +1,346 @@
+{
+  "schema_version": "site.frozen-runtime.v1",
+  "source_release": "Management Workspace v1.0",
+  "source_path": "outputs/site_management_report_v1/index.html",
+  "source_html_sha256": "01a067b664aed0ac61c65e1008d083f976955af7249292e6143c6ce722e79380",
+  "source_html_bytes": 33297054,
+  "template_sha256": "16c89baa39f9def828bfcb787dfa88b2e676ee750a6443f454f8e75f0ee658df",
+  "blocks": [
+    {
+      "marker": "<!--SITE_BLOCK_000-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/vendor/leaflet/leaflet.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9",
+      "bytes": 20098,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_001-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/extracted/explorer.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1",
+      "bytes": 42988,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_002-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/facility_registry_v1_1/registry.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871",
+      "bytes": 8469,
+      "original_sources": [
+        "facility_registry_v1_1/registry.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_003-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/operator_planner_v1/planner.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374",
+      "bytes": 10931,
+      "original_sources": [
+        "operator_planner_v1/planner.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_004-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/due_diligence_register_v1/register.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b",
+      "bytes": 3670,
+      "original_sources": [
+        "due_diligence_register_v1/register.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_005-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/analyst_assessment_v1/assessment.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd",
+      "bytes": 3415,
+      "original_sources": [
+        "analyst_assessment_v1/assessment.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_006-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/management_report_v1/layout.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd",
+      "bytes": 8702,
+      "original_sources": [
+        "management_report_v1/layout.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_007-->",
+      "kind": "style",
+      "attributes": "",
+      "path": "src/legacy/management_report_v1/report_ui.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f",
+      "bytes": 2925,
+      "original_sources": [
+        "management_report_v1/report_ui.css"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_008-->",
+      "kind": "data",
+      "attributes": " id=\"site-evidence-data\" type=\"application/json\"",
+      "path": "data/public/site-evidence-data.json",
+      "sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+      "bytes": 31702121,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_009-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/vendor/leaflet/leaflet.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2",
+      "bytes": 155140,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_010-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/extracted/comparison.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667",
+      "bytes": 39856,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_011-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/site_evidence_v4/explorer.js",
+      "sha256": "f7834ed30ea54d230018fc506ce9c89581160324e25b76162f96062e572a6126",
+      "bytes": 22741,
+      "original_sources": [
+        "site_evidence_v4/explorer.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_012-->",
+      "kind": "data",
+      "attributes": " id=\"facility-registry-data\" type=\"application/json\"",
+      "path": "data/public/facility-registry-data.json",
+      "sha256": "179206f79cf2dfff7be86e5fc0924c80f26ab78b827d47394c4874e3a7a9f365",
+      "bytes": 489259,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_013-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/facility_registry_v1_1/registry.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a",
+      "bytes": 29801,
+      "original_sources": [
+        "facility_registry_v1_1/registry.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_014-->",
+      "kind": "data",
+      "attributes": " id=\"operator-planner-demos\" type=\"application/json\"",
+      "path": "data/public/operator-planner-demos.json",
+      "sha256": "fc86f6994e1768080d5c0194c4cd78b750df3b53639f757bd7cc4447a074d067",
+      "bytes": 5458,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_015-->",
+      "kind": "data",
+      "attributes": " id=\"operator-planner-schema\" type=\"application/json\"",
+      "path": "data/public/operator-planner-schema.json",
+      "sha256": "a90172451e231465f280c6309e28f79f9477283b394d2e6a58ddba8754b7d7df",
+      "bytes": 5526,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_016-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/operator_planner_v1/core.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de",
+      "bytes": 25955,
+      "original_sources": [
+        "operator_planner_v1/core.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_017-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/operator_planner_v1/evidence.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3",
+      "bytes": 13826,
+      "original_sources": [
+        "operator_planner_v1/evidence.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_018-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/operator_planner_v1/report.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0",
+      "bytes": 10097,
+      "original_sources": [
+        "operator_planner_v1/report.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_019-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/operator_planner_v1/planner.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d",
+      "bytes": 31511,
+      "original_sources": [
+        "operator_planner_v1/planner.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_020-->",
+      "kind": "data",
+      "attributes": " id=\"due-diligence-workspace-schema\" type=\"application/json\"",
+      "path": "data/public/due-diligence-workspace-schema.json",
+      "sha256": "4e35f0b557638c2515d1096a8a0c04eb5135356c5a4a24f36d8d1dcd5c88018f",
+      "bytes": 25988,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_021-->",
+      "kind": "data",
+      "attributes": " id=\"due-diligence-task-schema\" type=\"application/json\"",
+      "path": "data/public/due-diligence-task-schema.json",
+      "sha256": "38143ef3b60b4d8439e88e9d92bc6bd2fc1f3bb4ba82b10ecea7b06ac53e5bb3",
+      "bytes": 19116,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_022-->",
+      "kind": "data",
+      "attributes": " id=\"due-diligence-domain-mapping\" type=\"application/json\"",
+      "path": "data/public/due-diligence-domain-mapping.json",
+      "sha256": "1b594956d5f4ddddeb8b0eb0d597bc31ffc53cf800da2c890b2e926d0aff45f8",
+      "bytes": 1742,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_023-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/due_diligence_register_v1/core.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5",
+      "bytes": 76571,
+      "original_sources": [
+        "due_diligence_register_v1/core.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_024-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/due_diligence_register_v1/register.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546",
+      "bytes": 28931,
+      "original_sources": [
+        "due_diligence_register_v1/register.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_025-->",
+      "kind": "data",
+      "attributes": " id=\"assessment-workspace-schema\" type=\"application/json\"",
+      "path": "data/public/assessment-workspace-schema.json",
+      "sha256": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355",
+      "bytes": 66304,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_026-->",
+      "kind": "data",
+      "attributes": " id=\"assessment-record-schema\" type=\"application/json\"",
+      "path": "data/public/assessment-record-schema.json",
+      "sha256": "473f73f7226c1cb15669055a44f8dd7cfa52e800c369fad9359f4b71848d1e44",
+      "bytes": 40403,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_027-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/analyst_assessment_v1/core.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6",
+      "bytes": 153568,
+      "original_sources": [
+        "analyst_assessment_v1/core.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_028-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/analyst_assessment_v1/assessment.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872",
+      "bytes": 39578,
+      "original_sources": [
+        "analyst_assessment_v1/assessment.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_029-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/management_report_v1/layout.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c",
+      "bytes": 10588,
+      "original_sources": [
+        "management_report_v1/layout.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_030-->",
+      "kind": "data",
+      "attributes": " id=\"management-report-schema\" type=\"application/json\"",
+      "path": "data/public/management-report-schema.json",
+      "sha256": "311251c01381b9cb2f100db41680b1fec837c5234715dc7742256a99284b4059",
+      "bytes": 50164,
+      "original_sources": []
+    },
+    {
+      "marker": "<!--SITE_BLOCK_031-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/management_report_v1/core.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95",
+      "bytes": 102200,
+      "original_sources": [
+        "management_report_v1/core.js"
+      ]
+    },
+    {
+      "marker": "<!--SITE_BLOCK_032-->",
+      "kind": "script",
+      "attributes": "",
+      "path": "src/legacy/management_report_v1/report.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8",
+      "bytes": 13961,
+      "original_sources": [
+        "management_report_v1/report.js"
+      ]
+    }
+  ],
+  "policy": "Exact embedded code, styles and JSON preserved. Product presentation is added separately; science and record contracts are unchanged."
+}

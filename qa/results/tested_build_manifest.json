@@ -1,0 +1,446 @@
+{
+  "accepted_design": {
+    "inputs": [
+      {
+        "path": "design/index.html",
+        "sha256": "a06bb5fc9ed879324ff28cd7b582e3a148831bee633177fa2ff0a6846ab09880"
+      },
+      {
+        "path": "src/product/tokens.css",
+        "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+      },
+      {
+        "path": "docs/design/PRODUCT_ARCHITECTURE.md",
+        "sha256": "2b49d3b4c4103870380e7c2e5284e4b64947d50730f9c826c400755eb4a295f8"
+      },
+      {
+        "path": "docs/design/CONTROL_MAPPING.md",
+        "sha256": "6410df5f9d4a9e14af8df8bce12ec6beac311124402de34af1376cfb4b991018"
+      },
+      {
+        "path": "docs/design/USER_JOURNEYS.md",
+        "sha256": "524f26a3dfee180d6bc1572cfb45b57b19850cc4e150e4c9dea7bf08fc60efbc"
+      },
+      {
+        "path": "qa/design/browser_review.json",
+        "sha256": "2cbc20fb3afe5f5ac7f80c90615931eca21b5af2542780f9ab3cca142e8ba98a"
+      }
+    ],
+    "path": "docs/design/GATE_A_ACCEPTANCE.json",
+    "review_type": "Engineering and design review; not user or practitioner acceptance",
+    "sha256": "935df3bd63d357fc08b445393a69640222cefb8f748395c5aefaf8a366fe8672"
+  },
+  "artifacts": [
+    {
+      "bytes": 39578,
+      "path": "assets/assessment.2e6b6b6bc11f.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 3415,
+      "path": "assets/assessment.5a4bacf30963.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 39856,
+      "path": "assets/comparison.bb43188c6372.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 76571,
+      "path": "assets/core.047ba6eddae4.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 153568,
+      "path": "assets/core.5f92fe40c134.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 25955,
+      "path": "assets/core.60151d46bb09.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 102200,
+      "path": "assets/core.775f50bdaaed.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 13826,
+      "path": "assets/evidence.53629418ce28.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 42988,
+      "path": "assets/explorer.11aac7b65b87.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 22741,
+      "path": "assets/explorer.f7834ed30ea5.js",
+      "sha256": "f7834ed30ea54d230018fc506ce9c89581160324e25b76162f96062e572a6126"
+    },
+    {
+      "bytes": 8702,
+      "path": "assets/layout.42ee32a29730.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 10588,
+      "path": "assets/layout.9461d56954a9.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 155140,
+      "path": "assets/leaflet.263ce6c73b7c.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 20098,
+      "path": "assets/leaflet.66c9783ba577.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 10931,
+      "path": "assets/planner.f929e35aba74.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 31511,
+      "path": "assets/planner.f9e3a950f3d1.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 34427,
+      "path": "assets/product.4845698774b8.js",
+      "sha256": "4845698774b824f1b42ac66782adfd0f1bd4492ac2d26467c23e953e3b91801c"
+    },
+    {
+      "bytes": 43906,
+      "path": "assets/product.6a5db287258a.css",
+      "sha256": "6a5db287258a7f364fd62fa34e0a5185871000cd4c163bed1cfa418166bd8c53"
+    },
+    {
+      "bytes": 3670,
+      "path": "assets/register.643a3714c6ba.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 28931,
+      "path": "assets/register.fcc9d48438e8.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 8469,
+      "path": "assets/registry.3565821faace.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 29801,
+      "path": "assets/registry.c95b56fd09e7.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 13961,
+      "path": "assets/report.02d13dd11d80.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 10097,
+      "path": "assets/report.bc88cf57a67b.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 2925,
+      "path": "assets/report_ui.07c8973b350d.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 2674,
+      "path": "assets/tokens.4ce5455cb814.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 3429,
+      "path": "docs/DATA_AND_REPRODUCIBILITY.md",
+      "sha256": "f0c7b999f522ed1c76a05890b03b70278ebf03b4eba39e7191d6d5dd2ae873a1"
+    },
+    {
+      "bytes": 8085,
+      "path": "docs/USER_GUIDE.md",
+      "sha256": "6aea39d5487fe797d74f1c5ed758fcff30b763c87ffea663444427a3df6da617"
+    },
+    {
+      "bytes": 419941,
+      "path": "examples/fictional_assessment_case_1.json",
+      "sha256": "c4e1f7c78345d3b74afa9a58549036967e2a90f5c5d2050767c9fe256160fd10"
+    },
+    {
+      "bytes": 418718,
+      "path": "examples/fictional_assessment_case_2.json",
+      "sha256": "85429e9ab0ffd1485a30bc3be33675bfa9bd3144e38eff8763c792ef6b7ada4a"
+    },
+    {
+      "bytes": 419745,
+      "path": "examples/fictional_assessment_case_3.json",
+      "sha256": "baf5bdcbfd7a49c8e8e06ca69f4ceca8771d648a537ab7157c6ae577f1c8e4b5"
+    },
+    {
+      "bytes": 1557,
+      "path": "examples/fictional_assessment_cases.json",
+      "sha256": "928cacfc88b1f98203b2268b223e5314284183700d9184f433345a172332d190"
+    },
+    {
+      "bytes": 1258040,
+      "path": "examples/fictional_assessment_workspace.json",
+      "sha256": "9e92a440e6ff15936873fa600879d6b124770599ea57e35f6027d368fdd17383"
+    },
+    {
+      "bytes": 6801,
+      "path": "examples/fictional_case_1_workspace.json",
+      "sha256": "5ee64394f8f2b88d5074710ebd988b3e56573f995a8193b0d8da7537539d19c0"
+    },
+    {
+      "bytes": 10157,
+      "path": "examples/fictional_case_2_workspace.json",
+      "sha256": "224f7874729286fb558d42b51ffa59d8d2613cae40c3e241e22037ede64a19cf"
+    },
+    {
+      "bytes": 10453,
+      "path": "examples/fictional_case_3_workspace.json",
+      "sha256": "28b9b737e8dd68b9f133c4f1d65c8097d618f1e14fee8fa2f9b21d676a89fd4c"
+    },
+    {
+      "bytes": 581,
+      "path": "examples/fictional_due_diligence_cases.json",
+      "sha256": "a3d6e2437731fb6d25688547a6867e5b6fc45812b2747775e327fda45f1067fa"
+    },
+    {
+      "bytes": 27063,
+      "path": "examples/fictional_due_diligence_workspace.json",
+      "sha256": "52849155f880b36c51934bb5dc398ffb98938a7254b4130378bb939e93a7f564"
+    },
+    {
+      "bytes": 155547,
+      "path": "facility_registry_v1_1/facility_directory.csv",
+      "sha256": "b66ef111795eba8ebfc0a78e6681fcae5a54e3e438220c1cbab2bf120e2e1071"
+    },
+    {
+      "bytes": 3574,
+      "path": "facility_registry_v1_1/registry_statistics.json",
+      "sha256": "c801413c5c516588457c201b39813436b03acd64309972cc812e74397810f1cc"
+    },
+    {
+      "bytes": 32443447,
+      "path": "index.html",
+      "sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 20098,
+      "path": "src/vendor/leaflet/leaflet.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 42988,
+      "path": "src/legacy/extracted/explorer.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 8469,
+      "path": "src/legacy/facility_registry_v1_1/registry.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 10931,
+      "path": "src/legacy/operator_planner_v1/planner.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 3670,
+      "path": "src/legacy/due_diligence_register_v1/register.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 3415,
+      "path": "src/legacy/analyst_assessment_v1/assessment.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 8702,
+      "path": "src/legacy/management_report_v1/layout.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 2925,
+      "path": "src/legacy/management_report_v1/report_ui.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 31702121,
+      "path": "data/public/site-evidence-data.json",
+      "sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1"
+    },
+    {
+      "bytes": 155140,
+      "path": "src/vendor/leaflet/leaflet.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 39856,
+      "path": "src/legacy/extracted/comparison.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 22741,
+      "path": "src/legacy/site_evidence_v4/explorer.js",
+      "sha256": "f7834ed30ea54d230018fc506ce9c89581160324e25b76162f96062e572a6126"
+    },
+    {
+      "bytes": 489259,
+      "path": "data/public/facility-registry-data.json",
+      "sha256": "179206f79cf2dfff7be86e5fc0924c80f26ab78b827d47394c4874e3a7a9f365"
+    },
+    {
+      "bytes": 29801,
+      "path": "src/legacy/facility_registry_v1_1/registry.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 5458,
+      "path": "data/public/operator-planner-demos.json",
+      "sha256": "fc86f6994e1768080d5c0194c4cd78b750df3b53639f757bd7cc4447a074d067"
+    },
+    {
+      "bytes": 5526,
+      "path": "data/public/operator-planner-schema.json",
+      "sha256": "a90172451e231465f280c6309e28f79f9477283b394d2e6a58ddba8754b7d7df"
+    },
+    {
+      "bytes": 25955,
+      "path": "src/legacy/operator_planner_v1/core.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 13826,
+      "path": "src/legacy/operator_planner_v1/evidence.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 10097,
+      "path": "src/legacy/operator_planner_v1/report.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 31511,
+      "path": "src/legacy/operator_planner_v1/planner.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 25988,
+      "path": "data/public/due-diligence-workspace-schema.json",
+      "sha256": "4e35f0b557638c2515d1096a8a0c04eb5135356c5a4a24f36d8d1dcd5c88018f"
+    },
+    {
+      "bytes": 19116,
+      "path": "data/public/due-diligence-task-schema.json",
+      "sha256": "38143ef3b60b4d8439e88e9d92bc6bd2fc1f3bb4ba82b10ecea7b06ac53e5bb3"
+    },
+    {
+      "bytes": 1742,
+      "path": "data/public/due-diligence-domain-mapping.json",
+      "sha256": "1b594956d5f4ddddeb8b0eb0d597bc31ffc53cf800da2c890b2e926d0aff45f8"
+    },
+    {
+      "bytes": 76571,
+      "path": "src/legacy/due_diligence_register_v1/core.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 28931,
+      "path": "src/legacy/due_diligence_register_v1/register.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 66304,
+      "path": "data/public/assessment-workspace-schema.json",
+      "sha256": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355"
+    },
+    {
+      "bytes": 40403,
+      "path": "data/public/assessment-record-schema.json",
+      "sha256": "473f73f7226c1cb15669055a44f8dd7cfa52e800c369fad9359f4b71848d1e44"
+    },
+    {
+      "bytes": 153568,
+      "path": "src/legacy/analyst_assessment_v1/core.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 39578,
+      "path": "src/legacy/analyst_assessment_v1/assessment.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 10588,
+      "path": "src/legacy/management_report_v1/layout.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 50164,
+      "path": "data/public/management-report-schema.json",
+      "sha256": "311251c01381b9cb2f100db41680b1fec837c5234715dc7742256a99284b4059"
+    },
+    {
+      "bytes": 102200,
+      "path": "src/legacy/management_report_v1/core.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 13961,
+      "path": "src/legacy/management_report_v1/report.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 2674,
+      "path": "src/product/tokens.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 43906,
+      "path": "src/product/product.css",
+      "sha256": "6a5db287258a7f364fd62fa34e0a5185871000cd4c163bed1cfa418166bd8c53"
+    },
+    {
+      "bytes": 34427,
+      "path": "src/product/product.js",
+      "sha256": "4845698774b824f1b42ac66782adfd0f1bd4492ac2d26467c23e953e3b91801c"
+    },
+    {
+      "bytes": 8085,
+      "path": "docs/USER_GUIDE.md",
+      "sha256": "6aea39d5487fe797d74f1c5ed758fcff30b763c87ffea663444427a3df6da617"
+    },
+    {
+      "bytes": 3429,
+      "path": "docs/data/README.md",
+      "sha256": "f0c7b999f522ed1c76a05890b03b70278ebf03b4eba39e7191d6d5dd2ae873a1"
+    }
+  ],
+  "presentation_adjustments": [
+    "Product title and description",
+    "Same-origin script/style/image CSP permission for extracted assets",
+    "Product startup loading state when presentation is present"
+  ],
+  "product_files": [
+    "tokens.css",
+    "product.css",
+    "product.js"
+  ],
+  "product_version": "2.0A",
+  "schema_version": "site.product.build.v1",
+  "scientific_values_recalculated": false,
+  "source_release_sha256": "01a067b664aed0ac61c65e1008d083f976955af7249292e6143c6ce722e79380"
+}

@@ -1,0 +1,58 @@
+/* Stage A: one shared map above a normal-flow management document. */
+html,body{height:auto!important;min-height:100%;overflow:visible!important}
+body{background:#f2f6f5}
+.site-header{height:auto;min-height:81px;gap:18px;flex-wrap:wrap}
+.edition h1{font-size:20px}.edition p{font-size:11px;max-width:55ch}
+.research-notice{height:auto;min-height:43px;flex-wrap:wrap}
+#explorer-workspace,#explorer-workspace.panel-collapsed{display:flex!important;flex-direction:column!important;width:100%;height:auto!important;min-height:0!important;overflow:visible!important}
+.geographical-workspace{width:100%;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;flex:none!important}
+.map-toolbar{gap:16px;flex-wrap:wrap;z-index:700;padding:14px 24px}
+.map-stage{width:100%;height:55vh;min-height:320px;max-height:90vh;flex:none!important;position:relative}
+#map.main-map{height:100%!important;min-height:0!important;max-height:none!important;width:100%}
+.map-context{padding:11px 24px}
+/* Only expanded map controls may scroll inside their bounded overlay; dashboard forms remain normal flow. */
+.map-layers,.map-legend{max-height:calc(100% - 28px);overflow-y:auto}
+#comparison-panel{width:100%;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;overscroll-behavior:auto;scrollbar-gutter:auto;border-left:0;border-top:1px solid #cfddda;padding:28px clamp(18px,3vw,48px) 40px;background:#fff}
+#comparison-panel[hidden]{display:none!important}
+.registry-tabs{position:static!important;display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px;padding:0 0 16px;border-bottom:1px solid #d4e0dc;background:#fff}
+.registry-tabs button{flex:1 1 220px;min-height:42px;font-size:13px;padding:10px 16px}
+#operator-planner-title{font-size:31px;max-width:30ch}.planner-intro,.planner-privacy,.planner-footnote,.planner-help,.planner-report-actions>p,.assessment-panel>p,.dd-register>p{max-width:100ch}
+#planner-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+#planner-form>.planner-section{align-self:start;min-width:0}
+#planner-section-identity,#planner-section-land{grid-column:1/-1}
+.planner-fields,.assessment-fields,.dd-fields{gap:16px 20px}
+.planner-field,.assessment-panel label,.dd-fields label{font-size:13px;line-height:1.5}
+.planner-field input,.planner-field textarea,.planner-field select,.assessment-panel input,.assessment-panel select,.assessment-panel textarea,.dd-fields input,.dd-fields select,.dd-fields textarea{font-size:14px;padding:10px;max-width:100%}
+.planner-field small{font-size:12px}.planner-section>summary{font-size:15px;padding:18px 0}.planner-section>summary>span{font-size:12px}
+.planner-location-grid,.planner-result-grid{gap:16px}.planner-location-card{padding:16px}.planner-location-card h3{font-size:16px}
+.planner-section-nav{flex-wrap:wrap}.planner-section-nav button{flex:0 1 auto;font-size:12px;padding:9px 14px}
+.planner-project-switch{max-width:100%;margin:20px 0}.planner-project-switch select{max-width:100%}
+.planner-report-frame{max-width:100%}
+.assessment-link-options,.assessment-snapshot,.exact-record{height:auto!important;max-height:none!important;overflow:visible!important}
+.assessment-snapshot,.exact-record{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}
+.assessment-panel{margin-top:32px;padding-top:28px}.assessment-panel h3,.dd-register h3{font-size:23px}
+.assessment-panel p,.assessment-panel li,.dd-register p,.dd-management-summary p{font-size:13px}
+.assessment-link-option small{font-size:12px}.assessment-actions{max-width:950px}
+.assessment-snapshot-fields{grid-template-columns:minmax(0,1fr);max-width:110ch}.assessment-snapshot-fields dt{font-size:13px}.assessment-snapshot-fields dd{font-size:14px;line-height:1.65}
+.dd-dashboard{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.dd-count{padding:15px}.dd-count span{font-size:12px}
+.dd-filters{grid-template-columns:repeat(4,minmax(0,1fr))}.dd-task-card{padding:17px}.dd-task-card h4{font-size:16px}
+.planner-evidence-row>summary{font-size:14px}.planner-evidence-row>div{font-size:13px;line-height:1.7}.planner-requirement-inputs{font-size:12px}
+.table-scroll,.exposure-scroll,.planner-table-scroll{max-width:100%;height:auto;max-height:none;overflow-x:auto}
+.management-context{background:#fff;border-bottom:1px solid #cddcd7;padding:16px 24px 18px}
+.management-context>h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#477268;margin-bottom:6px}
+.management-context-summary{margin:0 0 12px;line-height:1.6;font-size:13px;overflow-wrap:anywhere;max-width:120ch}
+.management-navigation{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.management-navigation a{display:inline-flex;align-items:center;min-height:36px;border:1px solid #bdcfc8;border-radius:5px;padding:7px 12px;text-decoration:none;background:#f3f7f5;font-size:12px;font-weight:650}
+.management-context .dd-steps{width:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:13px 0 0}
+.management-context .dd-steps button{font-size:12px;text-align:center;padding:12px 8px;background:#f3f7f5}
+.management-resize-region{display:flex;align-items:center;gap:16px;background:#e9f1ed;border-top:1px solid #c3d5cc;border-bottom:1px solid #c3d5cc;padding:9px 24px;flex-wrap:wrap}
+.management-resize-handle{display:flex;flex:1 1 320px;align-items:center;justify-content:center;gap:12px;min-height:35px;padding:7px 15px;border:1px solid #a4bdb0;background:#f6faf7;border-radius:6px;cursor:ns-resize;touch-action:none;user-select:none;color:#214f3e;font-size:12px;font-weight:650;scroll-margin-block:20px}
+.management-resize-handle:before{content:"";width:46px;height:8px;border-top:2px solid #4e7664;border-bottom:2px solid #4e7664;display:block;flex:none}
+.management-resize-handle:focus-visible{outline:3px solid #ad733c;outline-offset:3px}.management-resize-handle.is-resizing{background:#dcebe3;box-shadow:0 0 0 2px #799d89}
+.management-resize-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.management-resize-controls button{font-size:12px}.management-resize-controls label{display:flex;align-items:center;gap:6px;font-size:12px}.management-resize-help{font-size:11px;margin:0;color:#456456;flex:1 1 100%}
+.management-dashboard-heading{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#4a6c61;margin:0 0 18px}
+.management-footer{padding:24px clamp(18px,3vw,48px);border-top:1px solid #ccdbd5;background:#edf3ef;color:#48665a;font-size:12px;line-height:1.6}.management-footer p{max-width:110ch;margin-bottom:6px}
+.management-resizing{cursor:ns-resize;user-select:none}
+@media(max-width:900px){#planner-form{grid-template-columns:minmax(0,1fr)}#planner-form>.planner-section{grid-column:auto}.dd-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}.dd-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.management-context .dd-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.site-header{padding:16px 18px}.edition{margin-left:0}.edition h1{font-size:17px}.map-toolbar{padding:12px 18px;gap:10px}}
+@media(max-width:600px){.map-stage{height:43vh;min-height:220px;max-height:90vh}.site-header{gap:12px}.brand{flex:1 1 100%}.edition{flex:1 1 auto}.edition p{font-size:10px}.panel-toggle{font-size:11px;white-space:normal;max-width:120px}.research-notice{padding:12px 18px}.management-context{padding:14px 18px}.management-context .dd-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.management-context .dd-steps button{font-size:11px;line-height:1.45}.management-resize-region{padding:10px 18px;gap:9px}.management-resize-handle{flex-basis:100%;min-height:42px}.management-resize-controls{justify-content:space-between;width:100%}.management-resize-help{font-size:11px}.assessment-fields,.dd-fields,.dd-filters,.planner-fields,.planner-location-grid,.assessment-actions{grid-template-columns:minmax(0,1fr)}.assessment-wide,.dd-wide,.planner-field.wide{grid-column:auto}.map-toolbar .map-heading{flex:1 1 100%}.view-controls{max-width:100%}.map-layers{right:9px;top:9px;max-width:calc(100% - 18px)}.map-legend{width:210px;left:9px;bottom:12px}.map-context{padding:10px 18px}#operator-planner-title{font-size:27px}.registry-tabs button{flex-basis:100%}.dd-task-card{padding:14px}.planner-file-actions,.planner-actions{gap:7px;flex-wrap:wrap}.planner-file-actions button,.planner-actions button{white-space:normal;max-width:100%}}
+@media print{.management-context,.management-resize-region,.management-footer,.geographical-workspace{display:none!important}#comparison-panel{padding:0!important;border:0}.assessment-link-options,.assessment-snapshot,.exact-record{max-height:none!important;overflow:visible!important}}

@@ -1,0 +1,44 @@
+# Generated deployment output and local runtime state
+/dist/
+/node_modules/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+/.vercel/
+/.netlify/
+
+# Research archives and confidential working records do not belong in this repo.
+/Datasets/
+/data_cache/
+/backups/
+/.facility_registry_v1_1_internal/
+/private/
+/workspaces/
+*.xlsx
+*.xls
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.pbf
+*.zip
+
+# Local research freeze candidate.
+/releases/2.0A.1/
+
+# Screenshots, performance traces and machine-local test output are reproducible.
+/qa/browser/
+/qa/historical/logs/
+/qa/historical/*.log
+/qa/isolated-build/
+/qa/preservation/before.json
+/qa/preservation/after.json
+/qa/results/repository_handoff.json
+
+# Authored QA summaries and build manifests remain tracked.

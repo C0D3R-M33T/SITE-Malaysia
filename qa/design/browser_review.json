@@ -1,0 +1,190 @@
+{
+  "gate": "A",
+  "scope": "Design prototype only; no functional workflow claims",
+  "reviewer": "Independent product QA agent",
+  "in_app_browser": "Fresh root attempt failed before navigation: Cannot redefine property: process. Native Chrome CDP used.",
+  "checks": [
+    {
+      "name": "Five primary destinations use one navigation region",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First use explicitly offers blank, fictional and import choices",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Prototype is visibly labelled as a design illustration",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Desktop welcome stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop overview stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop explore stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop compare stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop investigate stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop reports stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop methods stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Desktop files stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Facility context is an Explore subview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment is an Investigate subview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report empty state opens the assessment subview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Tablet layout has no page overflow",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Mobile welcome stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Mobile overview stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Mobile explore stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Mobile investigate stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Mobile reports stays inside viewport",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Keyboard-focused navigation has a visible outline",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "screenshots": [
+    "desktop_welcome.png",
+    "desktop_overview.png",
+    "desktop_explore.png",
+    "desktop_investigate.png",
+    "desktop_reports.png",
+    "tablet_explore.png",
+    "mobile_welcome.png",
+    "mobile_overview.png",
+    "mobile_explore.png"
+  ],
+  "browser": {
+    "Browser": "Chrome/157.0.8103.52",
+    "File-Path-Style": "posix",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "V8-Version": "15.7.112.23",
+    "WebKit-Version": "537.36 (@0985600c06a688b9c669e74afde7dacd5aaed047)"
+  },
+  "prototype_sha256": "a06bb5fc9ed879324ff28cd7b582e3a148831bee633177fa2ff0a6846ab09880",
+  "tokens_sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7",
+  "passed": true,
+  "application_errors": [],
+  "console_errors": [],
+  "check_count": 21
+}
