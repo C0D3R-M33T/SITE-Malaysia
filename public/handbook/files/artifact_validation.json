@@ -1,0 +1,499 @@
+{
+  "schema_version": "site.handbook.independent-artifact-validation.v1",
+  "client_audit_date": "2026-11-17",
+  "timezone": "Asia/Kuala_Lumpur",
+  "scope": "Read-only current CommonJS core validation, renderer reconstruction, local hashes and inspection of browser execution record; no browser launched by independent reviewer.",
+  "application_changes_performed": false,
+  "configuration_changes_performed": false,
+  "dataset_changes_performed": false,
+  "external_requests_performed": false,
+  "workspaces": [
+    {
+      "file": "03-finalised-base-workspace.json",
+      "sha256": "9770487e7242d6779047dc179d0f6c54dae790edc88e72d71b438ca3885c3c86",
+      "valid": true,
+      "errors": [],
+      "roundtrip_valid": true,
+      "projects": [
+        {
+          "name": "FICTIONAL \u2014 Harbour Learning DC",
+          "fictional_flag": false,
+          "selected_cells": {
+            "A": "JNS-00520",
+            "B": "JNS-00910"
+          },
+          "requested_grid_connection_mw": 80,
+          "resource_values": {
+            "annual_it_energy_mwh": 210240,
+            "annual_facility_energy_mwh": 294336,
+            "annual_site_water_litres": 105120000,
+            "average_daily_water_m3": 288
+          },
+          "task_count": 21,
+          "current_stale_task_count": 0,
+          "reference_count": 1,
+          "assessments": [
+            {
+              "revision": 1,
+              "scope": "comparison",
+              "lifecycle": "finalised",
+              "disposition": "hold_pending_evidence",
+              "snapshot_requested_grid_connection_mw": 80,
+              "evidence_row_count": 24,
+              "linked_task_count": 21,
+              "linked_reference_count": 1,
+              "source_product_count": 4,
+              "operator_sections": [
+                "identity",
+                "electrical",
+                "water",
+                "cooling",
+                "telecom",
+                "land"
+              ],
+              "predecessor_id": null,
+              "superseded_by_id": null,
+              "snapshot_stale_task_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "07-revised-workspace-with-history.json",
+      "sha256": "b3f767b33b43ffa7ef955ef83842a6631a96912fbfef151f67d5ee7489b3b737",
+      "valid": true,
+      "errors": [],
+      "roundtrip_valid": true,
+      "projects": [
+        {
+          "name": "FICTIONAL \u2014 Harbour Learning DC",
+          "fictional_flag": false,
+          "selected_cells": {
+            "A": "JNS-00520",
+            "B": "JNS-00910"
+          },
+          "requested_grid_connection_mw": 120,
+          "resource_values": {
+            "annual_it_energy_mwh": 210240,
+            "annual_facility_energy_mwh": 294336,
+            "annual_site_water_litres": 105120000,
+            "average_daily_water_m3": 288
+          },
+          "task_count": 21,
+          "current_stale_task_count": 8,
+          "reference_count": 1,
+          "assessments": [
+            {
+              "revision": 1,
+              "scope": "comparison",
+              "lifecycle": "finalised",
+              "disposition": "hold_pending_evidence",
+              "snapshot_requested_grid_connection_mw": 80,
+              "evidence_row_count": 24,
+              "linked_task_count": 21,
+              "linked_reference_count": 1,
+              "source_product_count": 4,
+              "operator_sections": [
+                "identity",
+                "electrical",
+                "water",
+                "cooling",
+                "telecom",
+                "land"
+              ],
+              "predecessor_id": null,
+              "superseded_by_id": "assessment-a82b225766364c3a9e204d76551c8247",
+              "snapshot_stale_task_count": 0
+            },
+            {
+              "revision": 2,
+              "scope": "comparison",
+              "lifecycle": "finalised",
+              "disposition": "hold_pending_evidence",
+              "snapshot_requested_grid_connection_mw": 120,
+              "evidence_row_count": 24,
+              "linked_task_count": 21,
+              "linked_reference_count": 1,
+              "source_product_count": 4,
+              "operator_sections": [
+                "identity",
+                "electrical",
+                "water",
+                "cooling",
+                "telecom",
+                "land"
+              ],
+              "predecessor_id": "assessment-ec9d56ff2f9b4caaa0def3e125f2b549",
+              "superseded_by_id": null,
+              "snapshot_stale_task_count": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "12-all-projects-with-demonstrations.json",
+      "sha256": "8c74b0fad034fad02cd2200abfba2c3f0fe6fb919a3fd4966271ebabe1efaa54",
+      "valid": true,
+      "errors": [],
+      "roundtrip_valid": true,
+      "projects": [
+        {
+          "name": "FICTIONAL \u2014 Harbour Learning DC",
+          "fictional_flag": false,
+          "selected_cells": {
+            "A": "JNS-00520",
+            "B": "JNS-00910"
+          },
+          "requested_grid_connection_mw": 120,
+          "resource_values": {
+            "annual_it_energy_mwh": 210240,
+            "annual_facility_energy_mwh": 294336,
+            "annual_site_water_litres": 105120000,
+            "average_daily_water_m3": 288
+          },
+          "task_count": 21,
+          "current_stale_task_count": 8,
+          "reference_count": 1,
+          "assessments": [
+            {
+              "revision": 1,
+              "scope": "comparison",
+              "lifecycle": "finalised",
+              "disposition": "hold_pending_evidence",
+              "snapshot_requested_grid_connection_mw": 80,
+              "evidence_row_count": 24,
+              "linked_task_count": 21,
+              "linked_reference_count": 1,
+              "source_product_count": 4,
+              "operator_sections": [
+                "identity",
+                "electrical",
+                "water",
+                "cooling",
+                "telecom",
+                "land"
+              ],
+              "predecessor_id": null,
+              "superseded_by_id": "assessment-a82b225766364c3a9e204d76551c8247",
+              "snapshot_stale_task_count": 0
+            },
+            {
+              "revision": 2,
+              "scope": "comparison",
+              "lifecycle": "finalised",
+              "disposition": "hold_pending_evidence",
+              "snapshot_requested_grid_connection_mw": 120,
+              "evidence_row_count": 24,
+              "linked_task_count": 21,
+              "linked_reference_count": 1,
+              "source_product_count": 4,
+              "operator_sections": [
+                "identity",
+                "electrical",
+                "water",
+                "cooling",
+                "telecom",
+                "land"
+              ],
+              "predecessor_id": "assessment-ec9d56ff2f9b4caaa0def3e125f2b549",
+              "superseded_by_id": null,
+              "snapshot_stale_task_count": 8
+            }
+          ]
+        },
+        {
+          "name": "Fictional small enterprise scenario",
+          "fictional_flag": true,
+          "selected_cells": {
+            "A": null,
+            "B": null
+          },
+          "requested_grid_connection_mw": 5,
+          "resource_values": {
+            "annual_it_energy_mwh": 8760,
+            "annual_facility_energy_mwh": 13140,
+            "annual_site_water_litres": 7008000,
+            "average_daily_water_m3": 19.2
+          },
+          "task_count": 0,
+          "current_stale_task_count": 0,
+          "reference_count": 0,
+          "assessments": []
+        },
+        {
+          "name": "Fictional medium colocation scenario",
+          "fictional_flag": true,
+          "selected_cells": {
+            "A": null,
+            "B": null
+          },
+          "requested_grid_connection_mw": 40,
+          "resource_values": {
+            "annual_it_energy_mwh": 113880,
+            "annual_facility_energy_mwh": 159432,
+            "annual_site_water_litres": 113880000,
+            "average_daily_water_m3": 312
+          },
+          "task_count": 0,
+          "current_stale_task_count": 0,
+          "reference_count": 0,
+          "assessments": []
+        },
+        {
+          "name": "Fictional hyperscale scenario",
+          "fictional_flag": true,
+          "selected_cells": {
+            "A": null,
+            "B": null
+          },
+          "requested_grid_connection_mw": 120,
+          "resource_values": {
+            "annual_it_energy_mwh": 525600,
+            "annual_facility_energy_mwh": 709560,
+            "annual_site_water_litres": 315360000,
+            "average_daily_water_m3": 864
+          },
+          "task_count": 0,
+          "current_stale_task_count": 0,
+          "reference_count": 0,
+          "assessments": []
+        }
+      ]
+    }
+  ],
+  "memoranda": [
+    {
+      "file": "05-base-memorandum.json",
+      "sha256": "3308081f9bd581bef58c22d888f9143a9cdff8a72f5d658bed4919c1e700c9e8",
+      "valid": true,
+      "errors": [],
+      "source_revision": 1,
+      "source_requested_grid_connection_mw": 80,
+      "resource_values": {
+        "annual_it_energy_mwh": 210240,
+        "annual_facility_energy_mwh": 294336,
+        "annual_site_water_litres": 105120000,
+        "average_daily_water_m3": 288
+      },
+      "current_requested_grid_connection_mw": 80,
+      "requires_reassessment": false,
+      "changed_dependency_groups": []
+    },
+    {
+      "file": "06-original-assessment-after-change.json",
+      "sha256": "eebab79cbe05f77998f6c913e5f9b3b5f53e12ac1aeb551c3a8dce1d59b58700",
+      "valid": true,
+      "errors": [],
+      "source_revision": 1,
+      "source_requested_grid_connection_mw": 80,
+      "resource_values": {
+        "annual_it_energy_mwh": 210240,
+        "annual_facility_energy_mwh": 294336,
+        "annual_site_water_litres": 105120000,
+        "average_daily_water_m3": 288
+      },
+      "current_requested_grid_connection_mw": 120,
+      "requires_reassessment": true,
+      "changed_dependency_groups": [
+        "project_requirements_json",
+        "evidence_json",
+        "tasks_json"
+      ]
+    },
+    {
+      "file": "09-revised-memorandum.json",
+      "sha256": "5151391f7652cd3503eee95ee694d908a1ae3a665d5bac645644ff28320ad961",
+      "valid": true,
+      "errors": [],
+      "source_revision": 2,
+      "source_requested_grid_connection_mw": 120,
+      "resource_values": {
+        "annual_it_energy_mwh": 210240,
+        "annual_facility_energy_mwh": 294336,
+        "annual_site_water_litres": 105120000,
+        "average_daily_water_m3": 288
+      },
+      "current_requested_grid_connection_mw": 120,
+      "requires_reassessment": false,
+      "changed_dependency_groups": []
+    }
+  ],
+  "comparisons": {
+    "base_memorandum_html_matches_json_renderer": true,
+    "base_report_source_matches_base_workspace": true,
+    "changed_report_source_matches_original_report": true,
+    "revised_report_source_matches_revised_workspace": true,
+    "old_snapshot_unchanged": true,
+    "old_assessment_changed_fields": [
+      "superseded_by_id"
+    ]
+  },
+  "build_identity": {
+    "product_version": "2.0A",
+    "source_input_count": 39,
+    "deployed_artifact_count": 42,
+    "html_bytes": 32443447,
+    "html_sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11",
+    "source_input_mismatches": [],
+    "deployed_artifact_mismatches": []
+  },
+  "browser_record_summary": {
+    "observed_check_count": 58,
+    "observed_true_checks": 57,
+    "observed_false_checks": [
+      {
+        "name": "Actual pointer changes A from00021to00520",
+        "passed": false,
+        "detail": {
+          "passed": false,
+          "selected": {
+            "A": "JNS-00021",
+            "B": "JNS-00910"
+          },
+          "visibleview": "explore"
+        }
+      }
+    ],
+    "later_pointer_settled_check": {
+      "name": "Verified pointer selection after settled map rendering",
+      "passed": true,
+      "detail": true
+    },
+    "application_errors": [],
+    "console_errors": [],
+    "request_initiation_event_count": 441,
+    "attempted_https_tile_event_count": 352,
+    "request_methods": [
+      "GET"
+    ],
+    "qualification": "Request initiation events do not demonstrate completed external responses. The early failed pointer-timing check remains recorded despite later success; do not claim all raw checks passed."
+  },
+  "portable_tests_previously_run_in_this_handbook_task": {
+    "node_passed": 25,
+    "python_passed": 15,
+    "total_passed": 40,
+    "command": "PYTHONDONTWRITEBYTECODE=1 npm test",
+    "python_seconds": 6.77,
+    "side_effect_scope": "Detached temporary source copy/build and ephemeral loopback HTTP; repository dist not replaced."
+  },
+  "requirements_report": {
+    "json_file": "11-alternative-requirements-report.json",
+    "html_file": "10-alternative-requirements-report.html",
+    "json_sha256": "38d1b16d8412d908cbe39579690a0c2247da703aca7b41ae70196d2c825988bf",
+    "html_sha256": "9aaa70ea49e38650a6000dcaa2de6972abad8c37aa1eb5050c36fceec0dbe2b8",
+    "project_valid": true,
+    "json_exactly_equals_current_rebuild": true,
+    "html_exactly_equals_current_renderer": true,
+    "resource_values": {
+      "annual_it_energy_mwh": 140160,
+      "annual_facility_energy_mwh": 182208,
+      "annual_site_water_litres": 28032000,
+      "average_daily_water_m3": 76.8
+    }
+  },
+  "intermediate_change": {
+    "requested_grid_connection_mw": 120,
+    "stale_tasks_before_review": [
+      {
+        "scope": "A",
+        "domain": "electricity"
+      },
+      {
+        "scope": "A",
+        "domain": "water"
+      },
+      {
+        "scope": "A",
+        "domain": "cooling"
+      },
+      {
+        "scope": "A",
+        "domain": "regulatory"
+      },
+      {
+        "scope": "B",
+        "domain": "electricity"
+      },
+      {
+        "scope": "B",
+        "domain": "water"
+      },
+      {
+        "scope": "B",
+        "domain": "cooling"
+      },
+      {
+        "scope": "B",
+        "domain": "regulatory"
+      },
+      {
+        "scope": "project",
+        "domain": "other"
+      }
+    ]
+  },
+  "fictional_reference": [
+    {
+      "scope": "A",
+      "domain": "water",
+      "enquiry_status": "under_review",
+      "evidence_status": "reviewed_insufficient",
+      "evidence_review_notes": "FICTIONAL note discusses average300m3/day only. Peak600m3/day,30% reclaimed share, seasonal reliability and quality remain unconfirmed.",
+      "references": [
+        {
+          "title": "FICTIONAL water response WAT-01",
+          "provider": "Training water provider \u2014 fictional",
+          "reference_date": "2026-11-17",
+          "source_url_or_local_reference": "Training note WAT-01 \u2014 invented example",
+          "limitations": "Fictional average-demand discussion only; no peak supply, reclaimed share or actual provider commitment.",
+          "authority": "No authority \u2014 training example",
+          "instrument_identifier": "FICTIONAL-WAT-01",
+          "jurisdiction": "Training Johor case; parcel unknown",
+          "applicability_enquiry": "Ask a real provider about the actual parcel and requirements.",
+          "document_reviewed": true,
+          "reference_id": "2d131182-75f7-4a84-b404-0e25e5f0b8f9"
+        }
+      ]
+    }
+  ],
+  "final_browser_record_summary": {
+    "checks": 58,
+    "passed": 57,
+    "initial_failed_checks": [
+      "Actual pointer changes A from00021to00520"
+    ],
+    "corrective_checks": [
+      {
+        "name": "Verified pointer selection after settled map rendering",
+        "passed": true,
+        "detail": true
+      },
+      {
+        "name": "Actual pointer selects B after distinct target choice",
+        "passed": true,
+        "detail": true
+      }
+    ],
+    "note": "Raw initial map-target timing failure retained;later actual pointer checks passed.The initially named preservation/selection checks alone did not prove a pointer occurred;the later changed-selection checks are the relevant evidence."
+  },
+  "keyboard_resize": {
+    "scope": "Actual Chrome CDP native keyboard events against the focused resize handle",
+    "before": 550,
+    "after_arrow_down": 570,
+    "after_home": 320,
+    "after_end": 900,
+    "passed": true,
+    "map_count": 1
+  },
+  "final_document_checks": {
+    "markdown_words": 26745,
+    "chapters": 27,
+    "application_screenshots": 21,
+    "local_link_missing": [],
+    "html_reading_check_passed": true,
+    "product_input_and_artifact_hash_mismatches": [],
+    "application_source_unchanged": true
+  }
+}

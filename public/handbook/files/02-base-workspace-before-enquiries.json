@@ -1,0 +1,86 @@
+{
+  "schema_version": "site.analyst.assessment-workspace.v1",
+  "workspace_id": "assessment-workspace-58c8b82fb5f94e15b007174971fa82de",
+  "active_project_id": "4af938d6-0283-4553-ad35-347842d79128",
+  "projects": [
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "4af938d6-0283-4553-ad35-347842d79128",
+        "fictional": false,
+        "identity": {
+          "name": "FICTIONAL — Harbour Learning DC",
+          "category": "colocation",
+          "development_type": "new_development",
+          "commissioning_year": 2028,
+          "preferred_state": "Johor",
+          "description": "Training only. All project inputs, contacts, responses and judgements are fictional. Geographical observations are frozen public evidence."
+        },
+        "electrical": {
+          "it_design_load_mw": 40,
+          "peak_facility_demand_mw": 60,
+          "requested_grid_connection_mw": 80,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "Fictional N+1 equipment redundancy; utility arrangement unconfirmed.",
+          "preferred_connection_voltage_kv": 132,
+          "annual_average_utilisation_pct": 60,
+          "annual_pue": 1.4,
+          "onsite_renewable_capacity_mw": 5,
+          "onsite_renewable_annual_mwh": 8000,
+          "backup_generation_capacity_mw": 60
+        },
+        "water": {
+          "average_daily_demand_m3": 300,
+          "peak_daily_supply_m3": 600,
+          "annual_wue_l_per_kwh": 0.5,
+          "preferred_sources": [
+            "potable_utility",
+            "reclaimed"
+          ],
+          "minimum_reclaimed_share_pct": 30,
+          "cooling_water_quality": "Fictional: engineer to specify treatment and equipment limits.",
+          "supply_redundancy": "Fictional: assess independent supply and storage; availability unknown."
+        },
+        "cooling": {
+          "system_type": "hybrid",
+          "operating_conditions": "Fictional hybrid concept; temperature and humidity limits await design.",
+          "redundancy_requirements": "Fictional N+1 cooling equipment.",
+          "efficiency_assumptions": "PUE1.4 and WUE0.5 are separate annual assumptions, not guaranteed by category."
+        },
+        "telecom": {
+          "minimum_carrier_count": 3,
+          "route_diversity_requirements": "Fictional: two physically separate routes and three carrier services require verification.",
+          "latency_requirement_ms": 5,
+          "redundancy_preference": "Fictional diverse entry and failover; endpoints and test conditions to be agreed."
+        },
+        "land": {
+          "required_area_ha": 20,
+          "expansion_area_ha": 10,
+          "phase_count": 2,
+          "phases": [
+            {
+              "name": "Phase 1 training opening",
+              "future_power_demand_mw": 20,
+              "commissioning_year": 2028
+            },
+            {
+              "name": "Phase 2 training expansion",
+              "future_power_demand_mw": 20,
+              "commissioning_year": 2030
+            }
+          ]
+        },
+        "selected_cells": {
+          "A": "JNS-00520",
+          "B": "JNS-00910"
+        }
+      },
+      "register": {
+        "schema_version": "site.due_diligence.register.v1",
+        "project_id": "4af938d6-0283-4553-ad35-347842d79128",
+        "tasks": []
+      },
+      "assessments": []
+    }
+  ]
+}

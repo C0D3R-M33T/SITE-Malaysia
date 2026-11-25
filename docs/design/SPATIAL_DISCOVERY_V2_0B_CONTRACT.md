@@ -1,6 +1,8 @@
-# Spatial Discovery v2.0B — design-only integration contract
+# Spatial Discovery v2.0B
 
-Status: proposal only. Product Experience v2.0A implements presentation and navigation. It supplies no discovery algorithm, new suitability score, shortlist model or location recommendation.
+The first implementation in Explore filters the published grid by region and optional straight-line distance limits. It orders matching scored cells by the selected frozen preset, breaks ties by cell ID and shows the first five. The visible breakdown uses the original component values and weights. Unknown distance, unavailable score and out-of-coverage cases are reported distinctly.
+
+The project brief supplies the preferred state and the requirements to verify. The ranking uses only qualifying-substation proximity, major-road proximity and modelled population density. The map reuses the original Leaflet instance and comparison controller. Explicit assignments use the existing A/B fields. Search settings belong to the current browser view.
 
 ## Proposed integration boundary
 

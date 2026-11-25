@@ -13,6 +13,7 @@ import threading
 import unittest
 from functools import partial
 from http.server import ThreadingHTTPServer
+from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
 
@@ -23,9 +24,15 @@ class Markup(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=False)
         self.ids=[]; self.assets=[]; self.policy=''; self.data={}; self.current=None
+        self.links = []
+        self.images = []
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
         if 'id' in attrs:self.ids.append(attrs['id'])
+        if tag == 'a' and attrs.get('href'):
+            self.links.append(attrs['href'])
+        if tag == 'img' and attrs.get('src'):
+            self.images.append(attrs['src'])
         if tag=='script' and attrs.get('src'):self.assets.append(attrs['src'])
         if tag=='link' and attrs.get('rel')=='stylesheet':self.assets.append(attrs['href'])
         if tag=='meta' and attrs.get('http-equiv')=='Content-Security-Policy':self.policy=attrs['content']
@@ -73,6 +80,9 @@ class PublicationTests(unittest.TestCase):
             expected=(self.checkout/block['path']).read_bytes()
             ident=block['attributes'].split('id="',1)[1].split('"',1)[0]
             self.assertEqual(self.markup.data[ident].encode(),expected,ident)
+    def test_automation_brief_is_bundled_from_the_published_handbook_file(self):
+        source = self.checkout / 'public/handbook/files/01-base-project-brief.json'
+        self.assertEqual(json.loads(self.markup.data['automation-demo-brief']), json.loads(source.read_text()))
     def test_frozen_scripts_and_styles_are_present_with_exact_original_hashes(self):
         expected={b['sha256'] for b in self.manifest['blocks'] if b['kind'] in ('script','style')}
         actual={hashlib.sha256((self.output/p).read_bytes()).hexdigest() for p in self.markup.assets}
@@ -91,6 +101,25 @@ class PublicationTests(unittest.TestCase):
     def test_full_workspace_and_public_registry_downloads_exist(self):
         for name in ('examples/fictional_assessment_workspace.json','examples/fictional_due_diligence_workspace.json','facility_registry_v1_1/facility_directory.csv','facility_registry_v1_1/registry_statistics.json'):
             self.assertTrue((self.output/name).is_file(),name)
+    def test_handbook_links_resolve_under_a_project_path(self):
+        handbook = self.output / 'handbook/index.html'
+        markup = Markup()
+        markup.feed(handbook.read_text(encoding='utf-8'))
+        self.assertIn('../index.html', markup.links)
+        self.assertIn('files/07-revised-workspace-with-history.json', markup.links)
+        self.assertTrue(markup.images)
+        prefix = '/SITE-Malaysia/'
+        base = 'https://example.invalid' + prefix + 'handbook/index.html'
+        links = [href for href in markup.links if urlsplit(href).scheme not in ('http', 'https')]
+        for reference in links + markup.images:
+            with self.subTest(reference=reference):
+                url = urlsplit(urljoin(base, reference))
+                self.assertEqual(url.netloc, 'example.invalid')
+                self.assertTrue(url.path.startswith(prefix))
+                target = self.output / unquote(url.path[len(prefix):])
+                self.assertTrue(target.is_file())
+                if target == handbook and url.fragment:
+                    self.assertIn(unquote(url.fragment), markup.ids)
     def test_build_does_not_publish_research_inputs_source_code_or_git(self):
         for p in self.output.rglob('*'):
             self.assertFalse(set(p.relative_to(self.output).parts)&{'.git','Datasets','.facility_registry_v1_1_internal','node_modules','.venv'})
@@ -104,7 +133,8 @@ class PublicationTests(unittest.TestCase):
         for a in m['artifacts']:
             raw=(self.output/a['path']).read_bytes();self.assertEqual(len(raw),a['bytes']);self.assertEqual(hashlib.sha256(raw).hexdigest(),a['sha256'])
     def test_public_http_entry_and_download_are_served(self):
-        for path in ('/','/examples/fictional_assessment_workspace.json','/facility_registry_v1_1/facility_directory.csv'):
+        for path in ('/', '/handbook/', '/handbook/files/07-revised-workspace-with-history.json',
+                     '/examples/fictional_assessment_workspace.json', '/facility_registry_v1_1/facility_directory.csv'):
             with urlopen(self.url+path,timeout=10) as response:
                 self.assertEqual(response.status,200);self.assertEqual(response.headers['X-Content-Type-Options'],'nosniff')
     def test_directory_listing_and_nonpublic_sources_are_unavailable(self):

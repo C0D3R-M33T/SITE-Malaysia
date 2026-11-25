@@ -1,0 +1,9 @@
+{
+  "scope": "Current public payload all cells/four original scenarios;independent Python math",
+  "cells": 1144,
+  "rankable": 1031,
+  "scenario_score_comparisons": 4124,
+  "maximum_absolute_residual_points": 2.842170943040401e-14,
+  "rankability_null_or_score_mismatches": [],
+  "payload_sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1"
+}

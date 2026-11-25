@@ -16,6 +16,12 @@ npm run preview
 
 Open `http://127.0.0.1:8005/`. `npm run dev` builds and starts the same preview. The equivalent build without npm is `python3 tools/build.py`. The preview serves only `dist/`, binds to loopback and has no project-data receiver.
 
+Open **Handbook** in the app toolbar for the beginner walkthrough, screenshots and practice downloads.
+
+Choose **Automate the process** on the homepage to run the fictional Harbour Learning DC brief and open its one-page decision brief. Download the brief as HTML or save it as a PDF through the print dialog. **Review the investigation** opens each step and the editable workspace export.
+
+Use **Find candidate areas** from an active project to search Johor and Negeri Sembilan with the published score presets and optional distance limits. The shortlist explains each score and lets you assign candidates to A or B.
+
 ## Repository map
 
 | Directory | Responsibility |
@@ -24,7 +30,7 @@ Open `http://127.0.0.1:8005/`. `npm run dev` builds and starts the same preview.
 | `src/legacy/` | Preserved functional modules and the small baseline HTML template. Package names retain their original schema/API ownership. |
 | `src/vendor/` | Pinned Leaflet code and styles, including its original licence. |
 | `data/public/` | Frozen public scientific/evidence payloads and runtime schemas. |
-| `public/` | Explicitly published example files and public facility downloads. |
+| `public/` | The beginner handbook, fictional examples and public facility downloads. |
 | `tools/` | Independent build, bounded static preview and publication/preservation checks. |
 | `tests/` | Independent product and preserved-contract checks. |
 | `docs/` | Product design, architecture, operation, data and deployment guidance. |

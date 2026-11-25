@@ -20,11 +20,11 @@ data and runtime modules. It does not require the original research directory.
 
 ## First use
 
-Choose **Create project**, **Open fictional examples**, or **Import workspace**.
+Choose **Automate the process**, **Create project**, **Open fictional examples**, or **Import workspace**.
 No fictional project is automatically selected. A new project has blank numeric
 requirements; selecting a category never supplies engineering assumptions.
 
-The demonstration button adds three fictional project briefs. For a fuller
+**Open fictional examples** adds three fictional project briefs. For a fuller
 walkthrough with enquiries and finalised assessments, open **Workspace files**,
 download the complete demonstration workspace and import it. The catalogue is
 a reading aid, not an importable workspace. Fixed demonstration cell selections
@@ -33,6 +33,14 @@ exercise the software; they are not recommended sites.
 The active-project selector is always available once a project exists. The
 toolbar also shows the project's A/B selections and whether work needs export.
 A visible label identifies a fictional demonstration.
+
+### One-click demonstration
+
+Press **Automate the process** to load the fictional Harbour Learning DC project brief. The app ranks its Johor candidates using the published Baseline score, compares the first two, prepares the open enquiries and saves a fictional assessment. The one-page decision brief shows which area to investigate first, the fallback and what needs human verification.
+
+Use **Download brief** for a standalone HTML file or **Print / Save as PDF** for a printable copy. Open **Review the investigation** for the project brief, candidate areas, comparison and open enquiries, or use **Export demo workspace** to save those records and the editable assessment. Open **Technical reports** for the full screening memorandum and supporting evidence.
+
+From Overview, press **Automate the process** again to reopen the saved demo assessment and prepare its report in the current session.
 
 ## Overview
 
@@ -56,6 +64,18 @@ capacity, peak demand, direct water requirements and generation remain separate
 operator statements. No available supply or peak demand is inferred.
 
 ## Explore
+
+### Find candidate areas
+
+Open **Find candidate areas** from the project overview or **Find candidates** in Explore. The search starts with your project's preferred state and the baseline score preset. Set an explicit search region to look elsewhere within Johor and Negeri Sembilan. A preferred state outside those two areas shows a coverage message.
+
+Choose one of four published presets and, if useful, set maximum straight-line distances to a qualifying substation and a major road. Press **Find candidates** to apply the settings. The shortlist shows up to five scored cells in descending order. Cells without a published score are counted separately and remain available on the map.
+
+Open **Score breakdown** to see the mapped indicators and their contributions. The scores use substation proximity, road proximity and modelled population density. Your stated utility, land and connectivity needs are shown for verification, and source-specific flood evidence is available in Compare.
+
+Use **Show on map** to inspect a suggestion, or assign it with **Use as A** or **Use as B**. You can combine a suggestion with any cell you pick in **Areas**. Export the workspace to retain those A/B choices.
+
+### Areas and facility context
 
 The existing map opens on the Johor and Negeri Sembilan analytical coverage.
 Select the A or B map target and click a screening cell, or use the searchable

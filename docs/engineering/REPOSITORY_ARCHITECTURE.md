@@ -34,7 +34,11 @@ The product presentation composes existing DOM controls and public APIs. Project
 
 `src/product/product.js` owns the current destination/subview, disclosure and presentation state. It moves the actual existing controls into Overview, Explore, Compare, Investigate and Reports, with Data & Methods and workspace file operations kept separately accessible. It reads `OperatorPlannerApp`, `SiteExplorerV4App`, `DueDiligenceApp`, `AnalystAssessmentApp` and `ManagementReportApp`; those modules retain their record ownership, selection logic, validation, file contracts and historical snapshots. Existing event handlers and lifecycle guards stay attached to the moved controls.
 
-The build requires all three product files, validates `docs/design/GATE_A_ACCEPTANCE.json` and checks the exact accepted prototype, tokens, specifications and independent design browser record. This is an engineering/design acceptance gate; it does not assert user or practitioner acceptance. The build copies the three Data & Methods documents to explicit public paths. The final publication check rejects missing documentation links.
+`src/product/spatial-discovery.js` filters and ranks cells against the existing published scores. It owns the search view settings and hands explicit A/B choices to the existing map controller.
+
+`src/product/automated-demo.js` assembles a validated fictional Harbour Learning DC workspace from the bundled handbook brief. It installs the project through the existing assessment workspace importer and prepares a report from the saved fictional assessment. The runtime keeps a reference to that demo for repeat runs in the current session.
+
+The build requires the product files listed in `tools/build.py`, validates `docs/design/GATE_A_ACCEPTANCE.json` and checks the exact accepted prototype, tokens, specifications and independent design browser record. This is an engineering/design acceptance gate. The build copies the three Data & Methods documents to explicit public paths. The final publication check rejects missing documentation links.
 
 ## Exact preservation and output transformation
 

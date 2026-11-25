@@ -1,0 +1,9 @@
+{
+  "scope": "Actual Chrome CDP native keyboard events against the focused resize handle",
+  "before": 550,
+  "after_arrow_down": 570,
+  "after_home": 320,
+  "after_end": 900,
+  "passed": true,
+  "map_count": 1
+}

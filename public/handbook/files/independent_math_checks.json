@@ -1,0 +1,32 @@
+{
+  "distances_km": {
+    "comparisons": 10,
+    "maximum_absolute_residual": 0.0
+  },
+  "population_people": {
+    "comparisons": 5,
+    "maximum_absolute_residual": 0.0
+  },
+  "flood_area_m2": {
+    "comparisons": 178,
+    "maximum_absolute_residual": 7.450580596923828e-09
+  },
+  "flood_depth_m": {
+    "comparisons": 98,
+    "maximum_absolute_residual": 2.220446049250313e-16
+  },
+  "flood_fraction": {
+    "comparisons": 78,
+    "maximum_absolute_residual": 3.3306690738754696e-16
+  },
+  "flood_integral_m3": {
+    "comparisons": 20,
+    "maximum_absolute_residual": 1.1641532182693481e-10
+  },
+  "score_points": {
+    "comparisons": 20,
+    "maximum_absolute_residual": 7.105427357601002e-15
+  },
+  "count_mismatches": 0,
+  "null_mismatches": 0
+}

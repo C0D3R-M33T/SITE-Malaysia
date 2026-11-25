@@ -1,0 +1,278 @@
+{
+  "schema_version": "site.beginner-handbook.files.v1",
+  "client_date": "2026-11-17",
+  "application_version": "2.0A",
+  "scope": "Handbook and generated teaching outputs only;no original scientific datasets or application source included.",
+  "files": [
+    {
+      "path": "SITE_MALAYSIA_COMPLETE_BEGINNER_HANDBOOK.md",
+      "bytes": 186770,
+      "sha256": "fda4d36421c4cd190959fddc03ed26c855fec8a92bffbfc5e2b8f6416401318c"
+    },
+    {
+      "path": "SITE_MALAYSIA_COMPLETE_BEGINNER_HANDBOOK.html",
+      "bytes": 4069116,
+      "sha256": "8a578fdaffe612cadd83cecbef968b9f57f70bc07dbc3435d2c2913efa9b60f8"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/01-base-project-brief.json",
+      "bytes": 2542,
+      "sha256": "75bcd49cf8b87e157e3a94e23058b4cb95be24b2cc0395e524a3227f5fb24111"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/01-welcome.png",
+      "bytes": 112086,
+      "sha256": "184442c8b69c2a714708ea59f8586719bd8ceefeda3db68565da7b547c19d142"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/02-base-workspace-before-enquiries.json",
+      "bytes": 3409,
+      "sha256": "e68d516428673b16f63c62fa7721335c72e57043766abeec21c1f904d60bb2bd"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/02-project-brief.png",
+      "bytes": 103480,
+      "sha256": "e4ce52bb50064687ff4c7ed816b1b49050a4b2ac12e6678816e606a7929bbca7"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/03-finalised-base-workspace.json",
+      "bytes": 1297940,
+      "sha256": "9770487e7242d6779047dc179d0f6c54dae790edc88e72d71b438ca3885c3c86"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/03-resource-estimates.png",
+      "bytes": 122030,
+      "sha256": "def6ca517dc115bcb42b23d74f08545a4f15d6a75a994e04ef39a4a019d5338d"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/04-base-memorandum.html",
+      "bytes": 1656140,
+      "sha256": "883e5bf5a8995b8925e635c688e15acf1a7850e23ba92bcaa23afd83679da085"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/04-water-cooling-land.png",
+      "bytes": 96360,
+      "sha256": "919ea6c2721e8ec7d89da71af433f31d5de070093321b18b7d9b3930d45622f7"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/05-base-memorandum.json",
+      "bytes": 1077020,
+      "sha256": "3308081f9bd581bef58c22d888f9143a9cdff8a72f5d658bed4919c1e700c9e8"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/05-selected-areas.png",
+      "bytes": 163509,
+      "sha256": "28db31ac4450efe92ad8db6a01bcd88b5d84afc4aa63c63ba2fb779dc30c7724"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/06-area-comparison.png",
+      "bytes": 124858,
+      "sha256": "29b67b02df909a95ebac1e24ba6b53d717f2cb8db75beaaa96b22390274174a7"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/06-original-assessment-after-change.json",
+      "bytes": 1077502,
+      "sha256": "eebab79cbe05f77998f6c913e5f9b3b5f53e12ac1aeb551c3a8dce1d59b58700"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/07-map-layers-and-index.png",
+      "bytes": 141121,
+      "sha256": "d91bbc889b8c191e80bb2c78aa70a93603de6b45b12b1ff971155a91c243b521"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/07-revised-workspace-with-history.json",
+      "bytes": 2399296,
+      "sha256": "b3f767b33b43ffa7ef955ef83842a6631a96912fbfef151f67d5ee7489b3b737"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/08-project-and-enquiries-legacy.json",
+      "bytes": 217801,
+      "sha256": "900780c73c489fc157f839b6ebbe9d13d11566e515e91ad8a4a05a3a55f5f016"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/08-requirements-evidence.png",
+      "bytes": 131639,
+      "sha256": "6c6508131ffc42aa8755130a2b31ee92f9635d53dfbae48ba5d2672557bf27ad"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/09-enquiry-register.png",
+      "bytes": 144881,
+      "sha256": "5ccdf96887dc66774237f99d98689a3457f358d0dbd88f7642ce4cb624d0709a"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/09-revised-memorandum.json",
+      "bytes": 1088182,
+      "sha256": "5151391f7652cd3503eee95ee694d908a1ae3a665d5bac645644ff28320ad961"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/10-alternative-requirements-report.html",
+      "bytes": 598747,
+      "sha256": "9aaa70ea49e38650a6000dcaa2de6972abad8c37aa1eb5050c36fceec0dbe2b8"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/10-enquiry-reference-review.png",
+      "bytes": 116398,
+      "sha256": "df38a37367fa7c415ae08eb9d01f03bde6bc78905a2ac510cd8c07cd0eefccf6"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/11-alternative-requirements-report.json",
+      "bytes": 421939,
+      "sha256": "38d1b16d8412d908cbe39579690a0c2247da703aca7b41ae70196d2c825988bf"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/11-assessment-draft.png",
+      "bytes": 141679,
+      "sha256": "350928572749a3d74511936aa1ef8fe69c93cd581b2bd28de422536c103760ad"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/12-all-projects-with-demonstrations.json",
+      "bytes": 2407682,
+      "sha256": "8c74b0fad034fad02cd2200abfba2c3f0fe6fb919a3fd4966271ebabe1efaa54"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/12-finalised-assessment.png",
+      "bytes": 171498,
+      "sha256": "0607dbf40959a8ce5973260819ef1acf9adbf020b4d974cf0432cc6e4bf062b0"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/13-memorandum-preview.png",
+      "bytes": 175282,
+      "sha256": "b0f50dab76367306c12ac9a2fa492873913298e875317b9851f12f37b0a06608"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/13-public-facility-directory.csv",
+      "bytes": 155547,
+      "sha256": "b66ef111795eba8ebfc0a78e6681fcae5a54e3e438220c1cbab2bf120e2e1071"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/14-public-registry-statistics.json",
+      "bytes": 3574,
+      "sha256": "c801413c5c516588457c201b39813436b03acd64309972cc812e74397810f1cc"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/14-reassessment-warning.png",
+      "bytes": 169417,
+      "sha256": "bff04cec3312b6636182c8c3c571290b0d068a619c32b7579dcbdc0f923c9232"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/15-explicit-revision-history.png",
+      "bytes": 132558,
+      "sha256": "29d0dc39b6db2c78a23b585b3bbe5efe9b7f83e8e7c704c205c58d462b3bc8af"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/16-facility-context.png",
+      "bytes": 170346,
+      "sha256": "91687f69b266b6b0d3483b2800b3651e528df72d6d628340a011a2dc31f68aa9"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/17-data-and-methods.png",
+      "bytes": 132081,
+      "sha256": "78495598d1a92e6fc3d7189b0563d70924f48b56d727037ba8d7238f396b83d6"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/18-resource-scenario-comparison.png",
+      "bytes": 105002,
+      "sha256": "bc7210867202e95efa6864f0736c8ed70d6ddcc7ea2126d311cc139ef5e8e22d"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/19-partial-positive-flood.png",
+      "bytes": 150719,
+      "sha256": "eeb5807b84868956713e2ca6ab3323c022225e33cfc929f26ab248d4ff7d6fde"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/20-unknown-riverine-support.png",
+      "bytes": 159027,
+      "sha256": "be06e12d0f0fa96be02d4da7a69ffeda1a101905b3997a731a06b158b029109d"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/21-imported-workspace.png",
+      "bytes": 104182,
+      "sha256": "58b6bfa8ee20c3fd122a2bcf7032acd8d749b42cd30bd4596c3e4e856f0115fa"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/FICTIONAL_WAT_01.txt",
+      "bytes": 450,
+      "sha256": "f4330f11045c969913e8bd9ad188174f783541844d74f4d1fa829dceb329f847"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/INDEPENDENT_REVIEW.md",
+      "bytes": 9050,
+      "sha256": "986ac649e49b12ba1c35c047073be46071854067afcbc42e6793b558e2becea9"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/START_HERE.md",
+      "bytes": 1372,
+      "sha256": "9c973dd859de5d711e66a3dbe77c0c90bde0522cd584fd67ad4c3ad04b8af768"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/all_cell_score_recheck.json",
+      "bytes": 368,
+      "sha256": "4fbd7e8d9541464274b90e7b27d3eb7c6b0145b13ec6c63bf7c1c928a09add65"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/artifact_validation.json",
+      "bytes": 16578,
+      "sha256": "cc203455c91420978a0ffc7ab37f7bee6eff109b8401f0d5f35063e086662227"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/build_readable_handbook.py",
+      "bytes": 5897,
+      "sha256": "f64b3ba4fc6d034dd30b86cc788ce4500544b6d49dadd4f34ebf6761af1eba05"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/deliberately_unsupported_import.json",
+      "bytes": 131,
+      "sha256": "3b502f346b3dac5cae85ddf5fed2908c30f8bdfdfd324f8759d1bb4704934dad"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/display_answer_key.json",
+      "bytes": 109255,
+      "sha256": "59520e3610ee9c55bc1e68fb81b49b3481512c034dfbaa9f85b0b73a95670756"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/execution_record.json",
+      "bytes": 147618,
+      "sha256": "a6a59c94ce01041250dd38c20e483cea05de3ed539efb33a6f76765deb8330ca"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/handbook-reading-calculations.png",
+      "bytes": 395671,
+      "sha256": "236b3654061d57b428076b2d2386017146ff21faa283290e4718bff63c9b574b"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/handbook-reading-desktop.png",
+      "bytes": 298908,
+      "sha256": "ad386a980b228eeb38b5d71b6d0c000c5c3e311cc16d00a88fe0d072f90a7dd3"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/handbook-reading-mobile.png",
+      "bytes": 72509,
+      "sha256": "e15f1314e5fe2f5b69817818ed4856987d695edd05cf87c51696eb99919f7932"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/handbook_reading_check.json",
+      "bytes": 2103,
+      "sha256": "3546b1b9f1b2c0d9f7aa018da58dc48d6b00b0b3c591be9ae4090a62814c4268"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/independent_math_checks.json",
+      "bytes": 753,
+      "sha256": "bfa9458a25fdf786edec1d126f041e6f71e08ecef4fd95bdf8929c21b5394f1c"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/keyboard_resize_check.json",
+      "bytes": 213,
+      "sha256": "07909d4a28631d890bebffa151182e74f34386be82803241f15d6fc7d7051214"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/numerical_answer_key.json",
+      "bytes": 243533,
+      "sha256": "488ddc2948af81d1de556cdbde9667966538c2cb6e73c0f19aee916fac426bf6"
+    },
+    {
+      "path": "SITE_MALAYSIA_HANDBOOK_FILES/recheck_numerical_answers.py",
+      "bytes": 9995,
+      "sha256": "2e4f8fd6aa2b74732b3622ef937fd3cf9adda400de3bf1b89b5579453978c785"
+    }
+  ]
+}

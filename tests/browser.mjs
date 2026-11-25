@@ -32,6 +32,11 @@ try {
  await check('First use has no automatically active fictional project',`OperatorPlannerApp.getProjects().length===0&&OperatorPlannerApp.getActiveId()===null`);
  await check('The document has one map and no duplicate control identities',`(()=>{const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return {passed:document.querySelectorAll('.leaflet-container').length===1&&ids.length===new Set(ids).size,ids:ids.length,unique:new Set(ids).size};})()`);
  await check('All five primary destinations are available',`['overview','explore','compare','investigate','reports'].every(v=>document.querySelector('[data-product-view="'+v+'"]'))`);
+ await check('The toolbar handbook opens alongside the workspace', `(() => {
+   const link = document.getElementById('product-handbook-link');
+   return link?.href === new URL('handbook/index.html', location.href).href &&
+     link.target === '_blank' && link.relList.contains('noopener');
+ })()`);
  await check('First use exposes create, labelled fictional demonstration and import actions',`[document.getElementById('planner-create'),document.getElementById('planner-load-demos'),document.getElementById('product-import-start')].every(e=>e&&e.getBoundingClientRect().height>0)&&document.getElementById('planner-load-demos').textContent.toLowerCase().includes('fictional')`);
  await check('Desktop landing does not overflow horizontally','document.documentElement.scrollWidth<=innerWidth');
  await check('The workspace uses natural page scrolling without a second full-height content scroller',`['product-main','product-body'].every(id=>!['auto','scroll'].includes(getComputedStyle(document.getElementById(id)).overflowY))&&document.scrollingElement===document.documentElement`);
@@ -152,6 +157,163 @@ try {
  await download('#product-export-workspace','.json');await c.command('Page.reload',{ignoreCache:true});await c.waitFor('!!window.ProductExperienceApp?.ready&&OperatorPlannerApp.getProjects().length===0');
  await check('Refresh starts a fresh session without silently persisting project records',`OperatorPlannerApp.getProjects().length===0&&AnalystAssessmentApp.getRecords().length===0`);
  await c.click('#planner-load-demos');await c.waitFor('OperatorPlannerApp.getProjects().length===3');await check('Explicit demonstration choice loads only labelled fictional scenarios',`OperatorPlannerApp.getProjects().every(p=>p.fictional)&&document.body.innerText.toLowerCase().includes('fictional')`);
+ await nav('overview', 'brief');
+ await set('planner-field-identity-preferred_state', 'Johor', 'change');
+ await set('planner-field-electrical-requested_grid_connection_mw', '80');
+ const workspaceBeforeDiscovery = await c.evaluate('JSON.stringify(AnalystAssessmentApp.getWorkspace())');
+ await c.click('#product-find-candidates');
+ await c.waitFor('ProductExperienceApp.getView() === "explore" && ProductExperienceApp.getSubview("explore") === "discovery"');
+ await check('Discovery follows the project region and explains the published baseline', `(() => {
+   const results = document.querySelectorAll('.product-discovery-candidate');
+   const summary = document.getElementById('discovery-summary').textContent;
+   return results.length === 5 && results[0].dataset.candidateId === 'JNS-01124' &&
+     summary.includes('771 scored cells in Johor') && summary.includes('72 without a published score') &&
+     results[0].textContent.includes('Qualifying substation') &&
+     document.getElementById('discovery-verification').textContent.includes('80 MW of grid capacity');
+ })()`);
+ await c.control('discovery-scenario', 'road_priority');
+ await c.control('discovery-substation-distance', 2.5, 'input');
+ await c.control('discovery-road-distance', 1.5, 'input');
+ await c.click('#discovery-form button[type="submit"]');
+ await c.waitFor(`document.getElementById('discovery-summary').textContent.includes('38 scored cells in Johor') &&
+   SiteExplorerV4App.map.getPane('discoveryPane').querySelectorAll('.product-discovery-map-rank').length === 5`);
+ await check('Discovery applies both distance limits and highlights the five ranked results on one map', `(() => {
+   const ids = Array.from(document.querySelectorAll('.product-discovery-candidate'), row => row.dataset.candidateId);
+   return ids.join(',') === 'JNS-00446,JNS-01124,JNS-00784,JNS-00681,JNS-00484' &&
+     document.getElementById('discovery-summary').textContent.includes('38 scored cells in Johor') &&
+     SiteExplorerV4App.map.getPane('discoveryPane').querySelectorAll('.product-discovery-map-rank').length === 5 &&
+     document.querySelectorAll('.leaflet-container').length === 1;
+ })()`);
+ await shot('desktop_candidates.png');
+ await c.click('[data-candidate-map="JNS-00446"]');
+ await check('Viewing a candidate leaves the project and assessment workspace untouched', `(() => {
+   const layer = SiteExplorerV4App.layers.grid.getLayers().find(layer => layer.feature.properties.cell_id === 'JNS-00446');
+   return SiteExplorerV4App.map.getBounds().contains(layer.getBounds()) &&
+     JSON.stringify(AnalystAssessmentApp.getWorkspace()) === ${JSON.stringify(workspaceBeforeDiscovery)};
+ })()`);
+ await nav('explore', 'areas');
+ await c.control('planner-cell-B', 'JNS-00001');
+ await check('Manual selection still accepts cells that have no published score', `
+   OperatorPlannerApp.getActiveProject().selected_cells.B === 'JNS-00001' &&
+   !SiteExplorerV4App.map.getPane('discoveryPane').querySelector('.product-discovery-map-rank')
+ `);
+ await nav('explore', 'discovery');
+ await c.click('.product-discovery-candidate[data-candidate-id="JNS-00446"] [data-candidate-slot="A"]');
+ await check('Explicit candidate assignment can be compared with a manually selected cell', `(() => {
+   const { A, B } = OperatorPlannerApp.getActiveProject().selected_cells;
+   return A === 'JNS-00446' && B === 'JNS-00001' &&
+     !document.getElementById('discovery-compare').disabled &&
+     document.querySelector('.product-discovery-candidate[data-candidate-id="JNS-00446"] [data-candidate-slot="B"]').disabled;
+ })()`);
+ await c.click('#discovery-compare');
+ await c.waitFor('ProductExperienceApp.getView() === "compare" && ProductExperienceApp.getSubview("compare") === "cells"');
+ await check('Compare renders the selected candidate and manual cell through the existing evidence view', `
+   ['JNS-00446', 'JNS-00001'].every(id => document.getElementById('comparison-content').textContent.includes(id))
+ `);
+ await nav('overview', 'brief');
+ await set('planner-field-identity-preferred_state', 'Selangor', 'change');
+ await c.click('#product-find-candidates');
+ await check('An uncovered project region clears the shortlist and map ranks', `
+   document.getElementById('discovery-summary').textContent.includes('No screening grid covers Selangor') &&
+   !document.querySelector('.product-discovery-candidate') &&
+   !SiteExplorerV4App.map.getPane('discoveryPane').querySelector('.product-discovery-map-rank')
+ `);
+ await c.control('discovery-region', '');
+ await c.click('#discovery-form button[type="submit"]');
+ await c.viewport(390, 844, true);
+ await check('An explicit region override restores candidates and fits the mobile viewport', `
+   document.getElementById('discovery-summary').textContent.includes('all covered states') &&
+   document.querySelectorAll('.product-discovery-candidate').length === 5 &&
+   document.documentElement.scrollWidth <= innerWidth
+ `);
+ await shot('mobile_candidates.png');
+ await c.command('Page.navigate', { url: c.base + '/index.html?qa=automation' });
+ await c.waitFor('!!window.ProductExperienceApp?.ready && OperatorPlannerApp.getProjects().length === 0', 40000);
+ const dialogCountBeforeAutomation = c.dialogs.length;
+ await c.click('#product-automate');
+ const demoReady = `ProductExperienceApp.getView() === 'reports' &&
+   !document.getElementById('product-automation-result').hidden &&
+   document.getElementById('product-decision-brief').contentDocument?.querySelector('h1')?.textContent === 'Investigate JNS-01124 first' &&
+   !document.getElementById('product-automation-print').disabled`;
+ await c.waitFor(demoReady, 40000);
+ const demoId = await c.evaluate('OperatorPlannerApp.getActiveId()');
+ const initialAutomationDialogs = c.dialogs.length - dialogCountBeforeAutomation;
+ await check('One homepage click prepares the fictional report with the top two Johor cells', `(() => {
+   const p = OperatorPlannerApp.getActiveProject();
+   const report = ManagementReportApp.getPreparedReport();
+   return ${initialAutomationDialogs} === 0 && OperatorPlannerApp.getProjects().length === 1 &&
+     p.fictional === true && p.identity.name.includes('Harbour Learning DC') &&
+     p.electrical.requested_grid_connection_mw === 80 &&
+     p.selected_cells.A === 'JNS-01124' && p.selected_cells.B === 'JNS-01093' &&
+     report.source_assessment.lifecycle === 'finalised' &&
+     report.source_assessment.analyst_role === 'Automated fictional assessment' &&
+     report.resource_calculation.values.annual_facility_energy_mwh === 294336 &&
+     report.current_comparison.requires_reassessment === false;
+ })()`);
+ await check('The demo opens a readable decision brief and keeps the technical report closed', `(() => {
+   const frame = document.getElementById('product-decision-brief');
+   const doc = frame.contentDocument;
+   const text = doc.body.innerText;
+   return text.includes('0.90 points') && text.includes('JNS-01093 as the fallback') &&
+     text.includes('River flood models cover only part of JNS-01124') &&
+     text.trim().split(/\\s+/).length < 220 &&
+     doc.documentElement.scrollWidth <= frame.clientWidth &&
+     !document.getElementById('product-technical-reports').open &&
+     !document.getElementById('management-report-frame');
+ })()`);
+ await shot('mobile_decision_brief.png');
+ await c.viewport(320, 780, true);
+ await check('The comparison fits a 320-pixel screen without clipping', `(() => {
+   const frame = document.getElementById('product-decision-brief');
+   return frame.contentDocument.documentElement.scrollWidth <= frame.clientWidth;
+ })()`);
+ await c.viewport(1440, 1000);
+ await shot('desktop_decision_brief.png');
+ await c.evaluate(`document.getElementById('product-decision-brief').contentWindow.addEventListener(
+   'beforeprint', () => { document.body.dataset.briefPrinting = 'true'; }, { once: true })`);
+ await c.click('#product-automation-print');
+ await c.waitFor('document.body.dataset.briefPrinting === "true"');
+ await check('Print and Save as PDF target the same decision brief preview', `
+   document.body.dataset.briefPrinting === 'true' && !document.getElementById('management-report-frame')
+ `);
+ const briefHtml = await c.evaluate('document.getElementById("product-decision-brief").srcdoc');
+ const demoReport = await download('#product-automation-download', '.html');
+ const demoWorkspaceDownload = await download('#product-automation-export', '.json');
+ const demoEntry = JSON.parse(demoWorkspaceDownload.text).projects[0];
+ const downloadedDemoIsComplete = demoReport.filename === 'harbour-learning-dc-decision-brief.html' &&
+   demoReport.text === briefHtml && demoReport.text.includes('Human review pending') &&
+   demoEntry.project.project_id === demoId && demoEntry.assessments[0].lifecycle === 'finalised' &&
+   demoEntry.register.tasks.length === 20 && demoEntry.register.tasks.every(task =>
+     task.enquiry_status === 'not_requested' && task.evidence_status === 'not_assessed'
+   );
+ await check('The download matches the decision brief preview and the workspace keeps twenty open enquiries',
+   String(downloadedDemoIsComplete));
+ await c.click('#product-technical-reports > summary');
+ await c.click('#management-report-preview');
+ await c.waitFor(`document.getElementById('management-report-frame')?.contentDocument?.querySelector('h1')?.textContent.includes('Screening Memorandum')`);
+ await check('The technical memorandum is still available on demand', `
+   document.getElementById('product-technical-reports').open &&
+   document.getElementById('management-report-panel').parentElement.id === 'product-technical-reports'
+ `);
+ await c.click('.product-automation-stages [data-product-proxy="management-report-view-source"]');
+ await c.waitFor('ProductExperienceApp.getView() === "investigate" && ProductExperienceApp.getSubview("investigate") === "assessments"');
+ await check('The review link opens the exact assessment used for the demo report', `
+   AnalystAssessmentApp.getSelectedId() === ManagementReportApp.getSelectedAssessmentId()
+ `);
+ await nav('overview', 'brief');
+ await reveal('#planner-new');
+ await c.click('#planner-new');
+ await c.waitFor('OperatorPlannerApp.getProjects().length === 2');
+ await set('planner-field-identity-name', 'QA existing project');
+ const existingProject = await c.evaluate('OperatorPlannerApp.getActiveId()');
+ await c.click('#product-automate');
+ await c.waitFor(demoReady, 40000);
+ await check('A repeat run reopens the demo report and keeps the separate project data', `(() => {
+   const projects = OperatorPlannerApp.getProjects();
+   return projects.length === 2 && OperatorPlannerApp.getActiveId() === ${JSON.stringify(demoId)} &&
+     projects.find(p => p.project_id === ${JSON.stringify(existingProject)})?.identity.name === 'QA existing project' &&
+     document.documentElement.scrollWidth <= innerWidth;
+ })()`);
  report.non_get_requests=c.requests.filter(r=>r.method!=='GET');report.project_data_in_request_urls=c.requests.some(r=>/Fictional%20Product%20QA|Fictional Product QA|Unsaved%20reviewer|requested_grid_connection_mw/.test(r.url));
  report.passed=report.checks.every(x=>x.passed)&&c.errors.length===0&&c.consoleErrors.length===0&&report.non_get_requests.length===0&&!report.project_data_in_request_urls;
 }catch(error){report.passed=false;report.error=error.stack;try{await c.screenshot('failure.png');report.failure_context=await c.evaluate(`({view:window.ProductExperienceApp?.getView(),boot:window.ProductBootError,planner:document.getElementById('planner-status')?.textContent,assessment:document.getElementById('assessment-status')?.textContent,task:document.getElementById('dd-status')?.textContent,report:document.getElementById('management-report-status')?.textContent})`);}catch(_){} }

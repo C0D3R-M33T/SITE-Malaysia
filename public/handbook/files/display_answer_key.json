@@ -1,0 +1,3087 @@
+{
+  "cells": {
+    "JNS-00520": {
+      "baseline": {
+        "area": "25.00 km²",
+        "population": "1,500.56 people",
+        "density": "60.02 people/km²",
+        "power": "15.45 km",
+        "road": "6.46 km",
+        "scores": {
+          "baseline": "43.01 points",
+          "power_priority": "39.41 points",
+          "road_priority": "36.52 points",
+          "population_priority": "48.78 points"
+        }
+      },
+      "observations": [
+        "All four flood products have full source support for this cell. The separate modelled-exposure summaries do not establish model accuracy or flood safety.",
+        "Partial population-pixel support and infrastructure completeness are not fully quantified for this cell by the baseline."
+      ],
+      "exposure": {
+        "riverine_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "riverine_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        }
+      }
+    },
+    "JNS-00910": {
+      "baseline": {
+        "area": "25.00 km²",
+        "population": "21.24 people",
+        "density": "0.85 people/km²",
+        "power": "29.04 km",
+        "road": "11.62 km",
+        "scores": {
+          "baseline": "42.92 points",
+          "power_priority": "30.44 points",
+          "road_priority": "28.82 points",
+          "population_priority": "60.10 points"
+        }
+      },
+      "observations": [
+        "All four flood products have full source support for this cell. The separate modelled-exposure summaries do not establish model accuracy or flood safety.",
+        "Partial population-pixel support and infrastructure completeness are not fully quantified for this cell by the baseline."
+      ],
+      "exposure": {
+        "riverine_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "riverine_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        }
+      }
+    },
+    "JNS-00010": {
+      "baseline": {
+        "area": "14.85 km²",
+        "population": "15,020.75 people",
+        "density": "1,011.51 people/km²",
+        "power": "1.02 km",
+        "road": "0.32 km",
+        "scores": {
+          "baseline": "63.99 points",
+          "power_priority": "76.63 points",
+          "road_priority": "76.78 points",
+          "population_priority": "47.08 points"
+        }
+      },
+      "observations": [
+        "Riverine RP50: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Riverine RP100: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Coastal RP50: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Coastal RP100: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Partial population-pixel support and infrastructure completeness are not fully quantified for this cell by the baseline."
+      ],
+      "exposure": {
+        "riverine_rp50": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "19.59%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "80.41%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.157 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "2.3129 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "15.58%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "95.99%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.031 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "2.3129 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "11.9411 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "riverine_rp100": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "19.59%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "80.41%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.187 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "2.3129 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "15.58%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "95.99%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.037 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "2.3129 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "79.52%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "11.9411 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp50": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "99.93%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.07%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.042 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "1.078 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.917 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "1.078 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.6741 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "4.61%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.042 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "0.2586 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "1.74%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0101 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp100": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "99.93%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.07%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.044 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "1.124 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.963 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "1.124 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.6741 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "4.54%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "4.61%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.044 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "0.2586 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "1.74%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0101 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        }
+      }
+    },
+    "JNS-00021": {
+      "baseline": {
+        "area": "25.00 km²",
+        "population": "6,798.85 people",
+        "density": "271.95 people/km²",
+        "power": "3.15 km",
+        "road": "1.25 km",
+        "scores": {
+          "baseline": "61.31 points",
+          "power_priority": "69.60 points",
+          "road_priority": "68.48 points",
+          "population_priority": "50.63 points"
+        }
+      },
+      "observations": [
+        "Riverine RP50: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Riverine RP100: partial source support; unsupported area remains unknown. This is not a flood-risk classification.",
+        "Partial population-pixel support and infrastructure completeness are not fully quantified for this cell by the baseline."
+      ],
+      "exposure": {
+        "riverine_rp50": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "66.32%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "33.68%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.013 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "0.197 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "1.1168 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "4.47%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "38.15%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.009 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "1.1168 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "8.4195 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "riverine_rp100": {
+          "support": "Partial support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "66.32%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "33.68%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.016 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "0.236 m"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "1.1168 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "4.47%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "38.15%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.011 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "1.1168 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "6.74%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "8.4195 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "25.0000 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        }
+      }
+    },
+    "JNS-01104": {
+      "baseline": {
+        "area": "13.61 km²",
+        "population": "197.26 people",
+        "density": "14.50 people/km²",
+        "power": "51.67 km",
+        "road": "46.52 km",
+        "scores": {
+          "baseline": "31.85 points",
+          "power_priority": "19.38 points",
+          "road_priority": "18.27 points",
+          "population_priority": "48.84 points"
+        }
+      },
+      "observations": [
+        "Riverine RP50: unsupported; there is no valid source area for this cell. Flood exposure remains unknown, not zero.",
+        "Riverine RP100: unsupported; there is no valid source area for this cell. Flood exposure remains unknown, not zero.",
+        "Partial population-pixel support and infrastructure completeness are not fully quantified for this cell by the baseline."
+      ],
+      "exposure": {
+        "riverine_rp50": {
+          "support": "Unsupported",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "13.6071 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "riverine_rp100": {
+          "support": "Unsupported",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "No finite upper bound identified"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "Unknown: no valid support"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "13.6071 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp50": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "13.6071 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        },
+        "coastal_rp100": {
+          "support": "Full support",
+          "rows": [
+            {
+              "label": "Supported fraction",
+              "key": "valid_fraction_of_cell",
+              "shown": ">99.99%"
+            },
+            {
+              "label": "Unknown fraction",
+              "key": "unknown_area_m2",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive modelled inundation",
+              "key": "positive_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth over valid support",
+              "key": "depth_mean_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "90th percentile over valid support",
+              "key": "depth_p90_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Maximum depth on valid support",
+              "key": "depth_max_valid_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth where positive",
+              "key": "depth_mean_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "90th percentile where positive",
+              "key": "depth_p90_positive_m",
+              "shown": "Not applicable: no positive samples"
+            },
+            {
+              "label": "Area with strict depth > 0 m",
+              "key": "threshold.threshold_exceedance_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Strict depth > 0 m fraction",
+              "key": "threshold.exceedance_fraction_of_valid",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: lower bound",
+              "key": "positive_fraction_cell_lower_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Positive fraction: upper bound",
+              "key": "positive_fraction_cell_upper_bound",
+              "shown": "0.00%"
+            },
+            {
+              "label": "Mean depth: lower bound",
+              "key": "depth_mean_cell_lower_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Mean depth: upper bound",
+              "key": "depth_mean_cell_upper_bound_m",
+              "shown": "0.000 m"
+            },
+            {
+              "label": "Area carrying maximum",
+              "key": "depth_max_support_area_m2",
+              "shown": "13.6071 km²"
+            },
+            {
+              "label": "Fraction of valid support carrying maximum",
+              "key": "depth_max_support_fraction_valid",
+              "shown": "100.00%"
+            },
+            {
+              "label": "Source NoData / masked area",
+              "key": "nodata_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Unexpected invalid area",
+              "key": "invalid_area_m2",
+              "shown": "0.0000 km²"
+            },
+            {
+              "label": "Outside source footprint",
+              "key": "outside_footprint_area_m2",
+              "shown": "0.0000 km²"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comparison_explanations": [
+    "Location A is 13.60 km closer to a mapped qualifying substation than Location B. Actual available electrical capacity and connection feasibility remain unverified for both.",
+    "Location A is 5.15 km closer to a mapped major road than Location B. Legal access, road capacity and travel time remain unverified for both.",
+    "Location B has a lower modelled 2020 population density by 59.17 people/km². This does not establish land availability, ownership or planning permission.",
+    "Experimental scenario scores describe the existing model assumptions. A higher score does not establish a better investment."
+  ],
+  "resource_scenarios": [
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "fictional-main",
+        "fictional": true,
+        "identity": {
+          "name": "fictional-main",
+          "category": "unspecified",
+          "development_type": "unspecified",
+          "commissioning_year": null,
+          "preferred_state": "Johor",
+          "description": ""
+        },
+        "electrical": {
+          "it_design_load_mw": 40,
+          "peak_facility_demand_mw": 60,
+          "requested_grid_connection_mw": 80,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 60,
+          "annual_pue": 1.4,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "water": {
+          "average_daily_demand_m3": 300,
+          "peak_daily_supply_m3": 600,
+          "annual_wue_l_per_kwh": 0.5,
+          "preferred_sources": [],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "cooling": {
+          "system_type": "undecided",
+          "operating_conditions": "",
+          "redundancy_requirements": "",
+          "efficiency_assumptions": ""
+        },
+        "telecom": {
+          "minimum_carrier_count": null,
+          "route_diversity_requirements": "",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "land": {
+          "required_area_ha": null,
+          "expansion_area_ha": null,
+          "phase_count": null,
+          "phases": []
+        },
+        "selected_cells": {
+          "A": "JNS-00520",
+          "B": "JNS-00910"
+        }
+      },
+      "result": {
+        "valid": true,
+        "values": {
+          "annual_it_energy_mwh": 210240,
+          "annual_facility_energy_mwh": 294336,
+          "annual_site_water_litres": 105120000,
+          "average_daily_water_m3": 288
+        },
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "missing": []
+        },
+        "assumptions": [
+          "Illustrative constant-load annual approximation, not a performance prediction.",
+          "8,760 hours and 365 days per planning year; leap-year/hourly operation is not modelled.",
+          "Annual-average utilisation, PUE and WUE are constant user assumptions.",
+          "WUE uses IT electricity in kWh and direct on-site water litres; other water boundaries are not inferred.",
+          "Peak facility demand, grid connection and peak water demand are direct inputs or unknown.",
+          "Renewable nameplate and emergency backup are not firm utility capacity and are not subtracted from grid demand.",
+          "No carbon emissions, investment recommendation, parcel availability or utility headroom is calculated."
+        ],
+        "provenance": {
+          "operator_inputs": "Project fields are operator inputs or explicitly fictional example assumptions; not public observations.",
+          "derived_values": "Only the four documented annual/average formulas are calculated.",
+          "public_evidence": "Read separately from the frozen S.I.T.E. spatial evidence; never substituted for operator inputs.",
+          "missing_values": "Null remains unknown; zero remains an explicitly supplied zero."
+        },
+        "units": {
+          "annual_it_energy_mwh": "MWh/year",
+          "annual_facility_energy_mwh": "MWh/year",
+          "annual_site_water_litres": "L/year",
+          "average_daily_water_m3": "m³/day"
+        },
+        "peak_requirements_inferred": false,
+        "carbon_model_implemented": false
+      }
+    },
+    {
+      "project": {
+        "schema_version": "site.operator.project.v1",
+        "project_id": "fictional-alternative",
+        "fictional": true,
+        "identity": {
+          "name": "fictional-alternative",
+          "category": "unspecified",
+          "development_type": "unspecified",
+          "commissioning_year": null,
+          "preferred_state": "Johor",
+          "description": ""
+        },
+        "electrical": {
+          "it_design_load_mw": 40,
+          "peak_facility_demand_mw": 60,
+          "requested_grid_connection_mw": 80,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 40,
+          "annual_pue": 1.3,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "water": {
+          "average_daily_demand_m3": 300,
+          "peak_daily_supply_m3": 600,
+          "annual_wue_l_per_kwh": 0.2,
+          "preferred_sources": [],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "cooling": {
+          "system_type": "undecided",
+          "operating_conditions": "",
+          "redundancy_requirements": "",
+          "efficiency_assumptions": ""
+        },
+        "telecom": {
+          "minimum_carrier_count": null,
+          "route_diversity_requirements": "",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "land": {
+          "required_area_ha": null,
+          "expansion_area_ha": null,
+          "phase_count": null,
+          "phases": []
+        },
+        "selected_cells": {
+          "A": "JNS-00520",
+          "B": "JNS-00910"
+        }
+      },
+      "result": {
+        "valid": true,
+        "values": {
+          "annual_it_energy_mwh": 140160,
+          "annual_facility_energy_mwh": 182208,
+          "annual_site_water_litres": 28032000,
+          "average_daily_water_m3": 76.8
+        },
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            {
+              "path": "water.average_daily_demand_m3",
+              "message": "Stated average water demand and WUE-derived average differ by at least 20% of the larger value. This declared review trigger is not a calibrated engineering threshold; reconcile boundaries and assumptions. Both values are retained."
+            }
+          ],
+          "missing": []
+        },
+        "assumptions": [
+          "Illustrative constant-load annual approximation, not a performance prediction.",
+          "8,760 hours and 365 days per planning year; leap-year/hourly operation is not modelled.",
+          "Annual-average utilisation, PUE and WUE are constant user assumptions.",
+          "WUE uses IT electricity in kWh and direct on-site water litres; other water boundaries are not inferred.",
+          "Peak facility demand, grid connection and peak water demand are direct inputs or unknown.",
+          "Renewable nameplate and emergency backup are not firm utility capacity and are not subtracted from grid demand.",
+          "No carbon emissions, investment recommendation, parcel availability or utility headroom is calculated."
+        ],
+        "provenance": {
+          "operator_inputs": "Project fields are operator inputs or explicitly fictional example assumptions; not public observations.",
+          "derived_values": "Only the four documented annual/average formulas are calculated.",
+          "public_evidence": "Read separately from the frozen S.I.T.E. spatial evidence; never substituted for operator inputs.",
+          "missing_values": "Null remains unknown; zero remains an explicitly supplied zero."
+        },
+        "units": {
+          "annual_it_energy_mwh": "MWh/year",
+          "annual_facility_energy_mwh": "MWh/year",
+          "annual_site_water_litres": "L/year",
+          "average_daily_water_m3": "m³/day"
+        },
+        "peak_requirements_inferred": false,
+        "carbon_model_implemented": false
+      }
+    }
+  ],
+  "scenario_comparison": {
+    "scenarios": [
+      {
+        "project_id": "fictional-main",
+        "name": "fictional-main",
+        "fictional": true,
+        "values": {
+          "annual_it_energy_mwh": 210240,
+          "annual_facility_energy_mwh": 294336,
+          "annual_site_water_litres": 105120000,
+          "average_daily_water_m3": 288
+        },
+        "input_requirements": {
+          "electrical": {
+            "it_design_load_mw": 40,
+            "peak_facility_demand_mw": 60,
+            "requested_grid_connection_mw": 80,
+            "contracted_utility_capacity_mw": null,
+            "redundancy_preference": "",
+            "preferred_connection_voltage_kv": null,
+            "annual_average_utilisation_pct": 60,
+            "annual_pue": 1.4,
+            "onsite_renewable_capacity_mw": null,
+            "onsite_renewable_annual_mwh": null,
+            "backup_generation_capacity_mw": null
+          },
+          "water": {
+            "average_daily_demand_m3": 300,
+            "peak_daily_supply_m3": 600,
+            "annual_wue_l_per_kwh": 0.5,
+            "preferred_sources": [],
+            "minimum_reclaimed_share_pct": null,
+            "cooling_water_quality": "",
+            "supply_redundancy": ""
+          },
+          "cooling": {
+            "system_type": "undecided",
+            "operating_conditions": "",
+            "redundancy_requirements": "",
+            "efficiency_assumptions": ""
+          },
+          "telecom": {
+            "minimum_carrier_count": null,
+            "route_diversity_requirements": "",
+            "latency_requirement_ms": null,
+            "redundancy_preference": ""
+          },
+          "land": {
+            "required_area_ha": null,
+            "expansion_area_ha": null,
+            "phase_count": null,
+            "phases": []
+          }
+        },
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "missing": []
+        }
+      },
+      {
+        "project_id": "fictional-alternative",
+        "name": "fictional-alternative",
+        "fictional": true,
+        "values": {
+          "annual_it_energy_mwh": 140160,
+          "annual_facility_energy_mwh": 182208,
+          "annual_site_water_litres": 28032000,
+          "average_daily_water_m3": 76.8
+        },
+        "input_requirements": {
+          "electrical": {
+            "it_design_load_mw": 40,
+            "peak_facility_demand_mw": 60,
+            "requested_grid_connection_mw": 80,
+            "contracted_utility_capacity_mw": null,
+            "redundancy_preference": "",
+            "preferred_connection_voltage_kv": null,
+            "annual_average_utilisation_pct": 40,
+            "annual_pue": 1.3,
+            "onsite_renewable_capacity_mw": null,
+            "onsite_renewable_annual_mwh": null,
+            "backup_generation_capacity_mw": null
+          },
+          "water": {
+            "average_daily_demand_m3": 300,
+            "peak_daily_supply_m3": 600,
+            "annual_wue_l_per_kwh": 0.2,
+            "preferred_sources": [],
+            "minimum_reclaimed_share_pct": null,
+            "cooling_water_quality": "",
+            "supply_redundancy": ""
+          },
+          "cooling": {
+            "system_type": "undecided",
+            "operating_conditions": "",
+            "redundancy_requirements": "",
+            "efficiency_assumptions": ""
+          },
+          "telecom": {
+            "minimum_carrier_count": null,
+            "route_diversity_requirements": "",
+            "latency_requirement_ms": null,
+            "redundancy_preference": ""
+          },
+          "land": {
+            "required_area_ha": null,
+            "expansion_area_ha": null,
+            "phase_count": null,
+            "phases": []
+          }
+        },
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            {
+              "path": "water.average_daily_demand_m3",
+              "message": "Stated average water demand and WUE-derived average differ by at least 20% of the larger value. This declared review trigger is not a calibrated engineering threshold; reconcile boundaries and assumptions. Both values are retained."
+            }
+          ],
+          "missing": []
+        }
+      }
+    ],
+    "differences": [
+      {
+        "field": "electrical.it_design_load_mw",
+        "label": "IT design load",
+        "unit": "MW",
+        "values": [
+          40,
+          40
+        ],
+        "max_minus_min": 0
+      },
+      {
+        "field": "electrical.peak_facility_demand_mw",
+        "label": "Peak facility demand (direct input)",
+        "unit": "MW",
+        "values": [
+          60,
+          60
+        ],
+        "max_minus_min": 0
+      },
+      {
+        "field": "electrical.requested_grid_connection_mw",
+        "label": "Requested grid connection",
+        "unit": "MW",
+        "values": [
+          80,
+          80
+        ],
+        "max_minus_min": 0
+      },
+      {
+        "field": "electrical.contracted_utility_capacity_mw",
+        "label": "Stated contracted utility capacity",
+        "unit": "MW",
+        "values": [
+          null,
+          null
+        ],
+        "max_minus_min": null
+      },
+      {
+        "field": "electrical.annual_average_utilisation_pct",
+        "label": "Annual-average IT utilisation",
+        "unit": "%",
+        "values": [
+          60,
+          40
+        ],
+        "max_minus_min": 20
+      },
+      {
+        "field": "electrical.annual_pue",
+        "label": "Assumed annual PUE",
+        "unit": "ratio",
+        "values": [
+          1.4,
+          1.3
+        ],
+        "max_minus_min": 0.09999999999999987
+      },
+      {
+        "field": "water.annual_wue_l_per_kwh",
+        "label": "Assumed annual WUE",
+        "unit": "L/kWh",
+        "values": [
+          0.5,
+          0.2
+        ],
+        "max_minus_min": 0.3
+      },
+      {
+        "field": "water.average_daily_demand_m3",
+        "label": "Planned average water demand (direct input)",
+        "unit": "m³/day",
+        "values": [
+          300,
+          300
+        ],
+        "max_minus_min": 0
+      },
+      {
+        "field": "water.peak_daily_supply_m3",
+        "label": "Required peak water supply (direct input)",
+        "unit": "m³/day",
+        "values": [
+          600,
+          600
+        ],
+        "max_minus_min": 0
+      },
+      {
+        "field": "water.minimum_reclaimed_share_pct",
+        "label": "Minimum reclaimed-water share",
+        "unit": "%",
+        "values": [
+          null,
+          null
+        ],
+        "max_minus_min": null
+      },
+      {
+        "field": "land.required_area_ha",
+        "label": "Required land area",
+        "unit": "ha",
+        "values": [
+          null,
+          null
+        ],
+        "max_minus_min": null
+      },
+      {
+        "field": "land.expansion_area_ha",
+        "label": "Future expansion area",
+        "unit": "ha",
+        "values": [
+          null,
+          null
+        ],
+        "max_minus_min": null
+      },
+      {
+        "field": "annual_it_energy_mwh",
+        "label": "Derived annual IT energy",
+        "unit": "MWh/year",
+        "values": [
+          210240,
+          140160
+        ],
+        "max_minus_min": 70080
+      },
+      {
+        "field": "annual_facility_energy_mwh",
+        "label": "Derived annual facility energy",
+        "unit": "MWh/year",
+        "values": [
+          294336,
+          182208
+        ],
+        "max_minus_min": 112128
+      },
+      {
+        "field": "annual_site_water_litres",
+        "label": "Derived annual on-site water",
+        "unit": "L/year",
+        "values": [
+          105120000,
+          28032000
+        ],
+        "max_minus_min": 77088000
+      },
+      {
+        "field": "average_daily_water_m3",
+        "label": "WUE-derived average daily water",
+        "unit": "m³/day",
+        "values": [
+          288,
+          76.8
+        ],
+        "max_minus_min": 211.2
+      }
+    ],
+    "rankings_created": false,
+    "interpretation": "Differences describe inputs and assumptions; no scenario is ranked by attractiveness or feasibility."
+  },
+  "actual_main_evidence_matrix": {
+    "flags": {
+      "utility_capacity_evaluated": false,
+      "policy_consequence_adapter_enabled": false,
+      "scientific_values_recalculated": false
+    },
+    "rows": [
+      {
+        "slot": "A",
+        "domain": "preferred_state",
+        "requirement": "Preferred state",
+        "requirement_value": {
+          "preferred_state": "Johor"
+        },
+        "evidence": [
+          "Preserved cell state: Johor"
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Cell state matches the stated preference; this compares state identity only.",
+        "verification": [
+          "Confirm actual parcel jurisdiction separately."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "electricity",
+        "requirement": "Electricity and utility connection",
+        "requirement_value": {
+          "it_design_load_mw": 40,
+          "peak_facility_demand_mw": 60,
+          "requested_grid_connection_mw": 80,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 60,
+          "annual_pue": 1.4,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "evidence": [
+          "Frozen qualifying-substation straight-line proximity: 15.449 km.",
+          "Mapped qualifying infrastructure uses preserved voltage/transmission tags; the map is not a utility supply or serviceability commitment."
+        ],
+        "status": "further_verification_required",
+        "finding": "Infrastructure proximity is described. Available connection capacity, contracted capacity verification and network headroom are unknown.",
+        "verification": [
+          "Utility connection feasibility, deliverable capacity, connection voltage, redundancy, timing and contractual evidence.",
+          "Independently specify peak facility demand; annual PUE cannot establish peak demand or firm connection capacity."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "water",
+        "requirement": "Average/peak water supply and reclaimed share",
+        "requirement_value": {
+          "average_daily_demand_m3": 300,
+          "peak_daily_supply_m3": 600,
+          "annual_wue_l_per_kwh": 0.5,
+          "preferred_sources": [],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "evidence": [
+          "Flood evidence describes historical modelled hazard/support, not water-network supply.",
+          "No verified deliverable supply or reclaimed-water network dataset is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+        "verification": [
+          "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "cooling",
+        "requirement": "Cooling system and operating conditions",
+        "requirement_value": {
+          "system_type": "undecided",
+          "operating_conditions": "",
+          "redundancy_requirements": "",
+          "efficiency_assumptions": ""
+        },
+        "evidence": [
+          "Cooling category and efficiency assumptions are operator inputs; no site-specific performance or environmental validation is supplied."
+        ],
+        "status": "not_evaluable",
+        "finding": "Cooling category does not establish PUE, WUE or environmental suitability.",
+        "verification": [
+          "Site-specific engineering, operating envelope, climate/design and provider water-quality evidence."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "telecom",
+        "requirement": "Carrier count, fibre diversity and latency",
+        "requirement_value": {
+          "minimum_carrier_count": null,
+          "route_diversity_requirements": "",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "evidence": [
+          "No verified carrier-service or physically diverse provider route dataset is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "Carrier availability, route diversity and latency cannot be evaluated from the existing map.",
+        "verification": [
+          "Telecommunications providers: dated route/service evidence, diversity, latency and redundancy commitments."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "land",
+        "requirement": "Land, expansion and phases",
+        "requirement_value": {
+          "required_area_ha": null,
+          "expansion_area_ha": null,
+          "phase_count": null,
+          "phases": []
+        },
+        "evidence": [
+          "Preserved screening-cell area: 25 km².",
+          "Cell geometry is regional screening support, not an available development parcel or purchasable land area."
+        ],
+        "status": "further_verification_required",
+        "finding": "Parcel area, ownership, available expansion land and statutory use remain unknown.",
+        "verification": [
+          "Parcel survey, title/landowner, available contiguous area, access rights and local planning authority evidence."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "flood",
+        "requirement": "Riverine RP50 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "flood",
+        "requirement": "Riverine RP100 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "flood",
+        "requirement": "Coastal RP50 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "flood",
+        "requirement": "Coastal RP100 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "development_context",
+        "requirement": "Existing documented development in the wider region",
+        "requirement_value": {},
+        "evidence": [
+          "29 state-wide facility-directory source rows; grouped campuses/phases may overlap.",
+          "Approximate locality records are not assigned to this cell. Source capacities are not measured regional demand and are never subtracted from utility capacity."
+        ],
+        "status": "available_descriptive_evidence",
+        "finding": "Development activity is contextual evidence, not a regional consumption total or utility loading/headroom finding.",
+        "verification": [
+          "Resolve physical campus/phase identities, dates and actual demand with operators before any cumulative-demand study."
+        ]
+      },
+      {
+        "slot": "A",
+        "domain": "regulatory",
+        "requirement": "Planning and regulatory applicability",
+        "requirement_value": {},
+        "evidence": [
+          "No project-specific parcel, zoning, permit or current agency determination is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "No legal compliance, planning approval or regulatory applicability verdict is issued.",
+        "verification": [
+          "Current authoritative planning, land, environmental and agency evidence for the actual project location."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "preferred_state",
+        "requirement": "Preferred state",
+        "requirement_value": {
+          "preferred_state": "Johor"
+        },
+        "evidence": [
+          "Preserved cell state: Johor"
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Cell state matches the stated preference; this compares state identity only.",
+        "verification": [
+          "Confirm actual parcel jurisdiction separately."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "electricity",
+        "requirement": "Electricity and utility connection",
+        "requirement_value": {
+          "it_design_load_mw": 40,
+          "peak_facility_demand_mw": 60,
+          "requested_grid_connection_mw": 80,
+          "contracted_utility_capacity_mw": null,
+          "redundancy_preference": "",
+          "preferred_connection_voltage_kv": null,
+          "annual_average_utilisation_pct": 60,
+          "annual_pue": 1.4,
+          "onsite_renewable_capacity_mw": null,
+          "onsite_renewable_annual_mwh": null,
+          "backup_generation_capacity_mw": null
+        },
+        "evidence": [
+          "Frozen qualifying-substation straight-line proximity: 29.044 km.",
+          "Mapped qualifying infrastructure uses preserved voltage/transmission tags; the map is not a utility supply or serviceability commitment."
+        ],
+        "status": "further_verification_required",
+        "finding": "Infrastructure proximity is described. Available connection capacity, contracted capacity verification and network headroom are unknown.",
+        "verification": [
+          "Utility connection feasibility, deliverable capacity, connection voltage, redundancy, timing and contractual evidence.",
+          "Independently specify peak facility demand; annual PUE cannot establish peak demand or firm connection capacity."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "water",
+        "requirement": "Average/peak water supply and reclaimed share",
+        "requirement_value": {
+          "average_daily_demand_m3": 300,
+          "peak_daily_supply_m3": 600,
+          "annual_wue_l_per_kwh": 0.5,
+          "preferred_sources": [],
+          "minimum_reclaimed_share_pct": null,
+          "cooling_water_quality": "",
+          "supply_redundancy": ""
+        },
+        "evidence": [
+          "Flood evidence describes historical modelled hazard/support, not water-network supply.",
+          "No verified deliverable supply or reclaimed-water network dataset is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+        "verification": [
+          "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "cooling",
+        "requirement": "Cooling system and operating conditions",
+        "requirement_value": {
+          "system_type": "undecided",
+          "operating_conditions": "",
+          "redundancy_requirements": "",
+          "efficiency_assumptions": ""
+        },
+        "evidence": [
+          "Cooling category and efficiency assumptions are operator inputs; no site-specific performance or environmental validation is supplied."
+        ],
+        "status": "not_evaluable",
+        "finding": "Cooling category does not establish PUE, WUE or environmental suitability.",
+        "verification": [
+          "Site-specific engineering, operating envelope, climate/design and provider water-quality evidence."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "telecom",
+        "requirement": "Carrier count, fibre diversity and latency",
+        "requirement_value": {
+          "minimum_carrier_count": null,
+          "route_diversity_requirements": "",
+          "latency_requirement_ms": null,
+          "redundancy_preference": ""
+        },
+        "evidence": [
+          "No verified carrier-service or physically diverse provider route dataset is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "Carrier availability, route diversity and latency cannot be evaluated from the existing map.",
+        "verification": [
+          "Telecommunications providers: dated route/service evidence, diversity, latency and redundancy commitments."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "land",
+        "requirement": "Land, expansion and phases",
+        "requirement_value": {
+          "required_area_ha": null,
+          "expansion_area_ha": null,
+          "phase_count": null,
+          "phases": []
+        },
+        "evidence": [
+          "Preserved screening-cell area: 25 km².",
+          "Cell geometry is regional screening support, not an available development parcel or purchasable land area."
+        ],
+        "status": "further_verification_required",
+        "finding": "Parcel area, ownership, available expansion land and statutory use remain unknown.",
+        "verification": [
+          "Parcel survey, title/landowner, available contiguous area, access rights and local planning authority evidence."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "flood",
+        "requirement": "Riverine RP50 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "flood",
+        "requirement": "Riverine RP100 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "flood",
+        "requirement": "Coastal RP50 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "flood",
+        "requirement": "Coastal RP100 historical modelled flood context",
+        "requirement_value": {
+          "project_flood_acceptance_rule": null
+        },
+        "evidence": [
+          "Coverage: fully_supported; valid support 100% of cell.",
+          "Mean depth over valid support (including modelled zeros): 0 m.",
+          "Positive depth occupies 0% of valid support; unknown area 0 m²."
+        ],
+        "status": "supported_conditional_finding",
+        "finding": "Conditional historical modelled exposure only; valid zero is not proof of flood safety and no regulatory/engineering clearance rule is applied.",
+        "verification": [
+          "Local/site-level flood information and appropriately qualified engineering assessment; define an independently justified project-specific criterion separately."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "development_context",
+        "requirement": "Existing documented development in the wider region",
+        "requirement_value": {},
+        "evidence": [
+          "29 state-wide facility-directory source rows; grouped campuses/phases may overlap.",
+          "Approximate locality records are not assigned to this cell. Source capacities are not measured regional demand and are never subtracted from utility capacity."
+        ],
+        "status": "available_descriptive_evidence",
+        "finding": "Development activity is contextual evidence, not a regional consumption total or utility loading/headroom finding.",
+        "verification": [
+          "Resolve physical campus/phase identities, dates and actual demand with operators before any cumulative-demand study."
+        ]
+      },
+      {
+        "slot": "B",
+        "domain": "regulatory",
+        "requirement": "Planning and regulatory applicability",
+        "requirement_value": {},
+        "evidence": [
+          "No project-specific parcel, zoning, permit or current agency determination is supplied."
+        ],
+        "status": "missing_evidence",
+        "finding": "No legal compliance, planning approval or regulatory applicability verdict is issued.",
+        "verification": [
+          "Current authoritative planning, land, environmental and agency evidence for the actual project location."
+        ]
+      }
+    ],
+    "locations": {
+      "A": {
+        "cell_id": "JNS-00520",
+        "state": "Johor",
+        "facility_context_count": 29,
+        "facility_context_scope": "state_wide_source_directory_not_cell_membership"
+      },
+      "B": {
+        "cell_id": "JNS-00910",
+        "state": "Johor",
+        "facility_context_count": 29,
+        "facility_context_scope": "state_wide_source_directory_not_cell_membership"
+      }
+    }
+  }
+}

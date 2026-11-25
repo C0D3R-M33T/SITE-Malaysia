@@ -1,0 +1,5390 @@
+{
+  "schema_version": "site.beginner-handbook.execution.v1",
+  "scope": "Actual local isolated headless Chrome session using existing Product Experience2.0A, fictional inputs, external HTTPS blocked. No engineering or practitioner evaluation.",
+  "started_at_utc": "2026-11-16T17:13:54.047Z",
+  "browser": {
+    "Browser": "Chrome/157.0.8103.52",
+    "File-Path-Style": "posix",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "V8-Version": "15.7.112.23",
+    "WebKit-Version": "537.36 (@0985600c06a688b9c669e74afde7dacd5aaed047)"
+  },
+  "html_sha256": "8a300288bd1e753b9cfb407cbed82154e960cbf8f454db8dd98a3db95a971e11",
+  "checks": [
+    {
+      "name": "Blank first use and current product loaded",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "text": "Skip to workspace\nS.I.T.E.\nMALAYSIA\n▦\nOverview\n◇\nExplore\n⇄\nCompare\n≡\nInvestigate\n▤\nReports\nData & Methods ↗\n\nPreliminary investigation\nJohor · Negeri Sembilan\n\nNo active project\nBrowser session only\nWorkspace files\nExport workspace\n\nCreate a project or choose fictional examples to begin.\n\nINFRASTRUCTURE SCREENING, WITH CONTEXT\n\nStart your next investigation.\n\nBring project requirements, geographical evidence and analyst judgement into one organised workspace.\n\nSTART AN INVESTIGATION\n\nCreate a project\n\nEnter what you know. Unknown requirements can stay blank.\n\nCreate project →\n\nSEE THE WORKFLOW\n\nExplore a demonstration\n\nUse three clearly labelled fictional projects. All assumptions remain editable.\n\nOpen fictional examples →\n\nRESUME YOUR WORK\n\nImport a workspace\n\nOpen a saved project, enquiries and assessment history from your own file.\n\nImport workspace\n\nAnalytical coverage: Johor and Negeri Sembilan. Work stays in this browser session; export a workspace file to keep it.\n\nPreliminary investigation support. Map evidence does not establish engineering feasibility, utility serviceability or investment approval.",
+        "project_count": 0
+      }
+    },
+    {
+      "name": "Base-case four resource results",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "values": {
+          "annual_it_energy_mwh": 210240,
+          "annual_facility_energy_mwh": 294336,
+          "annual_site_water_litres": 105120000,
+          "average_daily_water_m3": 288
+        },
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            {
+              "path": "water.minimum_reclaimed_share_pct",
+              "message": "Reclaimed-water access, quality and deliverable share require provider verification; no connection is assumed."
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "name": "Two distinct main-case cells and clear baseline eligibility",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "cells": {
+          "A": "JNS-00520",
+          "B": "JNS-00910"
+        },
+        "evidence": [
+          {
+            "slot": "A",
+            "domain": "preferred_state",
+            "requirement": "Preferred state",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "A",
+            "domain": "electricity",
+            "requirement": "Electricity and utility connection",
+            "status": "further_verification_required"
+          },
+          {
+            "slot": "A",
+            "domain": "water",
+            "requirement": "Average/peak water supply and reclaimed share",
+            "status": "missing_evidence"
+          },
+          {
+            "slot": "A",
+            "domain": "cooling",
+            "requirement": "Cooling system and operating conditions",
+            "status": "not_evaluable"
+          },
+          {
+            "slot": "A",
+            "domain": "telecom",
+            "requirement": "Carrier count, fibre diversity and latency",
+            "status": "missing_evidence"
+          },
+          {
+            "slot": "A",
+            "domain": "land",
+            "requirement": "Land, expansion and phases",
+            "status": "further_verification_required"
+          },
+          {
+            "slot": "A",
+            "domain": "flood",
+            "requirement": "Riverine RP50 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "A",
+            "domain": "flood",
+            "requirement": "Riverine RP100 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "A",
+            "domain": "flood",
+            "requirement": "Coastal RP50 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "A",
+            "domain": "flood",
+            "requirement": "Coastal RP100 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "A",
+            "domain": "development_context",
+            "requirement": "Existing documented development in the wider region",
+            "status": "available_descriptive_evidence"
+          },
+          {
+            "slot": "A",
+            "domain": "regulatory",
+            "requirement": "Planning and regulatory applicability",
+            "status": "missing_evidence"
+          },
+          {
+            "slot": "B",
+            "domain": "preferred_state",
+            "requirement": "Preferred state",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "B",
+            "domain": "electricity",
+            "requirement": "Electricity and utility connection",
+            "status": "further_verification_required"
+          },
+          {
+            "slot": "B",
+            "domain": "water",
+            "requirement": "Average/peak water supply and reclaimed share",
+            "status": "missing_evidence"
+          },
+          {
+            "slot": "B",
+            "domain": "cooling",
+            "requirement": "Cooling system and operating conditions",
+            "status": "not_evaluable"
+          },
+          {
+            "slot": "B",
+            "domain": "telecom",
+            "requirement": "Carrier count, fibre diversity and latency",
+            "status": "missing_evidence"
+          },
+          {
+            "slot": "B",
+            "domain": "land",
+            "requirement": "Land, expansion and phases",
+            "status": "further_verification_required"
+          },
+          {
+            "slot": "B",
+            "domain": "flood",
+            "requirement": "Riverine RP50 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "B",
+            "domain": "flood",
+            "requirement": "Riverine RP100 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "B",
+            "domain": "flood",
+            "requirement": "Coastal RP50 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "B",
+            "domain": "flood",
+            "requirement": "Coastal RP100 historical modelled flood context",
+            "status": "supported_conditional_finding"
+          },
+          {
+            "slot": "B",
+            "domain": "development_context",
+            "requirement": "Existing documented development in the wider region",
+            "status": "available_descriptive_evidence"
+          },
+          {
+            "slot": "B",
+            "domain": "regulatory",
+            "requirement": "Planning and regulatory applicability",
+            "status": "missing_evidence"
+          }
+        ],
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            {
+              "path": "water.minimum_reclaimed_share_pct",
+              "message": "Reclaimed-water access, quality and deliverable share require provider verification; no connection is assumed."
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "name": "Actual map pointer selection preserves expected A cell",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Twenty suggested enquiries and one manual task",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "tasks": [
+          {
+            "id": "task-a6aacd098e654d57860a58a5cd377c9f",
+            "scope": "A",
+            "domain": "electricity",
+            "title": "Investigate Electricity and utility connection"
+          },
+          {
+            "id": "task-db092ff9c2424c879137cb60f2bc44da",
+            "scope": "A",
+            "domain": "water",
+            "title": "Investigate Average/peak water supply and reclaimed share"
+          },
+          {
+            "id": "task-6f85237a9312446b8fdf78b38a0f43e8",
+            "scope": "A",
+            "domain": "cooling",
+            "title": "Investigate Cooling system and operating conditions"
+          },
+          {
+            "id": "task-c43a4cf756cc4509828459050d80dea5",
+            "scope": "A",
+            "domain": "telecom",
+            "title": "Investigate Carrier count, fibre diversity and latency"
+          },
+          {
+            "id": "task-6f2f52988b7642d3aaca03ac9ee94c41",
+            "scope": "A",
+            "domain": "land",
+            "title": "Investigate Land, expansion and phases"
+          },
+          {
+            "id": "task-c2bf9e15f6a94f318b0f05cb5b9a3940",
+            "scope": "A",
+            "domain": "flood",
+            "title": "Investigate Riverine RP50 historical modelled flood context"
+          },
+          {
+            "id": "task-0df7533654424c52861ccb3d4eb162d4",
+            "scope": "A",
+            "domain": "flood",
+            "title": "Investigate Riverine RP100 historical modelled flood context"
+          },
+          {
+            "id": "task-ceaf307b109c44a29dd3541fc2766614",
+            "scope": "A",
+            "domain": "flood",
+            "title": "Investigate Coastal RP50 historical modelled flood context"
+          },
+          {
+            "id": "task-23300e745a914b439fa62b1a4ca0457f",
+            "scope": "A",
+            "domain": "flood",
+            "title": "Investigate Coastal RP100 historical modelled flood context"
+          },
+          {
+            "id": "task-e747ccf3652443ba85494e0414c47a28",
+            "scope": "A",
+            "domain": "regulatory",
+            "title": "Investigate Planning and regulatory applicability"
+          },
+          {
+            "id": "task-b2af8b65dc7a4e9aa54eceae7d4f3e0e",
+            "scope": "B",
+            "domain": "electricity",
+            "title": "Investigate Electricity and utility connection"
+          },
+          {
+            "id": "task-455d0cbabaa6406cafea8a9e501ad9d0",
+            "scope": "B",
+            "domain": "water",
+            "title": "Investigate Average/peak water supply and reclaimed share"
+          },
+          {
+            "id": "task-7b377ec4c26c40abaef20bb8ffddff5f",
+            "scope": "B",
+            "domain": "cooling",
+            "title": "Investigate Cooling system and operating conditions"
+          },
+          {
+            "id": "task-33699c04bfc54ce2a341afe1937f56bf",
+            "scope": "B",
+            "domain": "telecom",
+            "title": "Investigate Carrier count, fibre diversity and latency"
+          },
+          {
+            "id": "task-a59fb97b69e049a6bc272021fa0dfdf2",
+            "scope": "B",
+            "domain": "land",
+            "title": "Investigate Land, expansion and phases"
+          },
+          {
+            "id": "task-1449ca3b515b472f9bd0b3d68e79c7d0",
+            "scope": "B",
+            "domain": "flood",
+            "title": "Investigate Riverine RP50 historical modelled flood context"
+          },
+          {
+            "id": "task-4b822754f5b54b278f6937ab2e68ec83",
+            "scope": "B",
+            "domain": "flood",
+            "title": "Investigate Riverine RP100 historical modelled flood context"
+          },
+          {
+            "id": "task-007003fe28b64bf3a13ec6b3a6b8fd66",
+            "scope": "B",
+            "domain": "flood",
+            "title": "Investigate Coastal RP50 historical modelled flood context"
+          },
+          {
+            "id": "task-3498302d5e1c4b14b2602d67e594527a",
+            "scope": "B",
+            "domain": "flood",
+            "title": "Investigate Coastal RP100 historical modelled flood context"
+          },
+          {
+            "id": "task-fa784b1579244cddae4c27ac41b71c63",
+            "scope": "B",
+            "domain": "regulatory",
+            "title": "Investigate Planning and regulatory applicability"
+          },
+          {
+            "id": "task-17eab6103d0a47b781fece66f3fdc7c3",
+            "scope": "project",
+            "domain": "other",
+            "title": "FICTIONAL — Confirm the project assumptions"
+          }
+        ],
+        "dashboard": "21\nCurrent tasks\n21\nOutstanding enquiries\n21\nNot yet requested\n0\nRequested / awaiting response\n0\nResponse / evidence under review\n21\nEvidence unresolved\n0\nNeeds review\n0\nClosed / cancelled\nCount definitions · workflow activity only"
+      }
+    },
+    {
+      "name": "Water response is explicitly fictional and reviewed insufficient",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "task": {
+          "schema_version": "site.due_diligence.task.v1",
+          "task_id": "task-db092ff9c2424c879137cb60f2bc44da",
+          "project_id": "4af938d6-0283-4553-ad35-347842d79128",
+          "scenario_reference": "FICTIONAL — Harbour Learning DC",
+          "origin": "suggested",
+          "scope": "A",
+          "linked_cell_id": "JNS-00520",
+          "domain": "water",
+          "requirement_key": "operator.v1/water",
+          "title": "Investigate Average/peak water supply and reclaimed share",
+          "information_needed": "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share.",
+          "reason": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+          "available_evidence_summary": "Flood evidence describes historical modelled hazard/support, not water-network supply.\nNo verified deliverable supply or reclaimed-water network dataset is supplied.",
+          "unresolved_fact": "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share.",
+          "suggested_role": "Water/reclamation provider and water engineer",
+          "dependency_snapshot": {
+            "requirements": {
+              "identity": {
+                "category": "colocation",
+                "development_type": "new_development",
+                "commissioning_year": 2028
+              },
+              "electrical": {
+                "it_design_load_mw": 40,
+                "peak_facility_demand_mw": 60,
+                "requested_grid_connection_mw": 80,
+                "contracted_utility_capacity_mw": null,
+                "redundancy_preference": "Fictional N+1 equipment redundancy; utility arrangement unconfirmed.",
+                "preferred_connection_voltage_kv": 132,
+                "annual_average_utilisation_pct": 60,
+                "annual_pue": 1.4,
+                "onsite_renewable_capacity_mw": 5,
+                "onsite_renewable_annual_mwh": 8000,
+                "backup_generation_capacity_mw": 60
+              },
+              "water": {
+                "average_daily_demand_m3": 300,
+                "peak_daily_supply_m3": 600,
+                "annual_wue_l_per_kwh": 0.5,
+                "preferred_sources": [
+                  "potable_utility",
+                  "reclaimed"
+                ],
+                "minimum_reclaimed_share_pct": 30,
+                "cooling_water_quality": "Fictional: engineer to specify treatment and equipment limits.",
+                "supply_redundancy": "Fictional: assess independent supply and storage; availability unknown."
+              },
+              "cooling": {
+                "system_type": "hybrid",
+                "operating_conditions": "Fictional hybrid concept; temperature and humidity limits await design.",
+                "redundancy_requirements": "Fictional N+1 cooling equipment.",
+                "efficiency_assumptions": "PUE1.4 and WUE0.5 are separate annual assumptions, not guaranteed by category."
+              },
+              "telecom": null,
+              "land": {
+                "required_area_ha": 20,
+                "expansion_area_ha": 10,
+                "phase_count": 2,
+                "phases": [
+                  {
+                    "name": "Phase 1 training opening",
+                    "future_power_demand_mw": 20,
+                    "commissioning_year": 2028
+                  },
+                  {
+                    "name": "Phase 2 training expansion",
+                    "future_power_demand_mw": 20,
+                    "commissioning_year": 2030
+                  }
+                ]
+              },
+              "preferred_state": null
+            },
+            "cell": {
+              "scope": "A",
+              "selected_cell_id": "JNS-00520",
+              "state": "Johor"
+            },
+            "sources": {
+              "grid_sha256": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+              "grid_version": "v1.1-7abe2c41fdddedb7",
+              "phase2b_run_id": null,
+              "context_json": "{\"boundaries\":{\"file\":\"data_cache/states_adm1.geojson\",\"file_sha256\":\"de8b44337315de60019951d76744765ebdd5efc9c5823e0933b4dc15a0ed20d4\",\"provider_reference\":\"https://www.geoboundaries.org/\",\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson\"}}",
+              "products": []
+            },
+            "evidence": {
+              "requirement_key": "operator.v1/water",
+              "row_status": "missing_evidence",
+              "requirement_value_json": "{\"annual_wue_l_per_kwh\":0.5,\"average_daily_demand_m3\":300,\"cooling_water_quality\":\"Fictional: engineer to specify treatment and equipment limits.\",\"minimum_reclaimed_share_pct\":30,\"peak_daily_supply_m3\":600,\"preferred_sources\":[\"potable_utility\",\"reclaimed\"],\"supply_redundancy\":\"Fictional: assess independent supply and storage; availability unknown.\"}",
+              "evidence_json": "{\"row\":[\"Flood evidence describes historical modelled hazard/support, not water-network supply.\",\"No verified deliverable supply or reclaimed-water network dataset is supplied.\"]}",
+              "finding": "Water supply, peak deliverability, quality and reclaimed-water serviceability are not established.",
+              "verification": [
+                "Water utility/reclamation provider confirmation of capacity, seasonal reliability, quality, network connection and minimum reclaimed share."
+              ],
+              "source_product_id": null
+            }
+          },
+          "responsible_organisation": "FICTIONAL water enquiry owner",
+          "assigned_contact": "",
+          "enquiry_status": "under_review",
+          "evidence_status": "reviewed_insufficient",
+          "request_date": "2026-11-16",
+          "follow_up_date": null,
+          "response_date": "2026-11-17",
+          "analyst_notes": "",
+          "evidence_review_notes": "FICTIONAL note discusses average300m3/day only. Peak600m3/day,30% reclaimed share, seasonal reliability and quality remain unconfirmed.",
+          "not_applicable_reason": "",
+          "manual_review_reason": "",
+          "evidence_references": [
+            {
+              "title": "FICTIONAL water response WAT-01",
+              "provider": "Training water provider — fictional",
+              "reference_date": "2026-11-17",
+              "source_url_or_local_reference": "Training note WAT-01 — invented example",
+              "limitations": "Fictional average-demand discussion only; no peak supply, reclaimed share or actual provider commitment.",
+              "authority": "No authority — training example",
+              "instrument_identifier": "FICTIONAL-WAT-01",
+              "jurisdiction": "Training Johor case; parcel unknown",
+              "applicability_enquiry": "Ask a real provider about the actual parcel and requirements.",
+              "document_reviewed": true,
+              "reference_id": "2d131182-75f7-4a84-b404-0e25e5f0b8f9"
+            }
+          ],
+          "priority": "high",
+          "archived": false,
+          "created_at": "2026-11-16T17:19:45Z",
+          "updated_at": "2026-11-16T17:21:50Z",
+          "review_history": []
+        }
+      }
+    },
+    {
+      "name": "Main enquiry dashboard after requested and insufficient-response exercises",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "dashboard": "21\nCurrent tasks\n21\nOutstanding enquiries\n19\nNot yet requested\n1\nRequested / awaiting response\n1\nResponse / evidence under review\n21\nEvidence unresolved\n0\nNeeds review\n0\nClosed / cancelled\nCount definitions · workflow activity only"
+      }
+    },
+    {
+      "name": "First assessment finalised with original80MW snapshot and21tasks",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "identity": {
+          "id": "assessment-ec9d56ff2f9b4caaa0def3e125f2b549",
+          "revision": 1,
+          "scope": "comparison"
+        },
+        "selected_rows": 24,
+        "task_count": 21,
+        "reference_count": 1,
+        "validation": {
+          "valid": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "name": "Memorandum uses finalised original snapshot",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "report_id": "memorandum-69238b9b-34ad-4b12-a7a6-882dfacdcccb",
+        "title": "Preliminary Investment Screening Memorandum",
+        "source_identity": {
+          "assessment_id": "assessment-ec9d56ff2f9b4caaa0def3e125f2b549",
+          "project_id": "4af938d6-0283-4553-ad35-347842d79128",
+          "revision": 1,
+          "scope": "comparison",
+          "linked_cells": {
+            "A": "JNS-00520",
+            "B": "JNS-00910"
+          },
+          "snapshot_schema_version": "site.analyst.snapshot.v1",
+          "captured_at": "2026-11-16T17:23:34Z",
+          "assessment_date": "2026-11-17",
+          "evidence_as_of": "2026-11-17"
+        },
+        "current_comparison": {
+          "evaluated": true,
+          "requires_reassessment": false,
+          "evaluated_at": "2026-11-16T17:27:45Z",
+          "changes": [],
+          "current_summary": {
+            "project_id": "4af938d6-0283-4553-ad35-347842d79128",
+            "project_name": "FICTIONAL — Harbour Learning DC",
+            "selected_cells": {
+              "A": "JNS-00520",
+              "B": "JNS-00910"
+            },
+            "requested_grid_connection_mw": 80,
+            "it_design_load_mw": 40,
+            "average_daily_water_demand_m3": 300,
+            "peak_daily_water_supply_m3": 600,
+            "tasks": [
+              {
+                "task_id": "task-a6aacd098e654d57860a58a5cd377c9f",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "requested",
+                "evidence_status": "not_received",
+                "archived": false
+              },
+              {
+                "task_id": "task-db092ff9c2424c879137cb60f2bc44da",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "under_review",
+                "evidence_status": "reviewed_insufficient",
+                "archived": false
+              },
+              {
+                "task_id": "task-6f85237a9312446b8fdf78b38a0f43e8",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-c43a4cf756cc4509828459050d80dea5",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-6f2f52988b7642d3aaca03ac9ee94c41",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-c2bf9e15f6a94f318b0f05cb5b9a3940",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-0df7533654424c52861ccb3d4eb162d4",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-ceaf307b109c44a29dd3541fc2766614",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-23300e745a914b439fa62b1a4ca0457f",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-e747ccf3652443ba85494e0414c47a28",
+                "scope": "A",
+                "linked_cell_id": "JNS-00520",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-b2af8b65dc7a4e9aa54eceae7d4f3e0e",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-455d0cbabaa6406cafea8a9e501ad9d0",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-7b377ec4c26c40abaef20bb8ffddff5f",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-33699c04bfc54ce2a341afe1937f56bf",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-a59fb97b69e049a6bc272021fa0dfdf2",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-1449ca3b515b472f9bd0b3d68e79c7d0",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-4b822754f5b54b278f6937ab2e68ec83",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-007003fe28b64bf3a13ec6b3a6b8fd66",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-3498302d5e1c4b14b2602d67e594527a",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-fa784b1579244cddae4c27ac41b71c63",
+                "scope": "B",
+                "linked_cell_id": "JNS-00910",
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              },
+              {
+                "task_id": "task-17eab6103d0a47b781fece66f3fdc7c3",
+                "scope": "project",
+                "linked_cell_id": null,
+                "enquiry_status": "not_requested",
+                "evidence_status": "not_assessed",
+                "archived": false
+              }
+            ]
+          },
+          "evaluation_note": "Compared with the supplied current project, register and evidence at generation; historical fields remain unchanged."
+        }
+      }
+    },
+    {
+      "name": "Report returns to original assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Changed requirement flags reassessment while original80MW remains",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "changes": [
+          {
+            "dependency": "project_requirements_json",
+            "message": "Operator requirements or material project assumptions changed."
+          },
+          {
+            "dependency": "evidence_json",
+            "message": "Linked geographical findings, evidence gaps or model limitations changed."
+          },
+          {
+            "dependency": "tasks_json",
+            "message": "Linked investigation information, evidence review, references, archive/removal or freshness changed."
+          }
+        ],
+        "review_tasks": [
+          {
+            "scope": "A",
+            "domain": "electricity"
+          },
+          {
+            "scope": "A",
+            "domain": "water"
+          },
+          {
+            "scope": "A",
+            "domain": "cooling"
+          },
+          {
+            "scope": "A",
+            "domain": "regulatory"
+          },
+          {
+            "scope": "B",
+            "domain": "electricity"
+          },
+          {
+            "scope": "B",
+            "domain": "water"
+          },
+          {
+            "scope": "B",
+            "domain": "cooling"
+          },
+          {
+            "scope": "B",
+            "domain": "regulatory"
+          },
+          {
+            "scope": "project",
+            "domain": "other"
+          }
+        ],
+        "buttons": [
+          {
+            "id": "assessment-reassess",
+            "text": "Reassess · create a new revision draft"
+          },
+          {
+            "id": "assessment-archive",
+            "text": "Archive assessment"
+          },
+          {
+            "id": "assessment-withdraw",
+            "text": "Withdraw assessment with reason"
+          },
+          {
+            "id": "assessment-close-editor",
+            "text": "Close assessment view"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Regenerated original-source report separates old80MW and current120MW",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "changes": [
+          {
+            "dependency": "project_requirements_json",
+            "message": "Operator requirements or material project assumptions changed."
+          },
+          {
+            "dependency": "evidence_json",
+            "message": "Linked geographical findings, evidence gaps or model limitations changed."
+          },
+          {
+            "dependency": "tasks_json",
+            "message": "Linked investigation information, evidence review, references, archive/removal or freshness changed."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Explicit task review stores history and reopens evidence review",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "history": 1,
+        "remaining": 8
+      }
+    },
+    {
+      "name": "Explicit successor preserves original80MW and captures revised120MW",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "records": [
+          {
+            "id": "assessment-ec9d56ff2f9b4caaa0def3e125f2b549",
+            "revision": 1,
+            "lifecycle": "finalised",
+            "disposition": "hold_pending_evidence",
+            "requested_mw": 80,
+            "needs_review": 0
+          },
+          {
+            "id": "assessment-a82b225766364c3a9e204d76551c8247",
+            "revision": 2,
+            "lifecycle": "finalised",
+            "disposition": "hold_pending_evidence",
+            "requested_mw": 120,
+            "needs_review": 8
+          }
+        ]
+      }
+    },
+    {
+      "name": "Facility filters count source rows and preserve approximate location caveat",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "count": 10,
+        "label": "10 of 59 directory source rows · 10 publishable reference locations"
+      }
+    },
+    {
+      "name": "Unlocated-only filter retains three directory rows without invented markers",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "label": "3 of 59 directory source rows · 0 publishable reference locations"
+      }
+    },
+    {
+      "name": "Duplication copies inputs and cells but starts blank investigation histories",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "buttons": [
+          {
+            "id": "planner-new",
+            "label": "New project"
+          },
+          {
+            "id": "planner-duplicate",
+            "label": "Duplicate"
+          },
+          {
+            "id": "planner-clear",
+            "label": "Clear inputs"
+          },
+          {
+            "id": "planner-delete",
+            "label": "Delete project"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Alternative case values and scenario differences",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "values": {
+          "annual_it_energy_mwh": 140160,
+          "annual_facility_energy_mwh": 182208,
+          "annual_site_water_litres": 28032000,
+          "average_daily_water_m3": 76.8
+        },
+        "warnings": [
+          {
+            "path": "water.minimum_reclaimed_share_pct",
+            "message": "Reclaimed-water access, quality and deliverable share require provider verification; no connection is assumed."
+          },
+          {
+            "path": "water.average_daily_demand_m3",
+            "message": "Stated average water demand and WUE-derived average differ by at least 20% of the larger value. This declared review trigger is not a calibrated engineering threshold; reconcile boundaries and assumptions. Both values are retained."
+          }
+        ],
+        "differences": [
+          {
+            "field": "annual_it_energy_mwh",
+            "label": "Derived annual IT energy",
+            "unit": "MWh/year",
+            "values": [
+              210240,
+              140160
+            ],
+            "max_minus_min": 70080
+          },
+          {
+            "field": "annual_facility_energy_mwh",
+            "label": "Derived annual facility energy",
+            "unit": "MWh/year",
+            "values": [
+              294336,
+              182208
+            ],
+            "max_minus_min": 112128
+          },
+          {
+            "field": "annual_site_water_litres",
+            "label": "Derived annual on-site water",
+            "unit": "L/year",
+            "values": [
+              105120000,
+              28032000
+            ],
+            "max_minus_min": 77088000
+          },
+          {
+            "field": "average_daily_water_m3",
+            "label": "WUE-derived average daily water",
+            "unit": "m³/day",
+            "values": [
+              288,
+              76.8
+            ],
+            "max_minus_min": 211.2
+          }
+        ]
+      }
+    },
+    {
+      "name": "Blank WUE leaves water unknown but energy available",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "values": {
+          "annual_it_energy_mwh": 140160,
+          "annual_facility_energy_mwh": 182208,
+          "annual_site_water_litres": null,
+          "average_daily_water_m3": null
+        }
+      }
+    },
+    {
+      "name": "Explicit zero WUE computes zero water under stated boundary",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Invalid PUE blocks resource calculations",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "errors": [
+          {
+            "path": "$.electrical.annual_pue",
+            "message": "Value is outside the documented numeric range for this field."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Utilisation outside0to100 is rejected",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Partial support and positive flood example has zero valid P90",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "values": {
+          "valid": 0.6632189767883835,
+          "positive": 0.06735903887288112,
+          "mean": 0.0158644031948242,
+          "p90": 0,
+          "max": 0.23552003502845764,
+          "lower": 0.04467379283872117,
+          "upper": 0.38145481605033765
+        }
+      }
+    },
+    {
+      "name": "Unsupported riverine is unknown and remains separate from coastal zero",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "riverine": {
+          "coverage": "unsupported",
+          "mean": null,
+          "upper": "unbounded_above"
+        },
+        "coastal": {
+          "coverage": "fully_supported",
+          "mean": 0
+        }
+      }
+    },
+    {
+      "name": "Successful actual pointer click on principal cell",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "selected": {
+          "A": "JNS-00520",
+          "B": "JNS-00910",
+          "activeSlot": "A"
+        }
+      }
+    },
+    {
+      "name": "Actual pointer changes A from00021to00520",
+      "passed": false,
+      "detail": {
+        "passed": false,
+        "selected": {
+          "A": "JNS-00021",
+          "B": "JNS-00910"
+        },
+        "visibleview": "explore"
+      }
+    },
+    {
+      "name": "Verified pointer selection after settled map rendering",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Independent workflow and evidence states are not forced into a sequence",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Reviewed conflicting evidence can be recorded with explicit reviewed source",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Closed and reviewed-supporting describes analyst workflow rather than map clearance",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "dashboard": "1Current tasks0Outstanding enquiries0Not yet requested0Requested / awaiting response0Response / evidence under review0Evidence unresolved0Needs review1Closed / cancelledCount definitions · workflow activity onlyCounts cover non-archived tasks and may overlap. Outstanding excludes closed/cancelled; not yet requested includes request prepared; awaiting is Requested; under review includes response received, under review, or received-unvalidated evidence. Unresolved excludes reviewed-supporting and justified not-applicable evidence, which remain analyst records. Needs review includes changed dependencies or an explicit review flag. No count establishes feasibility, approval, risk or information value."
+      }
+    },
+    {
+      "name": "Justified not-applicable and cancelled remain explicit analyst records",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Manual review flag works without data change",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit review reopens evidence while closed/cancelled workflow stays independent",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Enquiry archive is reversible",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Restore and reference-metadata removal preserve the task",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project scope has no geographical support row choices",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project-level finalised assessment has no geographical snapshot",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "id": "assessment-690ef558edff4dea95e885a94f281ef8"
+      }
+    },
+    {
+      "name": "Assessment archive retains record and can be restored",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Withdrawal records reason without removing finalised snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Restored lifecycle has four explicit history events",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Observation lines become separate qualified analyst observations",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Draft relink is explicit after location change",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Discard visible draft edits restores committed record",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Clear inputs preserves tasks and assessment history",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "project": "",
+        "tasks": 1,
+        "assessments": 3
+      }
+    },
+    {
+      "name": "Delete disposable project leaves main project and its history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Combined enquiry filters select one stale A water task",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Supplied fictional examples are explicit and separately labelled",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "names": [
+          {
+            "name": "FICTIONAL — Harbour Learning DC",
+            "fictional": false
+          },
+          {
+            "name": "Fictional small enterprise scenario",
+            "fictional": true
+          },
+          {
+            "name": "Fictional medium colocation scenario",
+            "fictional": true
+          },
+          {
+            "name": "Fictional hyperscale scenario",
+            "fictional": true
+          }
+        ],
+        "active_tasks": 0,
+        "active_assessments": 0
+      }
+    },
+    {
+      "name": "Reload clears session records",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "projects": 0
+      }
+    },
+    {
+      "name": "Full workspace import restores21tasks and two remapped revisions",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "active": "0748cc60-7f38-4388-a38c-5b5166ed1630",
+        "cells": {
+          "A": "JNS-00520",
+          "B": "JNS-00910"
+        },
+        "records": [
+          {
+            "id": "assessment-8c6fff3615494bd4ad5758bb77e397f1",
+            "revision": 1,
+            "predecessor": null,
+            "successor": "assessment-d22b639e762a4a5e832fa1cdc9db362b"
+          },
+          {
+            "id": "assessment-d22b639e762a4a5e832fa1cdc9db362b",
+            "revision": 2,
+            "predecessor": "assessment-8c6fff3615494bd4ad5758bb77e397f1",
+            "successor": null
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "name": "Unsupported import rejected while existing investigation remains",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "status": "Assessment import rejected: Unsupported project or management workspace schema version"
+      }
+    },
+    {
+      "name": "Memorandum is not a supported editable-workspace format",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "status": "Assessment import rejected: Unsupported project or management workspace schema version"
+      }
+    },
+    {
+      "name": "Legacy brief import has no invented tasks or assessments",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Legacy management import retains tasks but cannot invent assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Actual pointer selects B after distinct target choice",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Boundary overlay can be hidden independently",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit retain-status checkbox preserves reviewed evidence state",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Deprioritise is an analyst-entered draft disposition",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All-history view exposes both imported finalised revisions",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "screenshots": [
+    "01-welcome.png",
+    "02-project-brief.png",
+    "03-resource-estimates.png",
+    "04-water-cooling-land.png",
+    "05-selected-areas.png",
+    "06-area-comparison.png",
+    "07-map-layers-and-index.png",
+    "08-requirements-evidence.png",
+    "09-enquiry-register.png",
+    "10-enquiry-reference-review.png",
+    "11-assessment-draft.png",
+    "12-finalised-assessment.png",
+    "13-memorandum-preview.png",
+    "14-reassessment-warning.png",
+    "15-explicit-revision-history.png",
+    "16-facility-context.png",
+    "17-data-and-methods.png",
+    "18-resource-scenario-comparison.png",
+    "19-partial-positive-flood.png",
+    "20-unknown-riverine-support.png",
+    "21-imported-workspace.png",
+    "19-partial-positive-flood.png",
+    "19-partial-positive-flood.png",
+    "20-unknown-riverine-support.png",
+    "20-unknown-riverine-support.png",
+    "15-explicit-revision-history.png"
+  ],
+  "actions": [
+    {
+      "op": "check",
+      "name": "Blank first use and current product loaded",
+      "at_utc": "2026-11-16T17:14:19.469Z"
+    },
+    {
+      "op": "shot",
+      "name": "01-welcome.png",
+      "at_utc": "2026-11-16T17:14:19.695Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-create",
+      "at_utc": "2026-11-16T17:14:20.012Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:14:20.022Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:16:29.980Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:16:50.590Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:16:52.620Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:16:52.624Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-add-phase",
+      "at_utc": "2026-11-16T17:16:52.839Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-add-phase",
+      "at_utc": "2026-11-16T17:16:53.034Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:17:14.272Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-planner-source='potable_utility']",
+      "at_utc": "2026-11-16T17:17:14.475Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-planner-source='reclaimed']",
+      "at_utc": "2026-11-16T17:17:14.678Z"
+    },
+    {
+      "op": "shot",
+      "name": "02-project-brief.png",
+      "at_utc": "2026-11-16T17:17:15.548Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:17:15.905Z"
+    },
+    {
+      "op": "shot",
+      "name": "03-resource-estimates.png",
+      "at_utc": "2026-11-16T17:17:16.119Z"
+    },
+    {
+      "op": "check",
+      "name": "Base-case four resource results",
+      "at_utc": "2026-11-16T17:17:16.121Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:17:32.721Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:17:33.505Z"
+    },
+    {
+      "op": "shot",
+      "name": "04-water-cooling-land.png",
+      "at_utc": "2026-11-16T17:17:33.788Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:17:34.195Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:17:34.351Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-B",
+      "at_utc": "2026-11-16T17:17:34.502Z"
+    },
+    {
+      "op": "shot",
+      "name": "05-selected-areas.png",
+      "at_utc": "2026-11-16T17:17:34.718Z"
+    },
+    {
+      "op": "check",
+      "name": "Two distinct main-case cells and clear baseline eligibility",
+      "at_utc": "2026-11-16T17:17:34.720Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:17:35.072Z"
+    },
+    {
+      "op": "shot",
+      "name": "06-area-comparison.png",
+      "at_utc": "2026-11-16T17:17:35.276Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:18:44.979Z"
+    },
+    {
+      "op": "click",
+      "name": "#fit-A",
+      "at_utc": "2026-11-16T17:18:45.234Z"
+    },
+    {
+      "op": "click",
+      "name": "#map-target-A",
+      "at_utc": "2026-11-16T17:18:45.448Z"
+    },
+    {
+      "op": "check",
+      "name": "Actual map pointer selection preserves expected A cell",
+      "at_utc": "2026-11-16T17:18:46.853Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-roads",
+      "at_utc": "2026-11-16T17:18:47.076Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-substations",
+      "at_utc": "2026-11-16T17:18:47.206Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-grid",
+      "at_utc": "2026-11-16T17:18:47.329Z"
+    },
+    {
+      "op": "shot",
+      "name": "07-map-layers-and-index.png",
+      "at_utc": "2026-11-16T17:18:47.562Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-grid",
+      "at_utc": "2026-11-16T17:18:47.681Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-roads",
+      "at_utc": "2026-11-16T17:18:47.822Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-substations",
+      "at_utc": "2026-11-16T17:18:47.942Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:18:48.306Z"
+    },
+    {
+      "op": "shot",
+      "name": "08-requirements-evidence.png",
+      "at_utc": "2026-11-16T17:18:48.532Z"
+    },
+    {
+      "op": "nav",
+      "name": "files",
+      "at_utc": "2026-11-16T17:18:48.760Z"
+    },
+    {
+      "op": "download",
+      "name": "01-base-project-brief.json",
+      "at_utc": "2026-11-16T17:18:49.349Z"
+    },
+    {
+      "op": "download",
+      "name": "02-base-workspace-before-enquiries.json",
+      "at_utc": "2026-11-16T17:18:49.655Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:18:50.002Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:18:50.005Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/electricity']",
+      "at_utc": "2026-11-16T17:19:45.105Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/water']",
+      "at_utc": "2026-11-16T17:19:45.316Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/cooling']",
+      "at_utc": "2026-11-16T17:19:45.527Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/telecom']",
+      "at_utc": "2026-11-16T17:19:45.741Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/land']",
+      "at_utc": "2026-11-16T17:19:45.960Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/flood/riverine_rp50']",
+      "at_utc": "2026-11-16T17:19:46.181Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/flood/riverine_rp100']",
+      "at_utc": "2026-11-16T17:19:46.403Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/flood/coastal_rp50']",
+      "at_utc": "2026-11-16T17:19:46.636Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/flood/coastal_rp100']",
+      "at_utc": "2026-11-16T17:19:46.875Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='A'][data-dd-suggest-key='operator.v1/regulatory']",
+      "at_utc": "2026-11-16T17:19:47.105Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/electricity']",
+      "at_utc": "2026-11-16T17:19:47.338Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/water']",
+      "at_utc": "2026-11-16T17:19:47.572Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/cooling']",
+      "at_utc": "2026-11-16T17:19:47.805Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/telecom']",
+      "at_utc": "2026-11-16T17:19:48.042Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/land']",
+      "at_utc": "2026-11-16T17:19:48.281Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/flood/riverine_rp50']",
+      "at_utc": "2026-11-16T17:19:48.526Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/flood/riverine_rp100']",
+      "at_utc": "2026-11-16T17:19:48.773Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/flood/coastal_rp50']",
+      "at_utc": "2026-11-16T17:19:49.020Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/flood/coastal_rp100']",
+      "at_utc": "2026-11-16T17:19:49.274Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-suggestion-list [data-dd-suggest-scope='B'][data-dd-suggest-key='operator.v1/regulatory']",
+      "at_utc": "2026-11-16T17:19:49.523Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-scope",
+      "at_utc": "2026-11-16T17:19:49.638Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-domain",
+      "at_utc": "2026-11-16T17:19:49.755Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-title",
+      "at_utc": "2026-11-16T17:19:49.872Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-needed",
+      "at_utc": "2026-11-16T17:19:49.990Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-manual-form button[type='submit']",
+      "at_utc": "2026-11-16T17:19:50.263Z"
+    },
+    {
+      "op": "shot",
+      "name": "09-enquiry-register.png",
+      "at_utc": "2026-11-16T17:19:50.567Z"
+    },
+    {
+      "op": "check",
+      "name": "Twenty suggested enquiries and one manual task",
+      "at_utc": "2026-11-16T17:19:50.569Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-edit='task-a6aacd098e654d57860a58a5cd377c9f']",
+      "at_utc": "2026-11-16T17:21:12.586Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:21:12.589Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:21:13.494Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-edit='task-db092ff9c2424c879137cb60f2bc44da']",
+      "at_utc": "2026-11-16T17:21:13.778Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-add-reference",
+      "at_utc": "2026-11-16T17:21:14.503Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:21:14.506Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:21:49.386Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-responsible_organisation",
+      "at_utc": "2026-11-16T17:21:49.504Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:21:49.621Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:21:49.739Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-priority",
+      "at_utc": "2026-11-16T17:21:49.856Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-request_date",
+      "at_utc": "2026-11-16T17:21:49.974Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-response_date",
+      "at_utc": "2026-11-16T17:21:50.092Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_review_notes",
+      "at_utc": "2026-11-16T17:21:50.211Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:21:50.214Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:21:50.524Z"
+    },
+    {
+      "op": "check",
+      "name": "Water response is explicitly fictional and reviewed insufficient",
+      "at_utc": "2026-11-16T17:21:50.526Z"
+    },
+    {
+      "op": "shot",
+      "name": "10-enquiry-reference-review.png",
+      "at_utc": "2026-11-16T17:21:50.814Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-close-editor",
+      "at_utc": "2026-11-16T17:21:51.067Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-edit='task-a6aacd098e654d57860a58a5cd377c9f']",
+      "at_utc": "2026-11-16T17:21:51.268Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-responsible_organisation",
+      "at_utc": "2026-11-16T17:21:51.385Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-assigned_contact",
+      "at_utc": "2026-11-16T17:21:51.499Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:21:51.615Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:21:51.731Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-priority",
+      "at_utc": "2026-11-16T17:21:51.848Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-request_date",
+      "at_utc": "2026-11-16T17:21:51.966Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-follow_up_date",
+      "at_utc": "2026-11-16T17:21:52.085Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-analyst_notes",
+      "at_utc": "2026-11-16T17:21:52.201Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:21:52.489Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-close-editor",
+      "at_utc": "2026-11-16T17:21:52.737Z"
+    },
+    {
+      "op": "check",
+      "name": "Main enquiry dashboard after requested and insufficient-response exercises",
+      "at_utc": "2026-11-16T17:21:52.739Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:21:53.099Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:21:53.100Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-new-scope",
+      "at_utc": "2026-11-16T17:22:48.407Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-create",
+      "at_utc": "2026-11-16T17:22:49.048Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:22:49.063Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-disposition",
+      "at_utc": "2026-11-16T17:23:32.539Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-analyst_identifier",
+      "at_utc": "2026-11-16T17:23:32.656Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-analyst_role",
+      "at_utc": "2026-11-16T17:23:32.773Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-assessment_date",
+      "at_utc": "2026-11-16T17:23:32.891Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-evidence_as_of",
+      "at_utc": "2026-11-16T17:23:33.008Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_action",
+      "at_utc": "2026-11-16T17:23:33.124Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-rationale",
+      "at_utc": "2026-11-16T17:23:33.246Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-principal_factors",
+      "at_utc": "2026-11-16T17:23:33.367Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-information_limitations",
+      "at_utc": "2026-11-16T17:23:33.484Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-unresolved_requirements",
+      "at_utc": "2026-11-16T17:23:33.601Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-assumptions",
+      "at_utc": "2026-11-16T17:23:33.720Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-reconsideration_conditions",
+      "at_utc": "2026-11-16T17:23:33.837Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_investigation_actions",
+      "at_utc": "2026-11-16T17:23:33.954Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-comments",
+      "at_utc": "2026-11-16T17:23:34.070Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:23:34.073Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-save-draft",
+      "at_utc": "2026-11-16T17:23:34.363Z"
+    },
+    {
+      "op": "shot",
+      "name": "11-assessment-draft.png",
+      "at_utc": "2026-11-16T17:23:34.668Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-finalise",
+      "at_utc": "2026-11-16T17:23:35.384Z"
+    },
+    {
+      "op": "check",
+      "name": "First assessment finalised with original80MW snapshot and21tasks",
+      "at_utc": "2026-11-16T17:23:35.489Z"
+    },
+    {
+      "op": "shot",
+      "name": "12-finalised-assessment.png",
+      "at_utc": "2026-11-16T17:23:35.782Z"
+    },
+    {
+      "op": "nav",
+      "name": "files",
+      "at_utc": "2026-11-16T17:23:36.027Z"
+    },
+    {
+      "op": "nav",
+      "name": "reports",
+      "at_utc": "2026-11-16T17:23:46.892Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:23:46.894Z"
+    },
+    {
+      "op": "set",
+      "name": "management-report-assessment",
+      "at_utc": "2026-11-16T17:27:44.970Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-generate",
+      "at_utc": "2026-11-16T17:27:45.600Z"
+    },
+    {
+      "op": "check",
+      "name": "Memorandum uses finalised original snapshot",
+      "at_utc": "2026-11-16T17:27:45.679Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-preview",
+      "at_utc": "2026-11-16T17:27:45.905Z"
+    },
+    {
+      "op": "shot",
+      "name": "13-memorandum-preview.png",
+      "at_utc": "2026-11-16T17:27:46.271Z"
+    },
+    {
+      "op": "download",
+      "name": "04-base-memorandum.html",
+      "at_utc": "2026-11-16T17:27:46.625Z"
+    },
+    {
+      "op": "download",
+      "name": "05-base-memorandum.json",
+      "at_utc": "2026-11-16T17:27:47.047Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-print",
+      "at_utc": "2026-11-16T17:27:47.243Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:27:47.244Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-view-source",
+      "at_utc": "2026-11-16T17:27:47.743Z"
+    },
+    {
+      "op": "check",
+      "name": "Report returns to original assessment history",
+      "at_utc": "2026-11-16T17:27:47.744Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:27:48.123Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:27:48.598Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:27:48.975Z"
+    },
+    {
+      "op": "check",
+      "name": "Changed requirement flags reassessment while original80MW remains",
+      "at_utc": "2026-11-16T17:27:49.062Z"
+    },
+    {
+      "op": "shot",
+      "name": "14-reassessment-warning.png",
+      "at_utc": "2026-11-16T17:27:49.348Z"
+    },
+    {
+      "op": "nav",
+      "name": "reports",
+      "at_utc": "2026-11-16T17:28:41.404Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-generate",
+      "at_utc": "2026-11-16T17:28:41.997Z"
+    },
+    {
+      "op": "check",
+      "name": "Regenerated original-source report separates old80MW and current120MW",
+      "at_utc": "2026-11-16T17:28:42.003Z"
+    },
+    {
+      "op": "download",
+      "name": "06-original-assessment-after-change.json",
+      "at_utc": "2026-11-16T17:28:42.418Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:28:42.804Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-edit='task-a6aacd098e654d57860a58a5cd377c9f']",
+      "at_utc": "2026-11-16T17:28:43.024Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-review-reason",
+      "at_utc": "2026-11-16T17:28:43.156Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-review-current",
+      "at_utc": "2026-11-16T17:28:43.562Z"
+    },
+    {
+      "op": "check",
+      "name": "Explicit task review stores history and reopens evidence review",
+      "at_utc": "2026-11-16T17:28:43.614Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-close-editor",
+      "at_utc": "2026-11-16T17:28:44.027Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:28:44.421Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-revision-reason",
+      "at_utc": "2026-11-16T17:28:44.568Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-reassess",
+      "at_utc": "2026-11-16T17:28:44.933Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:28:44.939Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-disposition",
+      "at_utc": "2026-11-16T17:36:33.308Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_action",
+      "at_utc": "2026-11-16T17:36:33.487Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-rationale",
+      "at_utc": "2026-11-16T17:36:33.637Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-principal_factors",
+      "at_utc": "2026-11-16T17:36:33.815Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-information_limitations",
+      "at_utc": "2026-11-16T17:36:33.985Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-unresolved_requirements",
+      "at_utc": "2026-11-16T17:36:34.130Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-reconsideration_conditions",
+      "at_utc": "2026-11-16T17:36:34.291Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_investigation_actions",
+      "at_utc": "2026-11-16T17:36:34.434Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-save-draft",
+      "at_utc": "2026-11-16T17:36:41.399Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-finalise",
+      "at_utc": "2026-11-16T17:36:50.761Z"
+    },
+    {
+      "op": "check",
+      "name": "Explicit successor preserves original80MW and captures revised120MW",
+      "at_utc": "2026-11-16T17:36:51.021Z"
+    },
+    {
+      "op": "shot",
+      "name": "15-explicit-revision-history.png",
+      "at_utc": "2026-11-16T17:36:51.481Z"
+    },
+    {
+      "op": "nav",
+      "name": "files",
+      "at_utc": "2026-11-16T17:36:57.162Z"
+    },
+    {
+      "op": "download",
+      "name": "07-revised-workspace-with-history.json",
+      "at_utc": "2026-11-16T17:37:03.716Z"
+    },
+    {
+      "op": "download",
+      "name": "08-project-and-enquiries-legacy.json",
+      "at_utc": "2026-11-16T17:37:10.197Z"
+    },
+    {
+      "op": "nav",
+      "name": "reports",
+      "at_utc": "2026-11-16T17:37:15.761Z"
+    },
+    {
+      "op": "set",
+      "name": "management-report-assessment",
+      "at_utc": "2026-11-16T17:37:15.933Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-report-generate",
+      "at_utc": "2026-11-16T17:37:24.684Z"
+    },
+    {
+      "op": "download",
+      "name": "09-revised-memorandum.json",
+      "at_utc": "2026-11-16T17:37:30.586Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:37:41.676Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:37:41.700Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:39:18.653Z"
+    },
+    {
+      "op": "set",
+      "name": "facility-state",
+      "at_utc": "2026-11-16T17:39:18.875Z"
+    },
+    {
+      "op": "set",
+      "name": "facility-status",
+      "at_utc": "2026-11-16T17:39:19.054Z"
+    },
+    {
+      "op": "set",
+      "name": "facility-location",
+      "at_utc": "2026-11-16T17:39:19.213Z"
+    },
+    {
+      "op": "check",
+      "name": "Facility filters count source rows and preserve approximate location caveat",
+      "at_utc": "2026-11-16T17:39:19.216Z"
+    },
+    {
+      "op": "set",
+      "name": "facility-search",
+      "at_utc": "2026-11-16T17:39:19.390Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:39:19.391Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-open-facility='SITE-RUM-001']",
+      "at_utc": "2026-11-16T17:39:25.083Z"
+    },
+    {
+      "op": "shot",
+      "name": "16-facility-context.png",
+      "at_utc": "2026-11-16T17:39:25.956Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:39:25.958Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-fit-facility='SITE-RUM-001']",
+      "at_utc": "2026-11-16T17:39:31.723Z"
+    },
+    {
+      "op": "click",
+      "name": "#facility-reset",
+      "at_utc": "2026-11-16T17:39:37.368Z"
+    },
+    {
+      "op": "set",
+      "name": "facility-unlocated",
+      "at_utc": "2026-11-16T17:39:37.567Z"
+    },
+    {
+      "op": "check",
+      "name": "Unlocated-only filter retains three directory rows without invented markers",
+      "at_utc": "2026-11-16T17:39:37.569Z"
+    },
+    {
+      "op": "click",
+      "name": "#facility-reset",
+      "at_utc": "2026-11-16T17:39:43.028Z"
+    },
+    {
+      "op": "nav",
+      "name": "methods",
+      "at_utc": "2026-11-16T17:39:48.744Z"
+    },
+    {
+      "op": "shot",
+      "name": "17-data-and-methods.png",
+      "at_utc": "2026-11-16T17:39:49.497Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:40:00.437Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-duplicate",
+      "at_utc": "2026-11-16T17:40:06.500Z"
+    },
+    {
+      "op": "check",
+      "name": "Duplication copies inputs and cells but starts blank investigation histories",
+      "at_utc": "2026-11-16T17:40:06.502Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:40:07.308Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:40:18.182Z"
+    },
+    {
+      "op": "shot",
+      "name": "18-resource-scenario-comparison.png",
+      "at_utc": "2026-11-16T17:40:18.554Z"
+    },
+    {
+      "op": "check",
+      "name": "Alternative case values and scenario differences",
+      "at_utc": "2026-11-16T17:40:18.557Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:41:45.764Z"
+    },
+    {
+      "op": "fields",
+      "name": null,
+      "at_utc": "2026-11-16T17:41:45.995Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-water-annual_wue_l_per_kwh",
+      "at_utc": "2026-11-16T17:41:46.189Z"
+    },
+    {
+      "op": "check",
+      "name": "Blank WUE leaves water unknown but energy available",
+      "at_utc": "2026-11-16T17:41:46.191Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-water-annual_wue_l_per_kwh",
+      "at_utc": "2026-11-16T17:41:46.414Z"
+    },
+    {
+      "op": "check",
+      "name": "Explicit zero WUE computes zero water under stated boundary",
+      "at_utc": "2026-11-16T17:41:46.416Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-water-annual_wue_l_per_kwh",
+      "at_utc": "2026-11-16T17:41:46.598Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-electrical-annual_pue",
+      "at_utc": "2026-11-16T17:41:46.785Z"
+    },
+    {
+      "op": "check",
+      "name": "Invalid PUE blocks resource calculations",
+      "at_utc": "2026-11-16T17:41:46.787Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-electrical-annual_pue",
+      "at_utc": "2026-11-16T17:41:46.978Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-electrical-annual_average_utilisation_pct",
+      "at_utc": "2026-11-16T17:41:47.181Z"
+    },
+    {
+      "op": "check",
+      "name": "Utilisation outside0to100 is rejected",
+      "at_utc": "2026-11-16T17:41:47.182Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-field-electrical-annual_average_utilisation_pct",
+      "at_utc": "2026-11-16T17:41:47.372Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:41:58.028Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:41:58.033Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:41:58.273Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-B",
+      "at_utc": "2026-11-16T17:41:58.486Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:42:09.290Z"
+    },
+    {
+      "op": "shot",
+      "name": "19-partial-positive-flood.png",
+      "at_utc": "2026-11-16T17:42:09.838Z"
+    },
+    {
+      "op": "check",
+      "name": "Partial support and positive flood example has zero valid P90",
+      "at_utc": "2026-11-16T17:42:09.840Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:42:20.736Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:42:20.999Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:42:31.815Z"
+    },
+    {
+      "op": "shot",
+      "name": "20-unknown-riverine-support.png",
+      "at_utc": "2026-11-16T17:42:32.259Z"
+    },
+    {
+      "op": "check",
+      "name": "Unsupported riverine is unknown and remains separate from coastal zero",
+      "at_utc": "2026-11-16T17:42:32.263Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:42:43.090Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:42:43.347Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-B",
+      "at_utc": "2026-11-16T17:42:43.573Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T17:42:54.376Z"
+    },
+    {
+      "op": "check",
+      "name": "Successful actual pointer click on principal cell",
+      "at_utc": "2026-11-16T17:43:20.741Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:43:20.746Z"
+    },
+    {
+      "op": "nav",
+      "name": "reports",
+      "at_utc": "2026-11-16T17:43:27.640Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:43:27.643Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-preview-report",
+      "at_utc": "2026-11-16T17:43:32.986Z"
+    },
+    {
+      "op": "download",
+      "name": "10-alternative-requirements-report.html",
+      "at_utc": "2026-11-16T17:43:38.412Z"
+    },
+    {
+      "op": "download",
+      "name": "11-alternative-requirements-report.json",
+      "at_utc": "2026-11-16T17:43:43.931Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:43:54.836Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-scope",
+      "at_utc": "2026-11-16T17:43:54.954Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-domain",
+      "at_utc": "2026-11-16T17:43:55.071Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-title",
+      "at_utc": "2026-11-16T17:43:55.190Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-needed",
+      "at_utc": "2026-11-16T17:43:55.308Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-manual-form button[type='submit']",
+      "at_utc": "2026-11-16T17:44:01.048Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:44:01.057Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:44:02.171Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:44:13.126Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:44:13.129Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-view='Johor']",
+      "at_utc": "2026-11-16T17:44:18.521Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:44:18.791Z"
+    },
+    {
+      "op": "click",
+      "name": "#map-target-A",
+      "at_utc": "2026-11-16T17:44:24.015Z"
+    },
+    {
+      "op": "check",
+      "name": "Actual pointer changes A from00021to00520",
+      "at_utc": "2026-11-16T17:44:25.446Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T17:44:25.459Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-view='Johor']",
+      "at_utc": "2026-11-16T17:46:26.738Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:46:27.692Z"
+    },
+    {
+      "op": "click",
+      "name": "#map .leaflet-grid-pane path:nth-of-type(520)",
+      "at_utc": "2026-11-16T17:46:33.383Z"
+    },
+    {
+      "op": "check",
+      "name": "Verified pointer selection after settled map rendering",
+      "at_utc": "2026-11-16T17:46:33.388Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-reset-height",
+      "at_utc": "2026-11-16T17:46:38.619Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T17:46:38.625Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:48:32.594Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-edit='task-5cf4354d7c2a4faa8f1aa37d2d7c6577']",
+      "at_utc": "2026-11-16T17:48:38.011Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:48:38.132Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:48:38.250Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:48:43.946Z"
+    },
+    {
+      "op": "check",
+      "name": "Independent workflow and evidence states are not forced into a sequence",
+      "at_utc": "2026-11-16T17:48:43.947Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-add-reference",
+      "at_utc": "2026-11-16T17:48:49.414Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:48:49.421Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_review_notes",
+      "at_utc": "2026-11-16T17:48:49.540Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:48:49.665Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:48:49.782Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:48:55.461Z"
+    },
+    {
+      "op": "check",
+      "name": "Reviewed conflicting evidence can be recorded with explicit reviewed source",
+      "at_utc": "2026-11-16T17:48:55.463Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:48:55.581Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:48:55.702Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:49:01.433Z"
+    },
+    {
+      "op": "check",
+      "name": "Closed and reviewed-supporting describes analyst workflow rather than map clearance",
+      "at_utc": "2026-11-16T17:49:01.444Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T17:49:01.561Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-not_applicable_reason",
+      "at_utc": "2026-11-16T17:49:01.679Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-enquiry_status",
+      "at_utc": "2026-11-16T17:49:01.803Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:49:07.543Z"
+    },
+    {
+      "op": "check",
+      "name": "Justified not-applicable and cancelled remain explicit analyst records",
+      "at_utc": "2026-11-16T17:49:07.544Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-review-reason",
+      "at_utc": "2026-11-16T17:49:07.676Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-mark-review",
+      "at_utc": "2026-11-16T17:49:13.256Z"
+    },
+    {
+      "op": "check",
+      "name": "Manual review flag works without data change",
+      "at_utc": "2026-11-16T17:49:13.260Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-review-reason",
+      "at_utc": "2026-11-16T17:49:13.377Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-review-current",
+      "at_utc": "2026-11-16T17:49:18.970Z"
+    },
+    {
+      "op": "check",
+      "name": "Explicit review reopens evidence while closed/cancelled workflow stays independent",
+      "at_utc": "2026-11-16T17:49:18.971Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-archive-task",
+      "at_utc": "2026-11-16T17:49:24.433Z"
+    },
+    {
+      "op": "check",
+      "name": "Enquiry archive is reversible",
+      "at_utc": "2026-11-16T17:49:24.434Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-archive-task",
+      "at_utc": "2026-11-16T17:49:30.129Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-dd-remove-ref='0']",
+      "at_utc": "2026-11-16T17:49:35.523Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T17:49:41.029Z"
+    },
+    {
+      "op": "check",
+      "name": "Restore and reference-metadata removal preserve the task",
+      "at_utc": "2026-11-16T17:49:41.031Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-close-editor",
+      "at_utc": "2026-11-16T17:49:46.572Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:49:57.296Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-new-scope",
+      "at_utc": "2026-11-16T17:49:57.417Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-create",
+      "at_utc": "2026-11-16T17:50:03.026Z"
+    },
+    {
+      "op": "check",
+      "name": "Project scope has no geographical support row choices",
+      "at_utc": "2026-11-16T17:50:03.027Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-disposition",
+      "at_utc": "2026-11-16T17:50:16.300Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-analyst_identifier",
+      "at_utc": "2026-11-16T17:50:16.419Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-analyst_role",
+      "at_utc": "2026-11-16T17:50:16.540Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-assessment_date",
+      "at_utc": "2026-11-16T17:50:16.664Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-evidence_as_of",
+      "at_utc": "2026-11-16T17:50:16.784Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_action",
+      "at_utc": "2026-11-16T17:50:16.905Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-rationale",
+      "at_utc": "2026-11-16T17:50:17.024Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-information_limitations",
+      "at_utc": "2026-11-16T17:50:17.145Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-unresolved_requirements",
+      "at_utc": "2026-11-16T17:50:17.265Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-reconsideration_conditions",
+      "at_utc": "2026-11-16T17:50:17.383Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:50:17.386Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-save-draft",
+      "at_utc": "2026-11-16T17:50:22.954Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-finalise",
+      "at_utc": "2026-11-16T17:50:28.975Z"
+    },
+    {
+      "op": "check",
+      "name": "Project-level finalised assessment has no geographical snapshot",
+      "at_utc": "2026-11-16T17:50:28.980Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:50:28.981Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-lifecycle-reason",
+      "at_utc": "2026-11-16T17:53:28.197Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-archive",
+      "at_utc": "2026-11-16T17:53:28.489Z"
+    },
+    {
+      "op": "check",
+      "name": "Assessment archive retains record and can be restored",
+      "at_utc": "2026-11-16T17:53:28.521Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-lifecycle-reason",
+      "at_utc": "2026-11-16T17:53:28.677Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-archive",
+      "at_utc": "2026-11-16T17:53:28.957Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-lifecycle-reason",
+      "at_utc": "2026-11-16T17:53:29.073Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-withdraw",
+      "at_utc": "2026-11-16T17:53:29.313Z"
+    },
+    {
+      "op": "check",
+      "name": "Withdrawal records reason without removing finalised snapshot",
+      "at_utc": "2026-11-16T17:53:29.314Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-lifecycle-reason",
+      "at_utc": "2026-11-16T17:53:29.430Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-restore-withdrawal",
+      "at_utc": "2026-11-16T17:53:29.694Z"
+    },
+    {
+      "op": "check",
+      "name": "Restored lifecycle has four explicit history events",
+      "at_utc": "2026-11-16T17:53:29.695Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-new-scope",
+      "at_utc": "2026-11-16T17:53:29.810Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-create",
+      "at_utc": "2026-11-16T17:53:30.069Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-observation-text",
+      "at_utc": "2026-11-16T17:53:30.184Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-observation-limitations",
+      "at_utc": "2026-11-16T17:53:30.301Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-save-draft",
+      "at_utc": "2026-11-16T17:53:30.572Z"
+    },
+    {
+      "op": "check",
+      "name": "Observation lines become separate qualified analyst observations",
+      "at_utc": "2026-11-16T17:53:30.573Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:53:30.966Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T17:53:31.196Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:53:31.560Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:53:31.562Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-relink-reason",
+      "at_utc": "2026-11-16T17:53:31.678Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-relink-draft",
+      "at_utc": "2026-11-16T17:53:31.977Z"
+    },
+    {
+      "op": "check",
+      "name": "Draft relink is explicit after location change",
+      "at_utc": "2026-11-16T17:53:31.981Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-new-scope",
+      "at_utc": "2026-11-16T17:53:32.097Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-create",
+      "at_utc": "2026-11-16T17:53:32.355Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-next_action",
+      "at_utc": "2026-11-16T17:53:32.471Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-discard-edits",
+      "at_utc": "2026-11-16T17:53:32.728Z"
+    },
+    {
+      "op": "check",
+      "name": "Discard visible draft edits restores committed record",
+      "at_utc": "2026-11-16T17:53:32.730Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-close-editor",
+      "at_utc": "2026-11-16T17:53:32.961Z"
+    },
+    {
+      "op": "nav",
+      "name": "overview",
+      "at_utc": "2026-11-16T17:53:33.306Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-clear",
+      "at_utc": "2026-11-16T17:53:33.746Z"
+    },
+    {
+      "op": "check",
+      "name": "Clear inputs preserves tasks and assessment history",
+      "at_utc": "2026-11-16T17:53:33.748Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-delete",
+      "at_utc": "2026-11-16T17:53:34.518Z"
+    },
+    {
+      "op": "check",
+      "name": "Delete disposable project leaves main project and its history",
+      "at_utc": "2026-11-16T17:53:34.538Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T17:53:34.594Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T17:55:26.142Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-scope",
+      "at_utc": "2026-11-16T17:55:26.433Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-domain",
+      "at_utc": "2026-11-16T17:55:26.709Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-status",
+      "at_utc": "2026-11-16T17:55:26.980Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-view",
+      "at_utc": "2026-11-16T17:55:27.254Z"
+    },
+    {
+      "op": "check",
+      "name": "Combined enquiry filters select one stale A water task",
+      "at_utc": "2026-11-16T17:55:27.255Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-scope",
+      "at_utc": "2026-11-16T17:55:27.518Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-domain",
+      "at_utc": "2026-11-16T17:55:27.786Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-status",
+      "at_utc": "2026-11-16T17:55:28.070Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-filter-view",
+      "at_utc": "2026-11-16T17:55:28.345Z"
+    },
+    {
+      "op": "nav",
+      "name": "files",
+      "at_utc": "2026-11-16T17:55:28.603Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-product-proxy='planner-load-demos']",
+      "at_utc": "2026-11-16T17:55:29.019Z"
+    },
+    {
+      "op": "check",
+      "name": "Supplied fictional examples are explicit and separately labelled",
+      "at_utc": "2026-11-16T17:55:29.021Z"
+    },
+    {
+      "op": "download",
+      "name": "12-all-projects-with-demonstrations.json",
+      "at_utc": "2026-11-16T17:55:29.539Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T17:55:29.540Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:56:43.465Z"
+    },
+    {
+      "op": "check",
+      "name": "Reload clears session records",
+      "at_utc": "2026-11-16T17:57:18.612Z"
+    },
+    {
+      "op": "upload",
+      "name": "07-revised-workspace-with-history.json",
+      "at_utc": "2026-11-16T17:57:18.892Z"
+    },
+    {
+      "op": "check",
+      "name": "Full workspace import restores21tasks and two remapped revisions",
+      "at_utc": "2026-11-16T17:57:20.031Z"
+    },
+    {
+      "op": "shot",
+      "name": "21-imported-workspace.png",
+      "at_utc": "2026-11-16T17:57:20.286Z"
+    },
+    {
+      "op": "upload",
+      "name": "deliberately_unsupported_import.json",
+      "at_utc": "2026-11-16T17:57:20.605Z"
+    },
+    {
+      "op": "check",
+      "name": "Unsupported import rejected while existing investigation remains",
+      "at_utc": "2026-11-16T17:57:20.618Z"
+    },
+    {
+      "op": "upload",
+      "name": "05-base-memorandum.json",
+      "at_utc": "2026-11-16T17:57:20.942Z"
+    },
+    {
+      "op": "check",
+      "name": "Memorandum is not a supported editable-workspace format",
+      "at_utc": "2026-11-16T17:57:20.956Z"
+    },
+    {
+      "op": "upload",
+      "name": "01-base-project-brief.json",
+      "at_utc": "2026-11-16T17:57:21.280Z"
+    },
+    {
+      "op": "check",
+      "name": "Legacy brief import has no invented tasks or assessments",
+      "at_utc": "2026-11-16T17:57:21.281Z"
+    },
+    {
+      "op": "upload",
+      "name": "08-project-and-enquiries-legacy.json",
+      "at_utc": "2026-11-16T17:57:21.540Z"
+    },
+    {
+      "op": "check",
+      "name": "Legacy management import retains tasks but cannot invent assessment history",
+      "at_utc": "2026-11-16T17:57:21.685Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T17:57:22.101Z"
+    },
+    {
+      "op": "download",
+      "name": "13-public-facility-directory.csv",
+      "at_utc": "2026-11-16T17:57:22.820Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T17:57:33.204Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:58:39.485Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T17:58:39.488Z"
+    },
+    {
+      "op": "upload",
+      "name": "02-base-workspace-before-enquiries.json",
+      "at_utc": "2026-11-16T18:06:45.294Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T18:06:45.707Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T18:06:45.863Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-B",
+      "at_utc": "2026-11-16T18:06:46.011Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T18:06:46.385Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:06:46.989Z"
+    },
+    {
+      "op": "shot",
+      "name": "19-partial-positive-flood.png",
+      "at_utc": "2026-11-16T18:06:47.295Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:06:47.296Z"
+    },
+    {
+      "op": "shot",
+      "name": "19-partial-positive-flood.png",
+      "at_utc": "2026-11-16T18:06:47.578Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T18:06:47.946Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T18:06:48.105Z"
+    },
+    {
+      "op": "nav",
+      "name": "compare",
+      "at_utc": "2026-11-16T18:06:48.469Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:06:49.071Z"
+    },
+    {
+      "op": "shot",
+      "name": "20-unknown-riverine-support.png",
+      "at_utc": "2026-11-16T18:06:49.370Z"
+    },
+    {
+      "op": "shot",
+      "name": "20-unknown-riverine-support.png",
+      "at_utc": "2026-11-16T18:06:49.660Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T18:06:49.667Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T18:11:16.420Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-A",
+      "at_utc": "2026-11-16T18:11:16.584Z"
+    },
+    {
+      "op": "set",
+      "name": "planner-cell-B",
+      "at_utc": "2026-11-16T18:11:16.739Z"
+    },
+    {
+      "op": "click",
+      "name": "[data-view='Johor']",
+      "at_utc": "2026-11-16T18:11:16.933Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:11:17.536Z"
+    },
+    {
+      "op": "click",
+      "name": "#map-target-B",
+      "at_utc": "2026-11-16T18:11:17.737Z"
+    },
+    {
+      "op": "click",
+      "name": "#map .leaflet-grid-pane path:nth-of-type(910)",
+      "at_utc": "2026-11-16T18:11:17.996Z"
+    },
+    {
+      "op": "check",
+      "name": "Actual pointer selects B after distinct target choice",
+      "at_utc": "2026-11-16T18:11:17.997Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-boundaries",
+      "at_utc": "2026-11-16T18:11:18.111Z"
+    },
+    {
+      "op": "check",
+      "name": "Boundary overlay can be hidden independently",
+      "at_utc": "2026-11-16T18:11:18.112Z"
+    },
+    {
+      "op": "set",
+      "name": "layer-boundaries",
+      "at_utc": "2026-11-16T18:11:18.229Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T18:11:18.600Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-scope",
+      "at_utc": "2026-11-16T18:11:18.715Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-domain",
+      "at_utc": "2026-11-16T18:11:18.832Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-title",
+      "at_utc": "2026-11-16T18:11:18.950Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-needed",
+      "at_utc": "2026-11-16T18:11:19.066Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-manual-form button[type='submit']",
+      "at_utc": "2026-11-16T18:11:19.296Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-evidence_status",
+      "at_utc": "2026-11-16T18:11:19.417Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-edit-not_applicable_reason",
+      "at_utc": "2026-11-16T18:11:19.533Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-edit-form button[type='submit']",
+      "at_utc": "2026-11-16T18:11:19.748Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-manual-review-reason",
+      "at_utc": "2026-11-16T18:11:19.862Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-mark-review",
+      "at_utc": "2026-11-16T18:11:20.080Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-review-reason",
+      "at_utc": "2026-11-16T18:11:20.195Z"
+    },
+    {
+      "op": "set",
+      "name": "dd-review-retain",
+      "at_utc": "2026-11-16T18:11:20.309Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-review-current",
+      "at_utc": "2026-11-16T18:11:20.529Z"
+    },
+    {
+      "op": "check",
+      "name": "Explicit retain-status checkbox preserves reviewed evidence state",
+      "at_utc": "2026-11-16T18:11:20.532Z"
+    },
+    {
+      "op": "click",
+      "name": "#dd-close-editor",
+      "at_utc": "2026-11-16T18:11:20.730Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T18:11:21.080Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-new-scope",
+      "at_utc": "2026-11-16T18:11:21.195Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-create",
+      "at_utc": "2026-11-16T18:11:21.394Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-disposition",
+      "at_utc": "2026-11-16T18:11:21.508Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-field-rationale",
+      "at_utc": "2026-11-16T18:11:21.623Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-save-draft",
+      "at_utc": "2026-11-16T18:11:21.832Z"
+    },
+    {
+      "op": "check",
+      "name": "Deprioritise is an analyst-entered draft disposition",
+      "at_utc": "2026-11-16T18:11:21.833Z"
+    },
+    {
+      "op": "click",
+      "name": "#assessment-close-editor",
+      "at_utc": "2026-11-16T18:11:22.029Z"
+    },
+    {
+      "op": "nav",
+      "name": "explore",
+      "at_utc": "2026-11-16T18:11:22.427Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T18:11:22.438Z"
+    },
+    {
+      "op": "click",
+      "name": "#management-reset-height",
+      "at_utc": "2026-11-16T18:15:32.841Z"
+    },
+    {
+      "op": "upload",
+      "name": "07-revised-workspace-with-history.json",
+      "at_utc": "2026-11-16T18:15:33.220Z"
+    },
+    {
+      "op": "nav",
+      "name": "investigate",
+      "at_utc": "2026-11-16T18:15:34.885Z"
+    },
+    {
+      "op": "set",
+      "name": "assessment-history-view",
+      "at_utc": "2026-11-16T18:15:35.159Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:15:35.761Z"
+    },
+    {
+      "op": "shot",
+      "name": "15-explicit-revision-history.png",
+      "at_utc": "2026-11-16T18:15:36.049Z"
+    },
+    {
+      "op": "check",
+      "name": "All-history view exposes both imported finalised revisions",
+      "at_utc": "2026-11-16T18:15:36.060Z"
+    },
+    {
+      "op": "nav",
+      "name": "reports",
+      "at_utc": "2026-11-16T18:15:36.323Z"
+    },
+    {
+      "op": "click",
+      "name": "#planner-print-report",
+      "at_utc": "2026-11-16T18:15:36.571Z"
+    },
+    {
+      "op": "eval",
+      "name": null,
+      "at_utc": "2026-11-16T18:15:37.204Z"
+    },
+    {
+      "op": "save",
+      "name": null,
+      "at_utc": "2026-11-16T18:15:37.211Z"
+    }
+  ],
+  "errors": [],
+  "console_errors": [],
+  "dialogs": [
+    {
+      "url": "http://127.0.0.1:51546/index.html",
+      "frameId": "A64557E75C85711D992DF6865C4B487D",
+      "message": "Clear this project’s inputs? Registers and assessment histories remain, with changed context flagged.\n\nWork is held only in page memory. Export a full assessment workspace first if you need to retain project inputs, registers and assessment history. Unsaved visible form edits may be discarded. Continue?",
+      "type": "confirm",
+      "hasBrowserHandler": true,
+      "defaultPrompt": "",
+      "accepted": true
+    },
+    {
+      "url": "http://127.0.0.1:51546/index.html",
+      "frameId": "A64557E75C85711D992DF6865C4B487D",
+      "message": "Delete this project and its register and assessment history from current memory?\n\nWork is held only in page memory. Export a full assessment workspace first if you need to retain project inputs, registers and assessment history. Unsaved visible form edits may be discarded. Continue?",
+      "type": "confirm",
+      "hasBrowserHandler": true,
+      "defaultPrompt": "",
+      "accepted": true
+    },
+    {
+      "url": "http://127.0.0.1:51546/index.html",
+      "frameId": "A64557E75C85711D992DF6865C4B487D",
+      "message": "Load three additional fictional scenarios? Existing scenarios are retained, but all work remains unsaved in memory.\n\nWork is held only in page memory. Export a full assessment workspace first if you need to retain project inputs, registers and assessment history. Unsaved visible form edits may be discarded. Continue?",
+      "type": "confirm",
+      "hasBrowserHandler": true,
+      "defaultPrompt": "",
+      "accepted": true
+    },
+    {
+      "url": "http://127.0.0.1:51546/index.html",
+      "frameId": "A64557E75C85711D992DF6865C4B487D",
+      "message": "",
+      "type": "beforeunload",
+      "hasBrowserHandler": true,
+      "defaultPrompt": "",
+      "accepted": true
+    },
+    {
+      "url": "http://127.0.0.1:51546/index.html",
+      "frameId": "A64557E75C85711D992DF6865C4B487D",
+      "message": "",
+      "type": "beforeunload",
+      "hasBrowserHandler": true,
+      "defaultPrompt": "",
+      "accepted": true
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "<loopback>/index.html"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.66c9783ba577.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.11aac7b65b87.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.3565821faace.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f929e35aba74.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.643a3714c6ba.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.5a4bacf30963.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.42ee32a29730.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report_ui.07c8973b350d.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/tokens.4ce5455cb814.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.6a5db287258a.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.263ce6c73b7c.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/comparison.bb43188c6372.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.f7834ed30ea5.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.c95b56fd09e7.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.60151d46bb09.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/evidence.53629418ce28.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.bc88cf57a67b.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f9e3a950f3d1.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.047ba6eddae4.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.fcc9d48438e8.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.5f92fe40c134.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.2e6b6b6bc11f.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.9461d56954a9.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.775f50bdaaed.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.02d13dd11d80.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.4845698774b8.js"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/favicon.ico"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4="
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/index.html"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.66c9783ba577.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.11aac7b65b87.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.3565821faace.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f929e35aba74.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.643a3714c6ba.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.5a4bacf30963.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.42ee32a29730.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report_ui.07c8973b350d.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/tokens.4ce5455cb814.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.6a5db287258a.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.263ce6c73b7c.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/comparison.bb43188c6372.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.f7834ed30ea5.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.c95b56fd09e7.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.60151d46bb09.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/evidence.53629418ce28.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.bc88cf57a67b.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f9e3a950f3d1.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.047ba6eddae4.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.fcc9d48438e8.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.5f92fe40c134.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.2e6b6b6bc11f.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.9461d56954a9.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.775f50bdaaed.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.02d13dd11d80.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.4845698774b8.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1614/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/facility_registry_v1_1/facility_directory.csv"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/facility_registry_v1_1/registry_statistics.json"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/index.html"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.66c9783ba577.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.11aac7b65b87.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.3565821faace.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f929e35aba74.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.643a3714c6ba.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.5a4bacf30963.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.42ee32a29730.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report_ui.07c8973b350d.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/tokens.4ce5455cb814.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.6a5db287258a.css"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/leaflet.263ce6c73b7c.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/comparison.bb43188c6372.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/explorer.f7834ed30ea5.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/registry.c95b56fd09e7.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.60151d46bb09.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/evidence.53629418ce28.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.bc88cf57a67b.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/planner.f9e3a950f3d1.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.047ba6eddae4.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/register.fcc9d48438e8.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.5f92fe40c134.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/assessment.2e6b6b6bc11f.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/layout.9461d56954a9.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/core.775f50bdaaed.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/report.02d13dd11d80.js"
+    },
+    {
+      "method": "GET",
+      "url": "<loopback>/assets/product.4845698774b8.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1613/1013.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1610/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1611/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1609/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1010.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1011.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1612/1009.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/11/1608/1012.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4="
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/204/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/124.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/124.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/124.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/124.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/124.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/128.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/200/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/202/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/126.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/125.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/199/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/203/127.png"
+    },
+    {
+      "method": "GET",
+      "url": "https://tile.openstreetmap.org/8/201/126.png"
+    }
+  ],
+  "updated_at_utc": "2026-11-16T18:20:29.421Z"
+}

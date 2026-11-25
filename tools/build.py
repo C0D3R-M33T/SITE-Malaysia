@@ -52,7 +52,8 @@ def build(output: Path | None = None) -> dict:
     if destination == ROOT or destination in ROOT.parents:
         raise ValueError("Build output must not be the repository or an ancestor")
     design = accepted_design()
-    product_names = ("tokens.css", "product.css", "product.js")
+    product_names = ("tokens.css", "product.css", "spatial-discovery.js", "automated-demo.js",
+                     "decision-brief.js", "product.js")
     missing = [name for name in product_names if not (ROOT / "src/product" / name).is_file()]
     if missing:
         raise ValueError("Functional product build requires: " + ", ".join(missing))
@@ -89,6 +90,15 @@ def build(output: Path | None = None) -> dict:
         inputs.append({"path": block["path"], "sha256": block["sha256"], "bytes": len(raw)})
     if digest(reconstructed.encode()) != manifest["source_html_sha256"]:
         raise ValueError("Frozen inputs no longer reconstruct the authenticated original release")
+    demo_source = ROOT / "public/handbook/files/01-base-project-brief.json"
+    if demo_source.is_symlink() or not demo_source.is_file():
+        raise ValueError("The one-click demo needs the bundled Harbour Learning DC brief")
+    demo_bytes = demo_source.read_bytes()
+    demo_json = json.dumps(json.loads(demo_bytes), ensure_ascii=True, separators=(",", ":")).replace("<", r"\u003c")
+    page = page.replace("</head>", '<script type="application/json" id="automation-demo-brief">' +
+                        demo_json + '</script></head>', 1)
+    inputs.append({"path": demo_source.relative_to(ROOT).as_posix(), "sha256": digest(demo_bytes),
+                   "bytes": len(demo_bytes)})
     product_files = []
     for name in product_names:
         source = ROOT / "src/product" / name

@@ -9,6 +9,8 @@ const Diligence=require('../src/legacy/due_diligence_register_v1/core.js');
 const Assessment=require('../src/legacy/analyst_assessment_v1/core.js');
 const Report=require('../src/legacy/management_report_v1/core.js');
 const Evidence=require('../src/legacy/operator_planner_v1/evidence.js');
+const {rankCandidates}=require('../src/product/spatial-discovery.js');
+const AutomatedDemo=require('../src/product/automated-demo.js');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const data=read('data/public/site-evidence-data.json');
 const cells=data.cells.map(c=>c.cell_id);
@@ -48,6 +50,114 @@ test('scenario comparison produces no attractiveness ranking',()=>assert.equal(O
 test('frozen evidence contains all 1144 unique original screening cells',()=>{assert.equal(cells.length,1144);assert.equal(new Set(cells).size,1144);});
 test('frozen experimental weight sets are unchanged',()=>{
   assert.deepEqual(data.baseline.weights,{baseline:{population:.35,power:.4,road:.25},population_priority:{population:.55,power:.25,road:.2},power_priority:{population:.2,power:.6,road:.2},road_priority:{population:.2,power:.25,road:.55}});
+});
+test('candidate discovery ranks the published values for all four presets', () => {
+  const firstByPreset = {
+    baseline: 'JNS-01124',
+    power_priority: 'JNS-01124',
+    road_priority: 'JNS-00446',
+    population_priority: 'JNS-00822',
+  };
+  for (const [scenario, first] of Object.entries(firstByPreset)) {
+    const result = rankCandidates(data.cells, { scenario });
+    assert.equal(result.considered, 1144);
+    assert.equal(result.rankedCount, 1031);
+    assert.equal(result.unscored, 113);
+    assert.equal(result.candidates.length, 5);
+    assert.equal(result.candidates[0].cell.cell_id, first);
+    for (const candidate of result.candidates) {
+      assert.equal(candidate.score, candidate.cell['score_' + scenario]);
+    }
+  }
+});
+test('candidate discovery respects a selected state and both distance limits', () => {
+  const result = rankCandidates(data.cells, {
+    region: 'Johor',
+    scenario: 'road_priority',
+    maxSubstationKm: 2.5,
+    maxRoadKm: 1.5,
+  });
+  assert.equal(result.considered, 843);
+  assert.equal(result.rankedCount, 38);
+  assert.deepEqual(result.candidates.map(({ cell }) => cell.cell_id),
+    ['JNS-00446', 'JNS-01124', 'JNS-00784', 'JNS-00681', 'JNS-00484']);
+  assert.ok(result.candidates.every(({ cell }) => cell.state === 'Johor' && cell.power_km <= 2.5 && cell.road_km <= 1.5));
+});
+test('an unsupported state produces an empty shortlist without falling back to another state', () => {
+  const result = rankCandidates(data.cells, { region: 'Selangor' });
+  assert.equal(result.considered, 0);
+  assert.deepEqual(result.candidates, []);
+});
+test('distance filters include exact boundaries and keep unknown and unscored cells separate', () => {
+  const fixture = [
+    { cell_id: 'cell-zero', rankable: true, score_baseline: 0, power_km: 0, road_km: 1.5 },
+    { cell_id: 'cell-outside', rankable: true, score_baseline: 95, power_km: 0, road_km: 1.5001 },
+    { cell_id: 'cell-unknown', rankable: true, score_baseline: 90, power_km: null, road_km: 1 },
+    { cell_id: 'cell-unscored', rankable: false, score_baseline: null, power_km: 0, road_km: 1 },
+  ];
+  const result = rankCandidates(fixture, { maxSubstationKm: 0, maxRoadKm: 1.5 });
+  assert.deepEqual(result, {
+    considered: 4,
+    outsideLimits: 1,
+    unknownDistance: 1,
+    unscored: 1,
+    rankedCount: 1,
+    candidates: [{ cell: fixture[0], score: 0 }],
+  });
+});
+test('tied scores use a stable cell ID order without sorting the source array', () => {
+  const fixture = Object.freeze([
+    Object.freeze({ cell_id: 'JNS-00002', rankable: true, score_baseline: 70 }),
+    Object.freeze({ cell_id: 'JNS-00001', rankable: true, score_baseline: 70 }),
+  ]);
+  const { candidates } = rankCandidates(fixture);
+  assert.deepEqual(candidates.map(({ cell }) => cell.cell_id), ['JNS-00001', 'JNS-00002']);
+  assert.equal(fixture[0].cell_id, 'JNS-00002');
+});
+test('candidate discovery rejects unknown presets and invalid distance limits', () => {
+  assert.throws(() => rankCandidates([], { scenario: 'toString' }), /published score preset/);
+  assert.throws(() => rankCandidates([], { maxSubstationKm: -1 }), /non-negative/);
+  assert.throws(() => rankCandidates([], { maxRoadKm: '5' }), /non-negative/);
+});
+test('the automated demo prepares a valid fictional workspace and report from the bundled brief', () => {
+  const briefText = fs.readFileSync(path.join(root, 'public/handbook/files/01-base-project-brief.json'), 'utf8');
+  const registry = read('data/public/facility-registry-data.json');
+  const date = new Date('2026-11-24T18:00:00Z');
+  const workspace = Assessment.parseWorkspace(AutomatedDemo.buildWorkspace({ briefText, data, registry, date }), cells);
+  const { project, register, assessments: [assessment] } = workspace.projects[0];
+  assert.deepEqual(project, {
+    ...JSON.parse(briefText),
+    fictional: true,
+    selected_cells: { A: 'JNS-01124', B: 'JNS-01093' },
+  });
+  assert.equal(workspace.active_project_id, project.project_id);
+  assert.equal(register.tasks.length, 20);
+  assert.ok(register.tasks.every(task => task.enquiry_status === 'not_requested' &&
+    task.evidence_status === 'not_assessed' && task.evidence_references.length === 0));
+  assert.equal(assessment.lifecycle, 'finalised');
+  assert.equal(assessment.assessment_date, '2026-11-25');
+  assert.equal(assessment.snapshot.tasks.length, 20);
+  const report = Report.buildReportData(assessment, {
+    allowed_cell_ids: cells,
+    history: [assessment],
+    current_context: { project, register, evidence: Evidence.buildEvidence(project, data, registry) },
+  });
+  assert.deepEqual(report.resource_calculation.values, {
+    annual_it_energy_mwh: 210240,
+    annual_facility_energy_mwh: 294336,
+    annual_site_water_litres: 105120000,
+    average_daily_water_m3: 288,
+  });
+  assert.equal(report.current_comparison.requires_reassessment, false);
+  const html = Report.renderReport(report);
+  assert.match(html, /Investigate Location A \(JNS-01124\) first/);
+  assert.match(html, /Human review pending/);
+});
+test('the automated demo stops before creating a workspace if two scored cells are unavailable', () => {
+  const briefText = fs.readFileSync(path.join(root, 'public/handbook/files/01-base-project-brief.json'), 'utf8');
+  const oneCell = data.cells.filter(cell => cell.cell_id === 'JNS-01124');
+  assert.throws(() => AutomatedDemo.buildWorkspace({ briefText, data: { ...data, cells: oneCell } }),
+    /at least two scored cells/);
 });
 test('flood source products stay distinct by type and return period',()=>assert.deepEqual(data.products.map(p=>p.product_id).sort(),['coastal_rp100','coastal_rp50','riverine_rp100','riverine_rp50']));
 test('all four modelled exposure records remain attached to every cell',()=>{for(const c of data.cells)assert.deepEqual(Object.keys(c.exposure).sort(),['coastal_rp100','coastal_rp50','riverine_rp100','riverine_rp50']);});

@@ -9,7 +9,7 @@
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const viewInfo = {
     overview: ['Project context', 'Overview', 'Define the requirements behind your investigation.'],
-    explore: ['Geographical context', 'Explore', 'Inspect the evidence and choose screening areas A and B.'],
+    explore: ['Geographical context', 'Explore', 'Find candidate areas, inspect the evidence and choose screening areas A and B.'],
     compare: ['Alternative perspectives', 'Compare', 'Review differences, source support and unresolved requirements.'],
     investigate: ['Investigation workspace', 'Investigate', 'Organise enquiries and record your next investigation judgement.'],
     reports: ['Communication', 'Reports', 'Prepare a memorandum from a finalised assessment and its saved evidence.'],
@@ -18,7 +18,7 @@
   };
   const tabs = {
     overview: [['brief','Project brief'],['estimates','Resource estimates']],
-    explore: [['areas','Areas'],['facilities','Facility context']],
+    explore: [['areas','Areas'],['discovery','Find candidates'],['facilities','Facility context']],
     compare: [['cells','Area comparison'],['requirements','Requirements & evidence'],['scenarios','Project scenarios']],
     investigate: [['enquiries','Enquiries'],['assessments','Assessments']]
   };
@@ -46,7 +46,12 @@
       <div id="product-body">
         <header id="product-toolbar" class="product-toolbar">
           <div id="product-project-context"><span id="product-no-project">No active project</span></div>
-          <div class="product-toolbar-actions"><span class="product-session-label">Browser session only</span><button type="button" data-product-view="files">Workspace files</button><button type="button" id="product-export-workspace" class="product-primary" disabled>Export workspace</button></div>
+          <div class="product-toolbar-actions">
+            <span class="product-session-label">Browser session only</span>
+            <a id="product-handbook-link" href="handbook/index.html" target="_blank" rel="noopener" aria-label="Handbook (opens in a new tab)">Handbook</a>
+            <button type="button" data-product-view="files">Workspace files</button>
+            <button type="button" id="product-export-workspace" class="product-primary" disabled>Export workspace</button>
+          </div>
         </header>
         <div id="product-location-context" aria-label="Active project locations"><span id="product-demo-badge" class="site-badge site-badge--demo" hidden>Fictional demonstration</span><span id="product-location-a" class="product-location-chip">A · Not selected</span><span id="product-location-b" class="product-location-chip is-b">B · Not selected</span><span id="product-session-state">Create or import a project to begin.</span></div>
         <div id="product-notices"><p id="product-global-status" role="status" aria-live="polite" hidden></p></div>
@@ -76,6 +81,17 @@
     const welcome=create('section','product-welcome',`<p class="product-eyebrow">Infrastructure screening, with context</p><h2>Start your next investigation.</h2><p class="product-welcome-intro">Bring project requirements, geographical evidence and analyst judgement into one organised workspace.</p><div class="product-welcome-grid"><article class="product-welcome-card" id="product-start-new"><p class="product-eyebrow">Start an investigation</p><h3>Create a project</h3><p>Enter what you know. Unknown requirements can stay blank.</p></article><article class="product-welcome-card" id="product-start-demo"><p class="product-eyebrow">See the workflow</p><h3>Explore a demonstration</h3><p>Use three clearly labelled fictional projects. All assumptions remain editable.</p></article><article class="product-welcome-card"><p class="product-eyebrow">Resume your work</p><h3>Import a workspace</h3><p>Open a saved project, enquiries and assessment history from your own file.</p><button type="button" id="product-import-start" data-product-proxy="assessment-import">Import workspace</button></article></div><p class="product-context-note">Analytical coverage: Johor and Negeri Sembilan. Work stays in this browser session; export a workspace file to keep it.</p>`);
     welcome.id='product-welcome';
     byId('product-view-overview').prepend(welcome);
+    const automateButton = create('button', 'product-primary', 'Automate the process');
+    automateButton.type = 'button';
+    automateButton.id = 'product-automate';
+    const automationEntry = create('div', 'product-automation-entry', '<p>Screen locations for the fictional Harbour Learning DC project and open its decision brief.</p>');
+    automationEntry.prepend(automateButton);
+    welcome.querySelector('.product-welcome-intro').after(automationEntry);
+    const automationStatus = create('p', 'product-context-note');
+    automationStatus.id = 'product-automation-status';
+    automationStatus.setAttribute('role', 'status');
+    automationStatus.hidden = true;
+    byId('product-notices').append(automationStatus);
     move('planner-create','product-start-new');title('planner-create','Create project →');
     move('planner-load-demos','product-start-demo');title('planner-load-demos','Open fictional examples →');
     const summary=create('div','product-summary-grid');summary.id='product-project-summary';
@@ -92,6 +108,9 @@
     byId('planner-section-electrical').open=true;
     const summaries={identity:'Project identity',electrical:'Electrical requirements',water:'Water requirements',cooling:'Cooling requirements',telecom:'Connectivity requirements',land:'Land & expansion'};
     for(const [key,label]of Object.entries(summaries)){const node=byId('planner-section-'+key).querySelector('summary');node.firstChild.textContent=label;}
+    const overviewActions = create('div', 'product-overview-actions',
+      '<button type="button" id="product-find-candidates" class="product-primary" data-product-view="explore" data-product-destination-subview="discovery">Find candidate areas</button>');
+    byId('product-title-overview').parentElement.append(overviewActions);
 
     // One Leaflet DOM and instance, with its original layers and A/B controller.
     const mapGrid=create('div','product-explore-grid');mapGrid.id='product-explore-grid';
@@ -100,6 +119,17 @@
     move('management-map-region',mapCard);move('management-resize-region',mapCard);
     const inspection=create('aside','product-inspection',`<h2>Area selection</h2><p class="product-context-note">Choose screening cells for this project. A cell is not an identified land parcel.</p><div id="product-evidence-inspection"></div><button type="button" data-product-view="compare">Compare selected areas →</button>`);inspection.id='product-location-panel';mapGrid.append(inspection);
     inspection.insertBefore(byId('planner-cell-selectors'),byId('product-evidence-inspection'));
+    const discoveryResults = create('section', 'product-card product-discovery-results');
+    discoveryResults.hidden = true;
+    mapGrid.append(discoveryResults);
+    const discovery = root.SiteSpatialDiscovery.mount({
+      settings: byId('product-explore-discovery'),
+      results: discoveryResults,
+      data,
+      explorer: X,
+      leaflet: root.L,
+      escapeHtml: esc,
+    });
     title('map-title','Study area');title('management-reset-height','Reset height');
     byId('management-resize-handle').querySelector('span').textContent='Resize map';
     byId('management-resize-handle').title='Drag to resize. Keyboard: Up/Down, Home/End.';
@@ -130,12 +160,94 @@
     section('assessment-panel','Assessment meaning and lifecycle',[
       document.querySelector('.assessment-boundary'),...byId('assessment-panel').querySelectorAll(':scope > .planner-help')]);
     for(const id of ['dd-register','assessment-panel'])byId(id).querySelector(':scope > .planner-eyebrow')?.remove();
-    move('management-report-panel','product-content-reports');
-    byId('management-report-panel').querySelector('.planner-eyebrow')?.remove();
+    const reportPanel = move('management-report-panel', 'product-content-reports');
+    reportPanel.querySelector('.planner-eyebrow')?.remove();
     title('management-report-title','Screening memorandum');
-    const reportEmpty=create('div','product-empty',`<h3>Communicate a recorded assessment.</h3><p>Finalise an analyst assessment before preparing its memorandum. The report keeps the original reasoning and evidence snapshot.</p><button type="button" data-product-view="investigate" data-product-destination-subview="assessments">Go to assessments →</button>`);reportEmpty.id='product-report-empty';byId('management-report-panel').prepend(reportEmpty);
-    section('product-content-reports','Current project requirements report',[document.querySelector('.planner-report-actions')]);
-    section('management-report-panel','How historical and current information are separated',[document.querySelector('.management-report-boundary')]);
+    const reportEmpty=create('div','product-empty',`<h3>Communicate a recorded assessment.</h3><p>Finalise an analyst assessment before preparing its memorandum. The report keeps the original reasoning and evidence snapshot.</p><button type="button" data-product-view="investigate" data-product-destination-subview="assessments">Go to assessments →</button>`);reportEmpty.id='product-report-empty';reportPanel.prepend(reportEmpty);
+    const requirementsReport = section('product-content-reports', 'Current project requirements report', [document.querySelector('.planner-report-actions')]);
+    section(reportPanel, 'How historical and current information are separated', [document.querySelector('.management-report-boundary')]);
+    const technicalReports = create('details', 'product-card product-disclosure product-technical-reports', '<summary>Technical reports</summary>');
+    technicalReports.id = 'product-technical-reports';
+    const reportsHeading = byId('product-view-reports').querySelector('.product-view-heading');
+    const automationResult = create('section', 'product-card product-automation-result', `
+      <div class="product-automation-downloads">
+        <button type="button" class="product-primary" id="product-automation-download">Download brief</button>
+        <button type="button" id="product-automation-print" disabled>Print / Save as PDF</button>
+      </div>
+      <p id="product-automation-stale" class="product-context-note" hidden>Workspace edits are newer than this brief. Run the automation again from Overview to review the saved assessment against those edits.</p>
+      <iframe id="product-decision-brief" title="Harbour Learning DC decision brief" sandbox="allow-same-origin allow-modals"></iframe>
+      <details class="product-disclosure product-automation-review">
+        <summary>Review the investigation</summary>
+        <nav aria-label="Review the automated investigation" class="product-automation-stages">
+          <button type="button" class="product-link-button" data-product-view="overview" data-product-destination-subview="brief">Project brief</button>
+          <button type="button" class="product-link-button" data-product-view="explore" data-product-destination-subview="discovery">Candidate areas</button>
+          <button type="button" class="product-link-button" data-product-view="compare" data-product-destination-subview="cells">Comparison</button>
+          <button type="button" class="product-link-button" data-product-view="investigate" data-product-destination-subview="enquiries">Open enquiries</button>
+          <button type="button" class="product-link-button" data-product-proxy="management-report-view-source">Assessment</button>
+        </nav>
+        <button type="button" id="product-automation-export" data-product-proxy="assessment-export-active">Export demo workspace</button>
+      </details>`);
+    automationResult.id = 'product-automation-result';
+    automationResult.setAttribute('aria-label', 'Demo decision brief');
+    automationResult.hidden = true;
+    reportPanel.before(automationResult, technicalReports);
+    const briefFrame = byId('product-decision-brief');
+    const briefPrint = byId('product-automation-print');
+    const resizeBrief = new ResizeObserver(([{ target }]) => {
+      briefFrame.style.height = Math.ceil(target.getBoundingClientRect().height) + 'px';
+    });
+    briefFrame.addEventListener('load', () => {
+      const content = briefFrame.contentDocument?.querySelector('main');
+      if (!content) return;
+      resizeBrief.observe(content);
+      briefPrint.disabled = false;
+    });
+    briefPrint.addEventListener('click', () => briefFrame.contentWindow.print());
+    byId('product-automation-download').addEventListener('click', () => {
+      const url = root.URL.createObjectURL(new Blob([briefFrame.srcdoc], { type: 'text/html;charset=utf-8' }));
+      const link = create('a');
+      link.href = url;
+      link.download = 'harbour-learning-dc-decision-brief.html';
+      link.click();
+      root.setTimeout(() => root.URL.revokeObjectURL(url), 1500);
+    });
+    const automation = root.SiteAutomatedDemo.createRunner({
+      planner: P,
+      assessment: A,
+      report: R,
+      assembleWorkspace: () => root.SiteAutomatedDemo.buildWorkspace({
+        briefText: byId('automation-demo-brief').textContent,
+        data,
+        registry: root.FacilityRegistryApp.data,
+      }),
+    });
+    automateButton.addEventListener('click', async () => {
+      if (automateButton.disabled) return;
+      automateButton.disabled = true;
+      automationStatus.className = 'product-context-note';
+      automationStatus.textContent = 'Preparing the fictional investigation and decision brief…';
+      automationStatus.hidden = false;
+      await new Promise(resolve => root.requestAnimationFrame(() => root.setTimeout(resolve, 0)));
+      try {
+        const report = automation.run();
+        const brief = root.renderSiteDecisionBrief(report);
+        resizeBrief.disconnect();
+        briefPrint.disabled = true;
+        briefFrame.srcdoc = brief;
+        technicalReports.open = false;
+        sync();
+        navigate('reports');
+        if (root.matchMedia('(max-width: 760px)').matches) {
+          reportsHeading.scrollIntoView({ block: 'start', behavior: 'instant' });
+        }
+        automationStatus.hidden = true;
+      } catch (error) {
+        automationStatus.textContent = error.message;
+        automationStatus.className = 'product-error';
+      } finally {
+        automateButton.disabled = false;
+      }
+    });
 
     // Full workspace files are the primary save mechanism. Earlier formats remain
     // explicit, available options with their original semantics and validation.
@@ -218,6 +330,21 @@
       byId('product-project-summary').hidden=!has;
       byId('product-location-context').hidden=!has;
       byId('product-export-workspace').disabled=!has;
+      const automationTarget = has ? overviewActions : automationEntry;
+      if (automateButton.parentElement !== automationTarget) {
+        if (has) automationTarget.append(automateButton);
+        else automationTarget.prepend(automateButton);
+      }
+      automateButton.classList.toggle('product-primary', !has);
+      const showBrief = !!briefFrame.srcdoc && automation.isActive() && !byId('management-report-export-html').disabled;
+      automationResult.hidden = technicalReports.hidden = !showBrief;
+      reportsHeading.classList.toggle('product-decision-brief-heading', showBrief);
+      if (showBrief && reportPanel.parentElement !== technicalReports) {
+        technicalReports.append(reportPanel, requirementsReport);
+      } else if (!showBrief && reportPanel.parentElement === technicalReports) {
+        technicalReports.after(reportPanel, requirementsReport);
+      }
+      byId('product-automation-stale').hidden = !reportPanel.querySelector('.management-report-stage-warning');
       byId('product-demo-badge').hidden=!p?.fictional;
       for(const slot of ['A','B'])title('product-location-'+slot.toLowerCase(),slot+' · '+(p?.selected_cells[slot]||'Not selected'));
       title('product-session-state',has?(A.isDirty()?'Changes in this session · export to keep them':'Workspace exported · keep your downloaded file'):'Create or import a project to begin.');
@@ -248,6 +375,7 @@
       renderInspection(p);enhanceFields();enhanceAssessment();
       const newProject=p?.project_id||null;
       if(newProject!==lastProject){lastProject=newProject;navigate('overview',null,false);if(has)byId('planner-section-identity').open=true;}
+      if (has && currentView === 'explore' && subviews.explore === 'discovery') discovery.sync(p);
       const error=['assessment-status','dd-status','planner-status','management-report-status'].map(byId).find(node=>node?.classList.contains('is-error'));
       const global=byId('product-global-status');global.hidden=!error;if(error&&global.textContent!==error.textContent){global.textContent=error.textContent;global.className='product-error';}
     }
@@ -266,8 +394,11 @@
       for(const key of Object.keys(viewInfo))byId('product-view-'+key).hidden=key!==view;
       for(const button of shell.querySelectorAll('[data-product-view]')){if(button.dataset.productView===view)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}
       for(const [owner,items]of Object.entries(tabs))for(const [key]of items){const active=subviews[owner]===key;byId('product-'+owner+'-'+key).hidden=!active;const button=byId('product-tab-'+owner+'-'+key);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;}
-      byId('product-location-panel').hidden=subviews.explore==='facilities';
-      byId('product-explore-grid').classList.toggle('product-facility-map',subviews.explore==='facilities');
+      const discoveryOpen = view === 'explore' && subviews.explore === 'discovery';
+      byId('product-location-panel').hidden = subviews.explore !== 'areas';
+      mapGrid.classList.toggle('product-facility-map', subviews.explore === 'facilities');
+      mapGrid.classList.toggle('product-discovery-map', discoveryOpen);
+      discovery.show(discoveryOpen ? P.getActiveProject() : null);
       document.title='S.I.T.E. Malaysia | '+viewInfo[view][1];
       if(view==='explore')root.requestAnimationFrame(()=>{
         if(sequence!==navigationSequence||currentView!=='explore')return;
