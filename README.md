@@ -46,7 +46,7 @@ An optional local archive comparison is available with `npm run check:preservati
 
 ## Publish
 
-Use **`SITE_Malaysia`** as the Git repository root for the standalone Product Experience 2.0A app. The deployment source is the `main` branch of [S.I.T.E. Malaysia on GitHub](https://github.com/C0D3R-M33T/S.I.T.E-Malaysia).
+Use **`SITE_Malaysia`** as the Git repository root for the standalone Product Experience 2.0A app. The deployment source is the `main` branch of [S.I.T.E. Malaysia on GitHub](https://github.com/C0D3R-M33T/SITE-Malaysia).
 
 ```sh
 git push origin main
