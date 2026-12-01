@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "source_files_verified": 348,
+  "reproduced_manifest_sha256": "80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f",
+  "method": "Detached candidate source, no Git directory and no research archive or network access needed by the build.",
+  "command": "python3 tools/build.py",
+  "build_summary": "Built S.I.T.E. Malaysia 2.1.1-alpha.1: 103 files, 50.90 MiB"
+}

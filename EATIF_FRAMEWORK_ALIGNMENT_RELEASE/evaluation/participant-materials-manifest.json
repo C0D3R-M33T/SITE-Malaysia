@@ -1,0 +1,53 @@
+{
+  "schema_version": "site.eatif.participant-materials.v1",
+  "source_specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "status": "draft; awaiting approval",
+  "distribution_order": "Case C update follows initial assessment; researcher-only materials are excluded from this manifest.",
+  "files": [
+    {
+      "path": "evaluation/participant/00_EATIF_OVERVIEW.md",
+      "sha256": "17922380669f48f3cf0f02638a6a104698761ba618dc81c26fb6b9266f357760",
+      "bytes": 1118
+    },
+    {
+      "path": "evaluation/participant/01_CASE_A_HIGHER_SCREENING.md",
+      "sha256": "8ba6ea905dd6caebc938fff28d6b79f7fd0e36ee523e6dc9e8e5e824f09f7301",
+      "bytes": 1461
+    },
+    {
+      "path": "evaluation/participant/02_CASE_B_CONDITIONAL_SERVICE.md",
+      "sha256": "fa11aaeb450da71e5145df6d4fe9b71dc0bf7a733516750daf3883393d6bec5a",
+      "bytes": 1371
+    },
+    {
+      "path": "evaluation/participant/03_CASE_C_INITIAL_RECORDS.md",
+      "sha256": "e2166dfe2d27d2455958a57b2246aa4ddae107bf014e73c7dffa9dacc8f011d7",
+      "bytes": 882
+    },
+    {
+      "path": "evaluation/participant/04_CASE_C_UPDATE_CARD.md",
+      "sha256": "6f1c0e659583cef7c1c52974d04fd3df0608884a5434a8fc3cd474dc3d5c1906",
+      "bytes": 765
+    },
+    {
+      "path": "evaluation/participant/05_TASK_INSTRUCTIONS.md",
+      "sha256": "046a8c38a484a594bd47cf51e7b2ca033f7a67bd5fe67bd6c19aa97ee60778a3",
+      "bytes": 1445
+    },
+    {
+      "path": "worksheet/rcea-worksheet.html",
+      "sha256": "2b59e9943b1bca87db5dbaf44a4f6380f9ef0958d05f2c3aafb5853075e63ce2",
+      "bytes": 17555
+    },
+    {
+      "path": "worksheet/blank-rcea-worksheet.json",
+      "sha256": "886146cf6a12bfd4260552f532a1b058ff7e12e294f5e0845581aa2374fa019e",
+      "bytes": 3066
+    },
+    {
+      "path": "worksheet/worksheet.schema.json",
+      "sha256": "21586a4ced254836f9eee733d2d5aebe737fe08c1e180ec022510a69ca20d138",
+      "bytes": 23002
+    }
+  ]
+}

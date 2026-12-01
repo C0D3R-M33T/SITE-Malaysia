@@ -1,0 +1,15 @@
+
+> site-malaysia@2.1.2-alpha.1 check:publication
+> python3 tools/check_publication.py
+
+{
+  "schema_version": "site.publication-check.v1",
+  "passed": true,
+  "files_checked": 588,
+  "largest_file_bytes": 32987823,
+  "errors": [],
+  "limits": {
+    "individual_file_bytes": 52428800
+  },
+  "scope": "Bounded packaging checks, not a general secret scanner or security certification."
+}

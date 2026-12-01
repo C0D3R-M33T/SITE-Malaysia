@@ -1,0 +1,209 @@
+{
+  "schema_version": "site.eatif.corrective-release-status.v1",
+  "recorded_date_malaysia": "2026-11-26",
+  "software": {
+    "version": "2.1.2-alpha.1",
+    "branch": "research/eatif-alignment",
+    "parent_commit": "bcabaff9a0799ecce61225f65b7d7e8bdc8c4c4b",
+    "working_tree": "local corrective candidate with uncommitted changes",
+    "build_manifest_sha256": "dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a",
+    "runtime_artifacts": 104,
+    "source_manifest_sha256": "d9bd8e0f5d0c0b28290a60d4326bae9d2ed70c4c2a415e0e2f6500e2281d7ac4",
+    "source_files": 355,
+    "index_sha256": "15461e9ae1766809e959c12ffa28bc3a896758adc2c8e788ea22f56ded33b5f1",
+    "runtime_identity": {
+      "dataset": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+      "model": "1.1",
+      "software": "2.1.2-alpha.1",
+      "specification": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+      "transmission": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    },
+    "current_policy": "site.eatif.policy.provisional.v2",
+    "current_policy_sha256": "4289b1eb1e994ff5b8edc3b57a8f0b4eb183f1822c1ac13d52f3053dc9ec2837",
+    "historical_replay_policy": "site.eatif.policy.provisional.v1",
+    "historical_replay_policy_sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700",
+    "dataset_manifest_sha256": "1c3dd79f5cbcf54df60d2f7297998be5d43384b34e5a56330bc334aa9765c6c6",
+    "policy_manifest_sha256": "0570e139044b50f6222eb288a8ddf0abc9b8f314b1b33cd1f3e3df9518d19645",
+    "instrument_manifest_sha256": "10f8684d63d90453248bbe1c5f2397fa0446eb329398fbc064fecf018623d089"
+  },
+  "predecessor": {
+    "release": "2.1.1-alpha.1",
+    "source_manifest_sha256": "a4bcffcd5c5fed01ee9873a7d6b69d95acf89669fe6b2f87c656005a9e88b37f",
+    "source_entries_verified_before_edit": 348,
+    "build_manifest_sha256": "80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f",
+    "runtime_artifacts_verified_before_edit": 103,
+    "exact_build_reproduced_from_archived_source": true,
+    "local_archive_entries": 577,
+    "local_archive_sha256": "806a56c9e576ed77a6b72aeaeab3291aa8fddc74a451a99228313e12ddc4c6a6",
+    "portable_review_entries": 124,
+    "portable_review_sha256": "d035a4c901d655ac108e21018a5d5ef740acdba47021a428b7256adb0c126de2",
+    "specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "archive_extracted_tests": {
+      "node_pass": 79,
+      "python_pass": 21,
+      "reference_cases_pass": 46
+    }
+  },
+  "corrections": [
+    {
+      "id": "F01",
+      "result": "not_assessable",
+      "impact": {
+        "level": "invalid",
+        "code": "authority_withdrawn",
+        "message": "The current authority revision withdraws the recorded delegation.",
+        "pinnedRef": {
+          "id": "sponsor",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "sponsor",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional sponsor authority was withdrawn."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "F02",
+      "result": "evidence_not_sufficient",
+      "impact": {
+        "level": "evidence",
+        "code": "claim_superseded",
+        "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence.",
+        "pinnedRef": {
+          "id": "A-plan",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "A-plan",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional plan proposition changed."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "F03",
+      "result": "outside_scope_refer",
+      "impact": {
+        "level": "refer",
+        "code": "policy_outside_scope",
+        "message": "The current policy excludes this action from scope.",
+        "pinnedRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "policy-A2",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional policy now excludes this investigation."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    }
+  ],
+  "verification": {
+    "node_unit_and_contract": 104,
+    "python_regression": 21,
+    "focused_adversarial_in_node_total": 25,
+    "original_predeclared_reference_comparisons": 46,
+    "corrective_application_browser": 49,
+    "existing_application_browser": 136,
+    "standalone_worksheet_browser": 10,
+    "schema": 6,
+    "independent_scientific": 214230,
+    "original_study_integrity": 300
+  },
+  "gates": [
+    {
+      "gate": 1,
+      "name": "Baseline preservation",
+      "status": "PASS"
+    },
+    {
+      "gate": 2,
+      "name": "Specification identity",
+      "status": "PASS"
+    },
+    {
+      "gate": 3,
+      "name": "RCEA conformance",
+      "status": "PASS"
+    },
+    {
+      "gate": 4,
+      "name": "Decision integrity",
+      "status": "PASS"
+    },
+    {
+      "gate": 5,
+      "name": "Historical traceability",
+      "status": "PASS"
+    },
+    {
+      "gate": 6,
+      "name": "Scientific integrity",
+      "status": "PASS"
+    },
+    {
+      "gate": 7,
+      "name": "Functional integrity",
+      "status": "PASS"
+    },
+    {
+      "gate": 8,
+      "name": "Design Science Research alignment",
+      "status": "PASS"
+    },
+    {
+      "gate": 9,
+      "name": "Technical reproducibility",
+      "status": "PASS"
+    },
+    {
+      "gate": 10,
+      "name": "Research evaluation preparation",
+      "status": "PASS"
+    },
+    {
+      "gate": 11,
+      "name": "Governance and research approvals",
+      "status": "BLOCKED"
+    }
+  ],
+  "acceptance": "Local technical research freeze candidate for the tested scope.",
+  "outstanding_requirements": [
+    "Supervisor approval of research scope, action-policy interpretations, evaluated build, and fictional cases.",
+    "Approval of the worksheet, participant and researcher instruments, comparator depth, rubric and formative protocol.",
+    "Applicable ethics determination, institutional permission, recruitment and participant consent/access.",
+    "Institutionally approved information handling, access, retention and withdrawal arrangements.",
+    "Separate clearance of data redistribution and professional/public release rights.",
+    "Professional formative evaluation under the approved protocol; EATIF remains provisional."
+  ],
+  "unrun_scope": [
+    "External browser/assistive hardware in this correction",
+    "Participant and public/professional deployment evaluation"
+  ]
+}

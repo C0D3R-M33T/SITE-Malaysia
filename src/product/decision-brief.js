@@ -62,7 +62,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${name} | Decision brief</title>
+<title>${name} | Fictional investigation brief</title>
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; }
@@ -117,20 +117,20 @@
   </header>
   ${changed ? '<p class="warning">The workspace has changed since this assessment. Review those changes before acting on this brief.</p>' : ''}
   <section aria-labelledby="decision">
-    <p class="label">Decision brief</p>
-    <h1 id="decision">Investigate ${lead.id} first</h1>
-    <p>Authorise utility enquiries and parcel screening. Keep ${backup.id} as the fallback.</p>
+    <p class="label">Fictional investigation brief</p>
+    <h1 id="decision">Compare two screening areas</h1>
+    <p>Review both areas and the open enquiries before a human reviewer decides what to investigate.</p>
   </section>
   <section aria-labelledby="comparison">
     <h2 id="comparison">Screening comparison</h2>
     <table aria-labelledby="comparison">
       <thead><tr><th scope="col">Area</th><th scope="col">Baseline score</th><th scope="col">Mapped substation (km)</th><th scope="col">Major road (km)</th></tr></thead>
-      <tbody>${areaRow(lead, 'First choice')}${areaRow(backup, 'Fallback')}</tbody>
+      <tbody>${areaRow(lead, 'Area A')}${areaRow(backup, 'Area B')}</tbody>
     </table>
     <p class="comparison-note">${compare(lead, backup)}</p>
   </section>
   <section aria-labelledby="checks">
-    <h2 id="checks">Checks before choosing a site</h2>
+    <h2 id="checks">Evidence to request</h2>
     <dl>
       <div><dt>Grid operator</dt><dd>Confirm capacity and timing for the requested ${amount.format(electrical.requested_grid_connection_mw)} MW connection.</dd></div>
       <div><dt>Water and fibre providers</dt><dd>Confirm ${amount.format(water.peak_daily_supply_m3)} m³/day of peak water supply with at least ${amount.format(water.minimum_reclaimed_share_pct)}% reclaimed water, and ${amount.format(telecom.minimum_carrier_count)} carriers with physically separate fibre routes.</dd></div>

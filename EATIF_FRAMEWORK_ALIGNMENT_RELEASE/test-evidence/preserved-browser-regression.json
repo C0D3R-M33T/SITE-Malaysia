@@ -1,0 +1,851 @@
+{
+  "schema_version": "site.product.browser.v1",
+  "product_version": "2.0A",
+  "checks": [
+    {
+      "name": "All original modules and the new product shell initialise",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First use has no automatically active fictional project",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The document has one map and no duplicate control identities",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "ids": 341,
+        "unique": 341
+      }
+    },
+    {
+      "name": "All five primary destinations are available",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The toolbar handbook opens alongside the workspace",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First use exposes create, labelled fictional demonstration and import actions",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Desktop landing does not overflow horizontally",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The workspace uses natural page scrolling without a second full-height content scroller",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Create opens one blank project with empty investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "All four original arithmetic results survive relocated forms",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Planner delegated form inputs remain inside their original form",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Resource estimates are accessible in Overview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "First Explore view uses actual analytical coverage",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "zoom": 8,
+        "center": {
+          "lat": 2.2771954420578537,
+          "lng": 103.12170225000001
+        },
+        "study_bounds": [
+          101.7024271,
+          1.2659043,
+          104.5409774,
+          3.2877773
+        ]
+      }
+    },
+    {
+      "name": "Basemap is disabled until the user opts in",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Experimental index colours start off without hiding selectable cells",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original experimental colours can be explicitly enabled",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Existing road and substation map layers remain available",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "A/B selectors update one shared map and active project",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Actual pointer click on frozen cell geometry selects Location A",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Keyboard map resizing preserves the original map instance and selections",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original source-aware A/B comparison remains accessible",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Original requirement evidence is retained",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Returning to Explore preserves map view and instance",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "distance_m": 0,
+        "before": {
+          "center": {
+            "lat": 2.6049218350169827,
+            "lng": 101.71743392944336
+          },
+          "zoom": 12
+        },
+        "after": {
+          "center": {
+            "lat": 2.6049218350169827,
+            "lng": 101.71743392944336
+          },
+          "zoom": 12
+        }
+      }
+    },
+    {
+      "name": "Facility context preserves original search and approximate records",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Opening a facility reveals original evidence and coordinate limits",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Show facility reference keeps context and scrolls the same map into view",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "map": {
+          "x": 249,
+          "y": 235.21875,
+          "width": 1158,
+          "height": 570,
+          "top": 235.21875,
+          "right": 1407,
+          "bottom": 805.21875,
+          "left": 249
+        }
+      }
+    },
+    {
+      "name": "Empty register avoids eight zero dashboard cards",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Manual enquiry uses the original scoped identity and status contracts",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Unsaved task form survives navigation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit task save records independent workflow/evidence statuses",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Task archive is reversible and preserves the record",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Task restore returns the original record",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project assessment has no visible geographical choice lists",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Unsaved assessment form survives navigation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Location assessment retains scoped evidence and all four source products",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit finalisation captures analyst reasoning despite unresolved requirements",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Changed requirements flag reassessment without rewriting the historical snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report preserves historical 80 MW and current 150 MW separately",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report preview is sandboxed and read-only",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Report iframe height follows its document instead of creating a nested vertical reader",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Browser print uses the selected historical memorandum",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "View report source routes to the same assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Reassessment creates a new revision with no automatic disposition",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Finalised successor links history while preserving the earlier snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment archive retains original finalised content",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment archive restoration preserves history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Assessment withdrawal records a reason without destroying the snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Withdrawal restoration retains reasoned lifecycle history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Full workspace download retains project enquiry and finalised snapshot",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Full workspace import creates independent coherently remapped history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Malformed import rejects without partial replacement",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Legacy project files import with empty investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Management workspace import retains enquiries without inventing assessment history",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Duplicate retains inputs while starting fresh investigation histories",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project selector restores original independent history and A/B",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Project action cancellation preserves unsaved assessment text and project count",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Keyboard reaches the next labelled field with visible focus",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "tablet overview has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet explore has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet compare has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet investigate has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "tablet reports has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 820,
+        "scroll": 820
+      }
+    },
+    {
+      "name": "mobile overview has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile explore has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile compare has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile investigate has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "mobile reports has no horizontal page overflow",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Data and Methods remains a separate secondary view",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Facility downloads resolve inside the hosted project directory",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Navigation never recreates the map or loses scientific data",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "No implicit browser storage was introduced",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Refresh starts a fresh session without silently persisting project records",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit demonstration choice loads only labelled fictional scenarios",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Discovery follows the project region and explains the published baseline",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Discovery applies both distance limits and highlights the five ranked results on one map",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Viewing a candidate leaves the project and assessment workspace untouched",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Manual selection still accepts cells that have no published score",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Explicit candidate assignment can be compared with a manually selected cell",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Compare renders the selected candidate and manual cell through the existing evidence view",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "An uncovered project region clears the shortlist and map ranks",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "An explicit region override restores candidates and fits the mobile viewport",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "One homepage click prepares the fictional report with the top two Johor cells",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The demo opens a readable decision brief and keeps the technical report closed",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The comparison fits a 320-pixel screen without clipping",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "Print and Save as PDF target the same decision brief preview",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The download matches the decision brief preview and the workspace keeps twenty open enquiries",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The technical memorandum is still available on demand",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "The review link opens the exact assessment used for the demo report",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "A repeat run reopens the demo report and keeps the separate project data",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "screenshots": [
+    "desktop_welcome.png",
+    "desktop_overview.png",
+    "desktop_explore.png",
+    "desktop_compare.png",
+    "desktop_facilities.png",
+    "desktop_empty_enquiries.png",
+    "desktop_finalised_assessment.png",
+    "desktop_reports.png",
+    "desktop_report_preview.png",
+    "desktop_assessment_fields.png",
+    "tablet_overview.png",
+    "tablet_explore.png",
+    "tablet_map_detail.png",
+    "tablet_investigate.png",
+    "tablet_assessment_fields.png",
+    "mobile_overview.png",
+    "mobile_explore.png",
+    "mobile_map_detail.png",
+    "mobile_investigate.png",
+    "mobile_assessment_fields.png",
+    "desktop_candidates.png",
+    "mobile_candidates.png",
+    "mobile_decision_brief.png",
+    "desktop_decision_brief.png"
+  ],
+  "artifact_sha256": "065b2c131b2f6b6580599c637babd34dfbd28407b90118c8f7554be76f64032f",
+  "html_bytes": 32987761,
+  "html_gzip_bytes": 2169538,
+  "in_app_browser": "Fresh in-app Browser bootstrap attempted before fallback; failed before navigation: Cannot redefine property: process.",
+  "scope": "Actual native Chrome interactions with fictional browser-session records. No practitioner, engineering or production-security certification.",
+  "started_at_utc": "2026-11-25T20:02:03.884Z",
+  "screenshots_directory": "../../../../../../../tmp/site-eatif-regression-vfinal",
+  "tested_artifacts": [
+    {
+      "bytes": 39578,
+      "path": "assets/assessment.2e6b6b6bc11f.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 3415,
+      "path": "assets/assessment.5a4bacf30963.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 8645,
+      "path": "assets/automated-demo.408204b138fd.js",
+      "sha256": "408204b138fdb1d6b65829e4ef6c53280545b77dc0975b49c209f232d62d8dab"
+    },
+    {
+      "bytes": 39856,
+      "path": "assets/comparison.bb43188c6372.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 76571,
+      "path": "assets/core.047ba6eddae4.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 153568,
+      "path": "assets/core.5f92fe40c134.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 25955,
+      "path": "assets/core.60151d46bb09.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 102200,
+      "path": "assets/core.775f50bdaaed.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 7755,
+      "path": "assets/decision-brief.bf14698b3419.js",
+      "sha256": "bf14698b3419cefac0cb574a280578d89d3eb1e938efaa8dc6acd43455502587"
+    },
+    {
+      "bytes": 30456,
+      "path": "assets/eatif-domain.4e61c386efee.js",
+      "sha256": "4e61c386efee7a163b2044cbf6384d0105ac6f316dcf8900731d028903b5ccf3"
+    },
+    {
+      "bytes": 31365,
+      "path": "assets/eatif-policy.254dfbd19d74.js",
+      "sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700"
+    },
+    {
+      "bytes": 8663,
+      "path": "assets/eatif-report.13f69984fa38.js",
+      "sha256": "13f69984fa3803a2867bdccc7feddfe233c2f748d3cb77f4ac582e78486a0da3"
+    },
+    {
+      "bytes": 20882,
+      "path": "assets/eatif-workbench.550b2f7a7d78.js",
+      "sha256": "550b2f7a7d7831bb5e9cda86279e82bd42f8289aab5782523b0acd16cc38f2a6"
+    },
+    {
+      "bytes": 20211,
+      "path": "assets/evidence-framework-ui.7541d8dd29f1.js",
+      "sha256": "7541d8dd29f18e8d4788b93d214b47b14cf6c16032247976d9e4f3c607261520"
+    },
+    {
+      "bytes": 28722,
+      "path": "assets/evidence-framework.1e6f7aa15e9f.js",
+      "sha256": "1e6f7aa15e9fee47120584c987e4c846c1847fe13ff3a7f96cf5de17ebcfca5b"
+    },
+    {
+      "bytes": 3007,
+      "path": "assets/evidence-framework.56bd9d65f308.css",
+      "sha256": "56bd9d65f308a35488870bae5bc63e15e8588192c1e27cec928442a5c25aa634"
+    },
+    {
+      "bytes": 13826,
+      "path": "assets/evidence.53629418ce28.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 42988,
+      "path": "assets/explorer.11aac7b65b87.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 22693,
+      "path": "assets/explorer.74c378e4d219.js",
+      "sha256": "74c378e4d219b5e04a15b80c6def8737529e47d0f8c9f4e545e69697c8c5fd86"
+    },
+    {
+      "bytes": 5621,
+      "path": "assets/investigation-report.918dba75ac76.js",
+      "sha256": "918dba75ac76712196d3512a90a1e3c9a0233ea40bc734792a01c109f05b8869"
+    },
+    {
+      "bytes": 8702,
+      "path": "assets/layout.42ee32a29730.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 10588,
+      "path": "assets/layout.9461d56954a9.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 155140,
+      "path": "assets/leaflet.263ce6c73b7c.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 20098,
+      "path": "assets/leaflet.66c9783ba577.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 10931,
+      "path": "assets/planner.f929e35aba74.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 31511,
+      "path": "assets/planner.f9e3a950f3d1.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 57840,
+      "path": "assets/product.10475fbafc22.js",
+      "sha256": "10475fbafc22a6fe35c90f3f7c5f39c9324b1d0a41870690e8ab12ff19a20888"
+    },
+    {
+      "bytes": 49457,
+      "path": "assets/product.fdd7748653fe.css",
+      "sha256": "fdd7748653fe6febc5f95f9a17bc857e48a47135070b3a872b472bd0931a16de"
+    },
+    {
+      "bytes": 3670,
+      "path": "assets/register.643a3714c6ba.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 28931,
+      "path": "assets/register.fcc9d48438e8.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 8469,
+      "path": "assets/registry.3565821faace.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 29801,
+      "path": "assets/registry.c95b56fd09e7.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 13961,
+      "path": "assets/report.02d13dd11d80.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 10097,
+      "path": "assets/report.bc88cf57a67b.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 2925,
+      "path": "assets/report_ui.07c8973b350d.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 22799,
+      "path": "assets/spatial-discovery.8f4c475759a9.js",
+      "sha256": "8f4c475759a9f6926be28532487bb9b3714b2165155bb35e592a20422e26e195"
+    },
+    {
+      "bytes": 2674,
+      "path": "assets/tokens.4ce5455cb814.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 5720,
+      "path": "assets/transmission-layer.c98ff926a810.js",
+      "sha256": "c98ff926a810ec4f0a24a1fe2e12cbce9bbc06c1abc6e9a92cfd166e53985db1"
+    },
+    {
+      "bytes": 10598,
+      "path": "assets/workspace-controls.95dee95b76c8.js",
+      "sha256": "95dee95b76c88e340bf50348557f9c1a52472cd9e53c017d62e94e3f1f1e1f92"
+    },
+    {
+      "bytes": 6208,
+      "path": "assets/workspace-recovery.961d941a686a.js",
+      "sha256": "961d941a686a92a7cecff426c8b7aa33e6ebed64ca6418d6f38139284af4018d"
+    },
+    {
+      "bytes": 32987761,
+      "path": "index.html",
+      "sha256": "065b2c131b2f6b6580599c637babd34dfbd28407b90118c8f7554be76f64032f"
+    }
+  ],
+  "browser": {
+    "Browser": "Chrome/158.0.8127.37",
+    "File-Path-Style": "posix",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "V8-Version": "15.8.62.31",
+    "WebKit-Version": "537.36 (@b8c2be851f62f6a394ec57955d7f31335d7cb6d4)"
+  },
+  "ready_wall_ms": 1928,
+  "performance": {
+    "navigation": [
+      {
+        "dom_interactive_ms": 1851.7999999523163,
+        "dom_content_loaded_ms": 1852.2999999523163,
+        "load_ms": 1863.5999999046326,
+        "transfer_size": 32988061,
+        "decoded_body_size": 32987761
+      }
+    ],
+    "paint": [
+      {
+        "name": "first-paint",
+        "start_ms": 388
+      },
+      {
+        "name": "first-contentful-paint",
+        "start_ms": 388
+      }
+    ],
+    "heap": {
+      "used_js_heap": 159178779,
+      "total_js_heap": 202904679
+    }
+  },
+  "live_osm_tiles_verified": true,
+  "report_download": "memorandum-391c5ae8-db04-4bea-a47a-61afcd367b04.json",
+  "html_download": "memorandum-391c5ae8-db04-4bea-a47a-61afcd367b04.html",
+  "workspace_download": "site-full-assessment-workspaces.json",
+  "non_get_requests": [],
+  "project_data_in_request_urls": false,
+  "passed": true,
+  "completed_at_utc": "2026-11-25T20:02:50.909Z",
+  "bundle_unchanged_during_execution": true,
+  "screenshot_sha256": {
+    "desktop_welcome.png": "a4eabd15c2f9dabe3b7195fa9bc67e1d2c0863e017be43e777de3e90983221c0",
+    "desktop_overview.png": "568944582711b1ac19d29a36c4ffcb4b493fb0ea4956a6b4c52f0632522a251b",
+    "desktop_explore.png": "cf6582a36378e382024b4749c0e384de75d167876c1e8b5437a6e1dc786e8f02",
+    "desktop_compare.png": "65e62c4d85aa7dc691baa1ed814bab7dfeff7df520ec7b2d36ee40a344540702",
+    "desktop_facilities.png": "d42d229c0c05a6197ceecbb164f790fd5154e87f3195fe31767a6fbac3f24171",
+    "desktop_empty_enquiries.png": "73f3bde9729193dd55920ef250e82b942a7f323285be28b48484214195c498aa",
+    "desktop_finalised_assessment.png": "53ca7f68640a2e2bccb22b6afda54d9f9c86c87a3907de8907c6ecf02e3eab6f",
+    "desktop_reports.png": "dc9fe6cc51335177912885acfb8de6a8b0e191187786a34f758f92cd419a9276",
+    "desktop_report_preview.png": "5f96f362690569690822603d6003b8b7a5682d1fc7e156694308b525de319e4c",
+    "desktop_assessment_fields.png": "cff2066c903cd59d3426bfb21f174c42d061c466570d6fb459a2dd0c09525ef1",
+    "tablet_overview.png": "399e7f58d91b812693e82f03055b6ab5cf02b58b425394eb2952a3e3c1e04c8c",
+    "tablet_explore.png": "c337d277542da62abf8cf574271926712c14676f9e4df45960eb6d4ba82c6615",
+    "tablet_map_detail.png": "d503218b33868dc52e49a11d7c903e5692e95f47e3a942e5513b140ff2f173bc",
+    "tablet_investigate.png": "ffa818c5fc82428176ed9146091874a4d54e59ff0d957b1a2a69586da2f5ef82",
+    "tablet_assessment_fields.png": "1f02178b82e5a919f5e4608d0b054eae9e22ac6ba27660e894bf268f95bd9c83",
+    "mobile_overview.png": "973df6d7257d5d4319fe8099f27c99c0166e39cc2eef62fb0f238213eb196a18",
+    "mobile_explore.png": "a67d283eec306c413910eb57f4b85439483957282366a86f7838999b225c833c",
+    "mobile_map_detail.png": "b2e8d1d739b9dc56c0d5a92e1911bf1fab483c6571b2ce4ca9329e0d2418c588",
+    "mobile_investigate.png": "538c4406f03ebc5ecb920639e9bfef1274398afb7fb5040f1babeea571d605d4",
+    "mobile_assessment_fields.png": "7ccd6d69da8890a1ee451078a759e71469d48fd8b873d24ca82e96c8c2e1a27f",
+    "desktop_candidates.png": "4a6ee1f45870b9ecaf6d9aa09a5bb2dd9ed828d9ac5e6abeaab2f0065d13888b",
+    "mobile_candidates.png": "01ee2348fb2f705ca66d3edbf7241132e1ac2764c40eb113153cc7b50181ab46",
+    "mobile_decision_brief.png": "af90150535776c794b4d76cea1ac1b41e89860b9fba444a17157cd20bd420123",
+    "desktop_decision_brief.png": "2755b56b29b8e8aa11b76a78d639c67f9761c1826dd8e194cac1046e12673519"
+  },
+  "application_errors": [],
+  "console_errors": [],
+  "check_count": 89,
+  "passed_checks": 89,
+  "request_count": 142
+}

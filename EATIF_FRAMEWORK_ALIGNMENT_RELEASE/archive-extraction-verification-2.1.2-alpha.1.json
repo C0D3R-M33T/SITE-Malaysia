@@ -1,0 +1,16 @@
+{
+  "schema_version": "site.eatif.archive-extraction-verification.v1",
+  "release": "2.1.2-alpha.1",
+  "recorded_date_malaysia": "2026-11-26",
+  "archive_sha256": "fbdf532c519a544970008aff1620f8ff2fc97d81ce83ffe11d11d775f8681fdb",
+  "build_manifest_sha256": "dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a",
+  "runtime_artifacts": 104,
+  "byte_identical": true,
+  "node_pass": 104,
+  "python_pass": 21,
+  "original_reference_cases_pass": 46,
+  "preserved_2_1_1_archives_sha256": {
+    "SITE_Malaysia_2.1.1-alpha.1_EATIF_local_research_candidate.zip": "806a56c9e576ed77a6b72aeaeab3291aa8fddc74a451a99228313e12ddc4c6a6",
+    "SITE_Malaysia_2.1.1-alpha.1_EATIF_review.zip": "d035a4c901d655ac108e21018a5d5ef740acdba47021a428b7256adb0c126de2"
+  }
+}

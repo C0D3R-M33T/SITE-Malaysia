@@ -1,0 +1,112 @@
+{
+  "schema_version": "site.eatif.release-status.v1",
+  "recorded_date_malaysia": "2026-11-26",
+  "software": {
+    "version": "2.1.1-alpha.1",
+    "branch": "research/eatif-alignment",
+    "parent_commit": "bcabaff9a0799ecce61225f65b7d7e8bdc8c4c4b",
+    "working_tree": "local uncommitted candidate",
+    "candidate_source_manifest_sha256": "a4bcffcd5c5fed01ee9873a7d6b69d95acf89669fe6b2f87c656005a9e88b37f",
+    "pre_alignment_source_archive_sha256": "2638eb6df1313353b29fbab0fe70d7b9e20f00e2b188c956b139afe7a5bc26db",
+    "build_manifest_sha256": "80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f",
+    "index_sha256": "065b2c131b2f6b6580599c637babd34dfbd28407b90118c8f7554be76f64032f",
+    "runtime_identity": {
+      "dataset": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+      "model": "1.1",
+      "software": "2.1.1-alpha.1",
+      "specification": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+      "transmission": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    },
+    "specification": {
+      "schema_version": "site.eatif.specification-identity.v1",
+      "filename": "EATIF_Framework_Specification_and_Theoretical_Development_Report_v0.1.docx",
+      "version": "0.1",
+      "sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+      "status": "Verified research specification; academic and institutional approval pending"
+    },
+    "policy_version": "site.eatif.policy.provisional.v1",
+    "policy_sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700",
+    "profiles_sha256": "0e1da593cacc608c335ec2eeb79e624f3dadb5b912090bb527623670240c1be5"
+  },
+  "technical_status": "local technical research freeze candidate",
+  "verification": {
+    "node": 79,
+    "python": 21,
+    "browser_application_checks": 136,
+    "browser_worksheet_checks": 10,
+    "oracle_checks": 46,
+    "native_scientific_checks": 214230,
+    "study_archive_checks": 300,
+    "historical_finder_failures": 6
+  },
+  "research_status": "Provisional specification conceptually reviewed; professional evaluation and academic approval pending.",
+  "release_status": "Local research only; public and professional release blocked.",
+  "gates": [
+    {
+      "gate": 1,
+      "requirement": "Baseline preservation",
+      "status": "PASS",
+      "evidence": "224-member study archive authenticated. All 328 pre-alignment source files retained and verified."
+    },
+    {
+      "gate": 2,
+      "requirement": "Specification identity",
+      "status": "PASS",
+      "evidence": "Exact EATIF v0.1 DOCX hash matches. Scope and interpretation issues are recorded."
+    },
+    {
+      "gate": 3,
+      "requirement": "RCEA conformance",
+      "status": "PASS",
+      "evidence": "Scoped revision graph, many-to-many arguments and action obligations verified in native Chrome and the independent oracle."
+    },
+    {
+      "gate": 4,
+      "requirement": "Decision integrity",
+      "status": "PASS",
+      "evidence": "Reviews preserve unresolved requirements, evidence scope and human delegation. No computed disposition."
+    },
+    {
+      "gate": 5,
+      "requirement": "Historical traceability",
+      "status": "PASS",
+      "evidence": "Prospective snapshots reproduce. Browser HTML exports are byte-identical after live changes."
+    },
+    {
+      "gate": 6,
+      "requirement": "Scientific integrity",
+      "status": "PASS",
+      "evidence": "Native model, four flood products, transmission, and sensitivity checks passed."
+    },
+    {
+      "gate": 7,
+      "requirement": "Functional integrity",
+      "status": "PASS",
+      "evidence": "Critical local browser, schema, reports, legacy migration and backup checks completed."
+    },
+    {
+      "gate": 8,
+      "requirement": "Design Science Research alignment",
+      "status": "PASS",
+      "evidence": "Ten principles and fourteen allocated FA rows are mapped to execution evidence or qualified limitations."
+    },
+    {
+      "gate": 9,
+      "requirement": "Technical research reproducibility",
+      "status": "PASS",
+      "evidence": "Identified source, tested build, policy, datasets, protocol, check receipts and byte-identical detached rebuild."
+    },
+    {
+      "gate": 10,
+      "requirement": "Research evaluation preparation",
+      "status": "PASS",
+      "evidence": "Separate draft participant and researcher materials, rubric and protocol identified for approval."
+    },
+    {
+      "gate": 11,
+      "requirement": "Data governance and research approvals",
+      "status": "BLOCKED",
+      "evidence": "Institutional handling, supervisor and applicable ethics approvals and broader-use data permissions remain open."
+    }
+  ]
+}

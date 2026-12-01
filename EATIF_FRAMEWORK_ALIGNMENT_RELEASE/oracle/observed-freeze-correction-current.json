@@ -1,0 +1,130 @@
+{
+  "software": "2.1.2-alpha.1",
+  "policy": "site.eatif.policy.provisional.v2",
+  "baseline": "evidential_basis_supported_for_review",
+  "preregistration_sha256": "0e42bf446b8efc8d8b10793be0cba64dea7f3b9e54f08e2510248ab375445947",
+  "policy_sha256": "4289b1eb1e994ff5b8edc3b57a8f0b4eb183f1822c1ac13d52f3053dc9ec2837",
+  "domain_sha256": "ef4305f296ed70a3c843570d90f29c1a30522c325f0ab051654f018c99a96fec",
+  "historical_replay_engine_sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700",
+  "legacy_fixture_sha256": "e5e01d16a31ca078f5ac3fd7014042a63e0bb4d061a73662b2905da44aa91689",
+  "tests_sha256": "653b2a4393a26bce40e1a6cb4b0e80e159bd4719936990f5a03bfa3d1d88de3f",
+  "observed": [
+    {
+      "id": "F01",
+      "validated": true,
+      "expectedStatus": "not_assessable",
+      "result": "not_assessable",
+      "blockers": [
+        {
+          "code": "authority_withdrawn",
+          "message": "The current authority revision withdraws the recorded delegation."
+        }
+      ],
+      "impact": {
+        "level": "invalid",
+        "code": "authority_withdrawn",
+        "message": "The current authority revision withdraws the recorded delegation.",
+        "pinnedRef": {
+          "id": "sponsor",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "sponsor",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional sponsor authority was withdrawn."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "retainedPolicyRef": {
+        "id": "policy-A2",
+        "revisionId": "r1"
+      },
+      "authorisedDecision": null,
+      "status": "PASS"
+    },
+    {
+      "id": "F02",
+      "validated": true,
+      "expectedStatus": "evidence_not_sufficient",
+      "result": "evidence_not_sufficient",
+      "blockers": [
+        {
+          "code": "claim_superseded",
+          "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence."
+        }
+      ],
+      "impact": {
+        "level": "evidence",
+        "code": "claim_superseded",
+        "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence.",
+        "pinnedRef": {
+          "id": "A-plan",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "A-plan",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional plan proposition changed."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "retainedPolicyRef": {
+        "id": "policy-A2",
+        "revisionId": "r1"
+      },
+      "authorisedDecision": null,
+      "status": "PASS"
+    },
+    {
+      "id": "F03",
+      "validated": true,
+      "expectedStatus": "outside_scope_refer",
+      "result": "outside_scope_refer",
+      "blockers": [
+        {
+          "code": "policy_outside_scope",
+          "message": "The current policy excludes this action from scope."
+        }
+      ],
+      "impact": {
+        "level": "refer",
+        "code": "policy_outside_scope",
+        "message": "The current policy excludes this action from scope.",
+        "pinnedRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "currentRef": {
+          "id": "policy-A2",
+          "revisionId": "r2"
+        },
+        "obligationRefs": [
+          {
+            "id": "A-2-O1",
+            "revisionId": "r1"
+          }
+        ],
+        "changeReason": "Fictional policy now excludes this investigation."
+      },
+      "historicalReplay": "evidential_basis_supported_for_review",
+      "retainedPolicyRef": {
+        "id": "policy-A2",
+        "revisionId": "r1"
+      },
+      "authorisedDecision": null,
+      "status": "PASS"
+    }
+  ]
+}

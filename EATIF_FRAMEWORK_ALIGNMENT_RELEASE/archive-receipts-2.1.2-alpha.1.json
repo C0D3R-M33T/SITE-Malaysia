@@ -1,0 +1,24 @@
+{
+  "portable_review": {
+    "filename": "SITE_Malaysia_2.1.2-alpha.1_EATIF_review.zip",
+    "entries": 176,
+    "bytes": 1629181,
+    "sha256": "213d2d3f75f44c3f3d9af5e210f94cfcdc393b1a9d669853c9d7251a11ffeb2d",
+    "verified": true,
+    "independently_verified": {
+      "entries": 176,
+      "sha256": "213d2d3f75f44c3f3d9af5e210f94cfcdc393b1a9d669853c9d7251a11ffeb2d"
+    }
+  },
+  "local_research_candidate": {
+    "filename": "SITE_Malaysia_2.1.2-alpha.1_EATIF_local_research_candidate.zip",
+    "entries": 637,
+    "bytes": 19103845,
+    "sha256": "fbdf532c519a544970008aff1620f8ff2fc97d81ce83ffe11d11d775f8681fdb",
+    "verified": true,
+    "independently_verified": {
+      "entries": 637,
+      "sha256": "fbdf532c519a544970008aff1620f8ff2fc97d81ce83ffe11d11d775f8681fdb"
+    }
+  }
+}

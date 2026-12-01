@@ -1,0 +1,38 @@
+✔ baseline display bands preserve exact cut points and missing versus zero (0.613209ms)
+✔ cell and selected outlines preserve score fill and distinguish A/B beyond colour (0.280583ms)
+✔ longitude/latitude bounds are converted explicitly without swapping state identities (0.452417ms)
+✔ search is a portable cell-ID or state match and never alters analytical records (1.085625ms)
+✔ selection controller starts empty, replaces, clears and reports immutable snapshots (0.212834ms)
+✔ duplicate or unknown assignments cannot corrupt earlier valid selections (0.546417ms)
+✔ original exposure formatter distinguishes valid zero, missing support and positive-only null (25.32725ms)
+✔ actual boot uses cell identity rather than row order and starts without chosen locations (2.7115ms)
+✔ map renderer avoids the full-viewport canvas hit trap and noninteractive panes cannot intercept grid clicks (0.858875ms)
+✔ actual map and native search handlers synchronise both selectors, evidence and outlines (15.719916ms)
+✔ duplicate choice through actual selector retains valid B and communicates the error (6.196333ms)
+✔ native filter retains current selection while narrowing alternative cell IDs (2.492708ms)
+✔ replacement and clearing update all evidence and selected geographical outlines (11.085834ms)
+✔ actual visibility handlers create optional layers lazily and keep selections visible with grid hidden (2.684959ms)
+✔ unsupported transmission geometry cannot become an available line layer (0.389708ms)
+✔ HTTP basemap uses standard OSM tiles and retains attribution when toggled off (0.395833ms)
+✔ file-opened page avoids referrerless tile requests but retains geographical selection (2.6735ms)
+✔ tile errors explain unavailable context without suppressing embedded data (2.042042ms)
+✔ actual navigation controls reset and fit each declared state without constraining context panning (0.400625ms)
+✔ panel toggle uses accessible expanded state and refreshes map sizing (0.343875ms)
+✔ mobile legend collapses on entry without repeatedly overriding a user's disclosure choice (0.536417ms)
+✔ resize and panel transitions close stale popups before refreshing map dimensions (0.282042ms)
+✔ UI interactions preserve all supplied scientific and geographical values (6.220833ms)
+✔ map target buttons remain usable with panel collapsed and synchronise sidebar radios (2.160083ms)
+✔ delegated verification links still open the disclosure after repeated evidence rerenders (9.870583ms)
+✔ skip link reopens hidden comparison without losing the map selection (2.146166ms)
+✔ map-to-evidence identity rejection occurs before Leaflet is initialised (0.325167ms)
+✔ infrastructure popup distinguishes preserved baseline and audit parsing and escapes source labels (0.167208ms)
+✔ summary preserves independent conditional denominators and source means without a new risk class (0.661209ms)
+✔ actual templates provide native keyboard controls and responsive hooks, without claiming layout execution (0.86075ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.86425

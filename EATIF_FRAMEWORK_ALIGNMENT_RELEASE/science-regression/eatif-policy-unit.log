@@ -1,0 +1,29 @@
+✔ reviewed support for one exact claim permits review and creates no decision (3.194667ms)
+✔ matching evidence and review are required to assess a precise claim (0.388541ms)
+✔ regional proxy can support a narrow map claim and leaves serviceability unresolved (0.334375ms)
+✔ contrary evidence is retained without newest-source or score override (0.430042ms)
+✔ qualified and material contrary sources that cannot decide the claim block positive support (0.646459ms)
+✔ expired and superseded evidence stays visible as a stale basis (0.183833ms)
+✔ a recorded scoped change impact marks only the affected claim stale (0.169041ms)
+✔ a material change flag from the operator graph supersedes the previous live outcome (0.180917ms)
+✔ invalid authority or dangling policy and empty obligations cannot yield a pass (0.211833ms)
+✔ external commitment remains out of scope with parallel incompatibilities visible (0.261958ms)
+✔ ANY requires an explicitly approved independent route and preserves contrary subclaims (0.806708ms)
+✔ conditional review is bounded by the recorded authority, deadlines and protected duties (0.941541ms)
+✔ a condition requires an applicable evidence and review record before it can be treated as met (0.1445ms)
+✔ not applicable is a justified obligation review and cannot remove every mandatory duty (0.12875ms)
+✔ cross-project and cross-alternative records cannot establish action readiness (0.165584ms)
+✔ obligation lineage selects one exact active revision independent of array order (0.461792ms)
+✔ an unresolved dependency blocks even a documented bounded conditional route (0.267875ms)
+✔ the portable provisional profile configuration matches executable identities (0.092792ms)
+✔ distinct arguments persist while only the current revision of each argument enters a live assessment (0.4025ms)
+✔ evidence for an exact proposition must also fit the obligation’s temporal and spatial scope (0.179542ms)
+✔ an expired contrary basis remains stale and a new favourable argument cannot silently dispose of it (0.09975ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60.592459

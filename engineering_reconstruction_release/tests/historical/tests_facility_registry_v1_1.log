@@ -1,0 +1,9 @@
+......................................<isolated-research-copy>/DC_MAP_Pilot_Project/facility_registry_v1_1/spatial.py:95: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  point = transform(to_metric, Point(location["longitude"], location["latitude"]))
+<isolated-research-copy>/DC_MAP_Pilot_Project/facility_registry_v1_1/spatial.py:97: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  matches = [f["properties"]["cell_id"] for f in grid["features"] if transform(to_metric, shape(f["geometry"])).covers(support)]
+.....................
+----------------------------------------------------------------------
+Ran 59 tests in 7.072s
+
+OK

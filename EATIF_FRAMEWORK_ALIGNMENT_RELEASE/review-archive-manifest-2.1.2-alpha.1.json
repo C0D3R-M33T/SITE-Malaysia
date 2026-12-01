@@ -1,0 +1,885 @@
+{
+  "schema_version": "site.eatif.archive-manifest.v1",
+  "files": [
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 1444,
+      "sha256": "46eb06ab2ad9de2552b01d0af0b6e5df3323b7a392d81d5eabf296a46bd4f889"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/01_BASELINE_AND_VERSION_IDENTITIES.md",
+      "bytes": 1727,
+      "sha256": "8e497947dc4b833521db3706f905957b12aee8fc5045445d806031ba52d6716b"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/02_EATIF_SPECIFICATION_CONFORMANCE.md",
+      "bytes": 4832,
+      "sha256": "d2f0d0ab13308ece408628932969750c110b235535fd13c70cc3011965a150ef"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/03_COMPLETE_CHANGELOG.md",
+      "bytes": 1926,
+      "sha256": "2ebd406b77918fa000aab510f4aedb53e3a20a52b3aca271bdee17fc6941f0ef"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md",
+      "bytes": 2433,
+      "sha256": "0d21a58cf9b94f7496dc47b3dff2d2b0fe12fa33b82122c6f9100fa09aec28f6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/05_CLAIM_EVIDENCE_SEMANTICS.md",
+      "bytes": 3598,
+      "sha256": "36062a774ba6df59ed278c26aa36e94aacef2ed41e3e87c23807dda52508f5ce"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/06_ACTION_POLICY_AND_DECISION_RULES.md",
+      "bytes": 4029,
+      "sha256": "ddf2ab22438bf180375b83e19d94ae7df33c122000413466900f83b88ec276f0"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/07_GOVERNANCE_AND_AUTHORITY_MODEL.md",
+      "bytes": 2314,
+      "sha256": "7608e3ed576f7f30849a194840d84b0a6e2431d6209359825e6534df4cb06410"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md",
+      "bytes": 2133,
+      "sha256": "bb65e092e3bf9ec03124f508687e48000d6acb1ec6577435c8b82d357cf0d012"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/09_SCIENTIFIC_REGRESSION_REPORT.md",
+      "bytes": 4914,
+      "sha256": "abf232c9a5cbd92470600775d5946501df6344e7e43cef44fc223ad5fd03b9bd"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/10_INDEPENDENT_FRAMEWORK_ORACLE.md",
+      "bytes": 3198,
+      "sha256": "e291bd65e42ffa8580ab4c32de9c010801bbb81f1f51f8df220bbc85125e5e70"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/11_FUNCTIONAL_AND_BROWSER_TEST_REPORT.md",
+      "bytes": 3631,
+      "sha256": "3d075bd52d86267047d2aa7763d75ed02a0ed58773eccde3b3f03a5a55595b40"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/12_WORKSPACE_MIGRATION_AND_RECOVERY.md",
+      "bytes": 1631,
+      "sha256": "65ee05638697f646cd2c0693409952d2e41aeff56bb6a371119665c370c460ca"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/13_DESIGN_SCIENCE_TRACEABILITY_MATRIX.md",
+      "bytes": 14064,
+      "sha256": "83362e9d78192ad0fd411955a068a8121b100967ca9450de13c527656d8784c2"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/14_EATIF_MANUAL_WORKSHEET_GUIDE.md",
+      "bytes": 1885,
+      "sha256": "30c7e9cf5cb04877c098f677040105b62f20f44ee70aed348f9293e1fa9495be"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/15_RESEARCH_EVALUATION_PREPARATION.md",
+      "bytes": 1612,
+      "sha256": "768b02121372d946f8b69403cbc8592a44ab4584b03fb270e46e4009c5d38536"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/16_SECURITY_DATA_RIGHTS_AND_LIMITATIONS.md",
+      "bytes": 1874,
+      "sha256": "daa751b6216a145ba39ff8584518760b3b14ee6f81a28cc32376ac990635e561"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/17_FINAL_ACCEPTANCE_REPORT-2.1.2-alpha.1.md",
+      "bytes": 2605,
+      "sha256": "5d8c71981d3223a1d609774766e493a54c9b69f72073a83809845e861401bc31"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/17_FINAL_ACCEPTANCE_REPORT.md",
+      "bytes": 2758,
+      "sha256": "201048881acd6c3e90bb6e77742993d3a5cc2f7792d0801e0595d347a32d3f22"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/18_RESEARCH_FREEZE_MANIFEST.md",
+      "bytes": 2205,
+      "sha256": "1c52f4bc060e61aadba811a28670f12d9b1834d261a5e02d6f2e71ef90272087"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/19_OUTSTANDING_ACADEMIC_APPROVALS.md",
+      "bytes": 2311,
+      "sha256": "858b84a3634985d4e9296bd0d8218cef877ab7c15888a5134fba73012e145664"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/20_RESEARCH_FREEZE_CORRECTION.md",
+      "bytes": 6598,
+      "sha256": "59470c7eeb75eacea30ac90bedd481cc9c3b7ffed7e1f4678d24b2898afb6522"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/21_VERIFICATION_AND_DSR_CORRECTION.md",
+      "bytes": 2343,
+      "sha256": "8961c9ceb9e4b382d6da82b80cdc384dda95f3988ad7b9a8229e1079a458cd45"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/FINAL_TECHNICAL_REPORT.md",
+      "bytes": 3933,
+      "sha256": "d3f4f4ff0ad0602aa5af398de379015945af6702e681c4af4e29a0f188a707ca"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/USER_WALKTHROUGH.md",
+      "bytes": 2141,
+      "sha256": "864e03c0cba6929b5ac0a6cd73f2b35b657a99ce509c21e9825aff1195b7b2b0"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/baseline-source-manifest.json",
+      "bytes": 67592,
+      "sha256": "ae64111e9970e6082f46b6adc76d05d352bc77e70e8c91265852c019c4ccc4bc"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/build-manifest-2.1.2-alpha.1.json",
+      "bytes": 30797,
+      "sha256": "dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/build-manifest.json",
+      "bytes": 30429,
+      "sha256": "80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/candidate-source-manifest-2.1.2-alpha.1.json",
+      "bytes": 70176,
+      "sha256": "d9bd8e0f5d0c0b28290a60d4326bae9d2ed70c4c2a415e0e2f6500e2281d7ac4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/candidate-source-manifest.json",
+      "bytes": 70468,
+      "sha256": "a4bcffcd5c5fed01ee9873a7d6b69d95acf89669fe6b2f87c656005a9e88b37f"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F01-compare.png",
+      "bytes": 152946,
+      "sha256": "53b3fd95f3e3f8f8e85e27b1c70c74dc78f48ca53f792ad00526b58e02a06049"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F01-current.html",
+      "bytes": 4042,
+      "sha256": "207c58497d3264bfd9812f4c888d2121a1cdfb193cd74e1bf2922fd06418c144"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F01-historical.html",
+      "bytes": 3803,
+      "sha256": "9a85bd2b5fadbbda733b9f3acbfbcf1eb89da63fab4420428a3d9167690a1df2"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F01-reassessment.html",
+      "bytes": 4149,
+      "sha256": "30538b21fa859117f39c935a1ee18f10543c87e112e5fcdd786eacd4786bc6b1"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F02-compare.png",
+      "bytes": 163253,
+      "sha256": "fef68db78194ef7ea33c682b6fb8e6d6274e7363dfa0a312322d87b65657b4bc"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F02-current.html",
+      "bytes": 4106,
+      "sha256": "d9458d3495f486e7ad6f6a391e821d5c7949fe720fb74bcd8a267f0333dbc2f5"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F02-historical.html",
+      "bytes": 3803,
+      "sha256": "a3a8509a7175cd267bb58e13d31b614351a2eafd342c7e594c1d90a0b234b435"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F02-reassessment.html",
+      "bytes": 4213,
+      "sha256": "546bf162090040ff2807688ef9069bf8933e581b49ac1d4d7238cc50d3f14058"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F03-compare.png",
+      "bytes": 152075,
+      "sha256": "05fd9b0f6c23cdf57524344ba52ca34effc281b3382e87be0907467544277f36"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F03-current.html",
+      "bytes": 4031,
+      "sha256": "2c88a85591a572add1ea8361326a3eb636548641d4aa8dc9b1218e0d54fe3fd8"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F03-historical.html",
+      "bytes": 3803,
+      "sha256": "c460ed986325f6f4c310be97d764cd2a2e165fe6fdd17eaec441565a433490e8"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/F03-reassessment.html",
+      "bytes": 4138,
+      "sha256": "9017391864003a4fa646c76bb391033db94f4d5c00e1a53b4cf2f1200b8afa2f"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/eatif-correction-browser.json",
+      "bytes": 28878,
+      "sha256": "0bf4911cf7d7f31a6f98ef7f2e1de842f102d0ebab2420c25aecddc43fa73b10"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/eatif-correction-fictional-workspace.json",
+      "bytes": 1225262,
+      "sha256": "a33d4e52f37ba41c0de9ca348a81217dfbcde0dbc2a06eed81641523b1072e41"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/correction-browser/prior-release-historical.html",
+      "bytes": 4382,
+      "sha256": "d315c0aed001f1aea145dcf49d66f0a2a1118d5972181b691cdccd34173950a4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/dataset-manifest-2.1.2-alpha.1.json",
+      "bytes": 3019,
+      "sha256": "1c3dd79f5cbcf54df60d2f7297998be5d43384b34e5a56330bc334aa9765c6c6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/detached-build-verification-2.1.2-alpha.1.json",
+      "bytes": 312,
+      "sha256": "17b0055aa611a2b47d942715f58f20ace75575c7c33181515501f36108a25c4b"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant-materials-manifest.json",
+      "bytes": 1952,
+      "sha256": "48902650a91dab109e0ea5503a68e98331a28e0ead1bfcde2640a017783cf1fd"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/00_EATIF_OVERVIEW.md",
+      "bytes": 1118,
+      "sha256": "17922380669f48f3cf0f02638a6a104698761ba618dc81c26fb6b9266f357760"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/01_CASE_A_HIGHER_SCREENING.md",
+      "bytes": 1461,
+      "sha256": "8ba6ea905dd6caebc938fff28d6b79f7fd0e36ee523e6dc9e8e5e824f09f7301"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/02_CASE_B_CONDITIONAL_SERVICE.md",
+      "bytes": 1371,
+      "sha256": "fa11aaeb450da71e5145df6d4fe9b71dc0bf7a733516750daf3883393d6bec5a"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/03_CASE_C_INITIAL_RECORDS.md",
+      "bytes": 882,
+      "sha256": "e2166dfe2d27d2455958a57b2246aa4ddae107bf014e73c7dffa9dacc8f011d7"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/04_CASE_C_UPDATE_CARD.md",
+      "bytes": 765,
+      "sha256": "6f1c0e659583cef7c1c52974d04fd3df0608884a5434a8fc3cd474dc3d5c1906"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/participant/05_TASK_INSTRUCTIONS.md",
+      "bytes": 1445,
+      "sha256": "046a8c38a484a594bd47cf51e7b2ca033f7a67bd5fe67bd6c19aa97ee60778a3"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/critical-errors.md",
+      "bytes": 852,
+      "sha256": "b4757870425cca4a85b241a6277cc62ae8131d6519081ee3b66ae20081320ca1"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/evaluation-version-record.json",
+      "bytes": 779,
+      "sha256": "2f6c26d434621fe80e0bc5eb28c5c3fa71ae2273ef447826ac884ead84255891"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/expected-results.md",
+      "bytes": 2159,
+      "sha256": "55d2a1bb1c6f617d3ece300ce80a197abe382ea41cfbacb3c152747490aa9dc7"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/observer-and-assistance.md",
+      "bytes": 1168,
+      "sha256": "4369d386f1c4c6b43fddb78ace96aabf990871d93431e58907839d80eaaef7c4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/professional-debrief.md",
+      "bytes": 857,
+      "sha256": "00218a36d010fe2ab93822eed8425992a31cb68ec04e7ec7016c5a2d5f0e9540"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/proposed-protocol-and-approval-register.md",
+      "bytes": 3275,
+      "sha256": "1e649c84ccf67e6e5e5d1b42d2745574c106bf5c100f1f59e8b7b5fcd69ad776"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/evaluation/researcher-only/ten-criterion-rubric.md",
+      "bytes": 1837,
+      "sha256": "88d95e4b53b9e4603847aae8f823ddbd208db1a7285560523774bbc4bfa0efca"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/independent-review.md",
+      "bytes": 7857,
+      "sha256": "a966d362edf74842c0e62abbcd315c7bc9cb2dca5176b1366800a362625ae4b8"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/instrument-manifest-2.1.2-alpha.1.json",
+      "bytes": 3596,
+      "sha256": "10f8684d63d90453248bbe1c5f2397fa0446eb329398fbc064fecf018623d089"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/expected-freeze-correction.json",
+      "bytes": 3271,
+      "sha256": "0e42bf446b8efc8d8b10793be0cba64dea7f3b9e54f08e2510248ab375445947"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/expected-oracle-results.json",
+      "bytes": 2307,
+      "sha256": "b1299eb2c39caf7b2cfe25b149dbe67c0a067ddf62ef4ee5175763bf5b405ad6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/fictional-case-c-revision.json",
+      "bytes": 299297,
+      "sha256": "ba782bb91ff23d6c8e1b3e2aa0b86ea88046568dbefb5a8323a2b8523a8f81a4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/fictional-rcea-cases.json",
+      "bytes": 74654,
+      "sha256": "fa28f21f61d39efb1e88ee3945a1cf6f558e2b0a8fefed257e7b987d7bcdfe68"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/legacy-a2-assessment-before-correction.json",
+      "bytes": 94230,
+      "sha256": "e5e01d16a31ca078f5ac3fd7014042a63e0bb4d061a73662b2905da44aa91689"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/observed-freeze-correction-baseline.json",
+      "bytes": 928,
+      "sha256": "4e2b4cb732e01d1b6dda3023d1f6553b05d4e2fca74742bd58de030dea340213"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/observed-freeze-correction-current.json",
+      "bytes": 4064,
+      "sha256": "538866ce479170dff217d1dccce967704fc63ec15e51b8dddf526ff80e8fc038"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/observed-freeze-correction-integration-first.json",
+      "bytes": 7323,
+      "sha256": "4ea2d7b0de74cbbc8d30f1161eff7fd6af51a483a4fa7cc1002b46a9b5bc2fb4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/observed-oracle-2.1.2-alpha.1.json",
+      "bytes": 7322,
+      "sha256": "af4cef0ad7d9a31beb5cb8d50776d9976af9ae10e9085d912bedc1e0b2fbd2d3"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/oracle/observed-oracle-results.json",
+      "bytes": 7322,
+      "sha256": "2787cb3ee28d3ee38f69c6c0d3fa624f3a9c3959b302714dd1c352f1056966fd"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/policy-manifest-2.1.2-alpha.1.json",
+      "bytes": 1020,
+      "sha256": "0570e139044b50f6222eb288a8ddf0abc9b8f314b1b33cd1f3e3df9518d19645"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/policy-profiles.json",
+      "bytes": 2100,
+      "sha256": "0e1da593cacc608c335ec2eeb79e624f3dadb5b912090bb527623670240c1be5"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/project_status-2.1.2-alpha.1.json",
+      "bytes": 7128,
+      "sha256": "9648bfd495ccd625670be03f870d725e1502b6a6ecb0d6e67a91e4863cee0458"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/project_status.json",
+      "bytes": 4728,
+      "sha256": "7779ca902e0a0aeacc9f34459ad8ca99c2b6f58f475e3946125134d80349093c"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/research-input-manifest.json",
+      "bytes": 14069,
+      "sha256": "ea75b7b54ffe38a313562dea9971760f6e070e19b101e96982d97d0b77d50143"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/README.md",
+      "bytes": 2006,
+      "sha256": "ef3ebd45c25932e0a3bbd8ed815ea9355250ff2af0452cd99002d93af8150797"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/eatif-workspace.schema.json",
+      "bytes": 10767,
+      "sha256": "e694202f8c53d829030abe8000a06839dfe7d0fb8b476a68bc1aa0844cf135f6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/legacy-assessment-workspace.schema.json",
+      "bytes": 66304,
+      "sha256": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/rcea-project.schema.json",
+      "bytes": 71965,
+      "sha256": "c9a1b1b0dbe75634f5e5600acb85ef9a31823f393796d33f7f7a94fd9f5c274f"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/runtime-validation.json",
+      "bytes": 1159,
+      "sha256": "6c2c83f1745f4f4c93a029cbb57014d7ffac9389e8e7c40e77beee70a3e28e52"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/validation.json",
+      "bytes": 1536,
+      "sha256": "dbacbd479ac5ea314527275fe452dec1a42b52371c99f83d8f5be58249894d40"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/schema/verify_examples.py",
+      "bytes": 3498,
+      "sha256": "d76264b11319705c4611a6e20e95aa9dc4937f8839fc52ed4a7bc9b252c02294"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/before-after.json",
+      "bytes": 1978,
+      "sha256": "5e0c4b905b65702f28c5c253c3e9b4ebf7d1775314fce8184aa97f7c136f304e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/eatif-policy-unit.log",
+      "bytes": 2193,
+      "sha256": "3749ae204dff11730882e0b854ea87922496ed6007064d6bc8f8f84233a276c2"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/flood-discovery.log",
+      "bytes": 483,
+      "sha256": "0874305a598de374343dfd8f5e17196f2ac58afb7151c2fc7c911eb318828e72"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/recorded-results.json",
+      "bytes": 5141,
+      "sha256": "7617160f1e2f2d67ceb9dbc4a2204681ece7ac4f7a025d58d0588623cabc9214"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_analyst_assessment_v1.log",
+      "bytes": 973,
+      "sha256": "00a655957979633625255d31fae5e98712271f09404f3709dcdb5285f48a4912"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_decision_sandbox_v1.log",
+      "bytes": 1600,
+      "sha256": "705cb4ed9232084523e2064d5b2d29bf6fa1d871445e86f14e0747d3875cc473"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_due_diligence_register_v1.log",
+      "bytes": 1063,
+      "sha256": "4b5b1e5babfde196468fbd0ad8b8d455f7d3a7331e56e752137c16adeaa56cde"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_management_report_v1.log",
+      "bytes": 977,
+      "sha256": "264db8f62d6786c9ae4007ca86d742f9de78446d1bdbf2445d9c47d53fcd59b9"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_site_evidence_v3.log",
+      "bytes": 1547,
+      "sha256": "28c8f6652615ca03e55fffe10cf2b68f579043492ca16601ce2818071af4013d"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/historical-finder/tests_site_evidence_v4.log",
+      "bytes": 1544,
+      "sha256": "d3bf041d84560c1d3c9883008a6a3aa574629b373deb024280655e2d2d999a33"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/native-screening.json",
+      "bytes": 6589,
+      "sha256": "053aaf74fc33e1c5606e5fa86edfe46ba37e6a624d3ab2cb9d9df659c01080fd"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/native-screening.log",
+      "bytes": 46,
+      "sha256": "4198c26dc5d1916d49670d94742602aa1a8dd39a17228af8055bdbb89cf68c49"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/original-study-freeze.json",
+      "bytes": 172,
+      "sha256": "c4b1d4fd91f59b040fb725309bb7cfdfe6e699e0183ccc8077ba6231a7fac3b9"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/preservation-and-science-2.1.2-alpha.1.json",
+      "bytes": 3277,
+      "sha256": "9166f5b8f3bf5afc26284d88707d4ac5742b452883022b7d422d11583e36de46"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/report-contracts.log",
+      "bytes": 349,
+      "sha256": "977390f473426799c10194766c870c2fc1c676e2eb3281789e47e0a1ce778e22"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/resource-contracts.log",
+      "bytes": 607,
+      "sha256": "ecebc5bb032036af70e51067e1432721524ce829274e5f0207e09eba88d79230"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity-unit.log",
+      "bytes": 102,
+      "sha256": "feabb4add9e2ca3374e538560634d1ec97dc4f4ce89aab12f3d726e36ea9b2f6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity.log",
+      "bytes": 166,
+      "sha256": "f8a51391019cb1f983122bd071e22d472ee2eef718f48a92cde3e193ccbb0d6e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity/missing_criterion_bounds.csv",
+      "bytes": 252937,
+      "sha256": "ed5970b162eae693d829567810d9f5f48d270d428347de312cf2c4b9ddbf4adf"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity/scenario_rankings.csv",
+      "bytes": 1024314,
+      "sha256": "a6b2aecb3f791f6c25c2c4539f38b780b8ad3250e65013c947deeea0a63fa9e7"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity/summary.json",
+      "bytes": 8639,
+      "sha256": "3815477d4236e3a39eb1aa91bf108b9ce905b3e8d151d5d89e6509528bb9d7cc"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/sensitivity/top5_overlap.png",
+      "bytes": 76641,
+      "sha256": "28ade49b3caad05ec08964f6d567256bc3f01456bcc60728238d3936ff814d3f"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/transmission.json",
+      "bytes": 1599,
+      "sha256": "799b672bf59f480d668abff503e55e268231304671d6614adb134a4e7a93aa2c"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/science-regression/transmission.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/specification-issue-register.json",
+      "bytes": 3945,
+      "sha256": "7838aadb6406bcdce8541ca7cc17d7594ad89c3766ab29b4fe4e5d4e90c6ac47"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/specification-source-inventory.json",
+      "bytes": 2288,
+      "sha256": "3448683d26dbaf99246644382d8f7deb412f91cf1de1bc7e8ac67b6341c548c2"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-eatif-final.log",
+      "bytes": 2420,
+      "sha256": "d4070b238abfd2a3ebbc09eec612bed01fa1bca6d83ca5ec412f5b8bee929579"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-eatif-first.log",
+      "bytes": 2420,
+      "sha256": "c42cf05891e8a0a9668cabdf177c4c80a6ad71bf24fee62b0d90f15c8f5758d4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-existing-eatif-2.1.2-alpha.1.json",
+      "bytes": 2012,
+      "sha256": "a2fb0b2e356894476f6e790666038fa2cbf2668544c0756bb957ec82d2a0913b"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-existing-eatif-2.1.2-alpha.1.log",
+      "bytes": 2420,
+      "sha256": "b6029f90427ce9c5fb7f2acc70a00b6a802af1c6b170c0b7ab4940f5a6039dc8"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-existing-framework-2.1.2-alpha.1.json",
+      "bytes": 2134,
+      "sha256": "2decca5fedf6d7ea92f037ca87acf9d275c0b69a948ba2b46bb03f6e16861218"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-existing-framework-2.1.2-alpha.1.log",
+      "bytes": 836,
+      "sha256": "a07fe70aaca08c77ad12c87923e1643eb0408a5d602151b5c635992d700bc5ef"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-legacy-framework-final.log",
+      "bytes": 836,
+      "sha256": "a07fe70aaca08c77ad12c87923e1643eb0408a5d602151b5c635992d700bc5ef"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-recovery-2.1.2-alpha.1.json",
+      "bytes": 2846,
+      "sha256": "8f0a26cdaaada643c982423540f24082a443d2c7e07998fff7f8ed0097575770"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-recovery-2.1.2-alpha.1.log",
+      "bytes": 3203,
+      "sha256": "656215e583117ca699627a0889bc977692b1c89dee6ff567ec0652490e228561"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-recovery-final.log",
+      "bytes": 3203,
+      "sha256": "eab64e4bc46ad60a525a26b2830b99487b26554528633cdedb04cd4a14e5376e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-regression-2.1.2-alpha.1.json",
+      "bytes": 26150,
+      "sha256": "9e3bae045811d490d6d79600f2a9fdeae1a3b851fefc49edecf68b7343270cdf"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-regression-2.1.2-alpha.1.log",
+      "bytes": 6006,
+      "sha256": "6ac641e044cf6fb3e26960e5915acce3747d856dd73a49d94e3b217229cb2978"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-regression-final.log",
+      "bytes": 6006,
+      "sha256": "6ac641e044cf6fb3e26960e5915acce3747d856dd73a49d94e3b217229cb2978"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-worksheet-2.1.2-alpha.1.json",
+      "bytes": 1690,
+      "sha256": "c07ab16e72360f26858d6d6559be17c62ca05c6d4ba4d0c22e4780f062850304"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser-worksheet-2.1.2-alpha.1.log",
+      "bytes": 63,
+      "sha256": "28b0cf6895c88a09fef0db108d1ce50f554c0ed83d7d78f53cfb2fa759a446be"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/desktop-conditional-action.png",
+      "bytes": 156687,
+      "sha256": "4dde5f6213f42a0e52253275aa30a0e81949ea5ef5d40188c50c90f083ed2b61"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/eatif-browser.json",
+      "bytes": 2012,
+      "sha256": "6d208517088012aebf98923bcadb5e43bd37cd35ab5537dfc9fbd1ad1e341ef6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/fictional-current-assessment.html",
+      "bytes": 4282,
+      "sha256": "8266f6b32d4ab1206f708badbe0f08791c56f30f427c523676c0c0248483f22c"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/fictional-eatif-workspace.json",
+      "bytes": 219943,
+      "sha256": "be9eaf86596fc0e276394dff09d3d4692b6e6749fe8eff6e2b7a3660ceff7fb4"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/fictional-historical-assessment.html",
+      "bytes": 4382,
+      "sha256": "e21e70a81e658d5631c424cb4605d99c276300b46ab368c04a3e776fa6b9af5d"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/browser/mobile-conditional-action.png",
+      "bytes": 61100,
+      "sha256": "89ea29f03b63cb336b6e05f8783f3745f8450f5cd8e78680fd3f8cc22b53203e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/build-final.log",
+      "bytes": 153,
+      "sha256": "f060ad8a695c16350b93dd2f5bf348a880cc3d9750ac1566c694e8b34100a7ee"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/build-first.log",
+      "bytes": 153,
+      "sha256": "f060ad8a695c16350b93dd2f5bf348a880cc3d9750ac1566c694e8b34100a7ee"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/build-second.log",
+      "bytes": 153,
+      "sha256": "f060ad8a695c16350b93dd2f5bf348a880cc3d9750ac1566c694e8b34100a7ee"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/detached-build.json",
+      "bytes": 398,
+      "sha256": "83b4fd940e28b33bd32ce5dbdd2330e68d22551041a8ec04cbdccfe3fc2dfea7"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/eatif-current-applicability-baseline.log",
+      "bytes": 12788,
+      "sha256": "b86e1c1d7df658199756ec47652d6471e25890481db9364d5cd7308a33cd7775"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/eatif-current-applicability-current.log",
+      "bytes": 2779,
+      "sha256": "1544fb2a68a07563f079db0a5245f2b5b40da860ed92206da5a17b347bbb71f6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/oracle-final.log",
+      "bytes": 54,
+      "sha256": "70b2d6f49116fde779d97c815b691219354da62e850d5c87cdc48a00ffd0b0ff"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/oracle-first.log",
+      "bytes": 938,
+      "sha256": "5a7b9622d39184b20c7438d31a524f482939950f99752488b070ab66de2f8bfa"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/preserved-browser-recovery.json",
+      "bytes": 2846,
+      "sha256": "30452617d21116b74cbaf197f3f75f03374848f1a5e1061c7ce6dd798c6acf15"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/preserved-browser-regression.json",
+      "bytes": 25979,
+      "sha256": "2fe446245a27e310c7ba788412b599acd4028ad2e3bd8a57e170c57ebb56794a"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/preserved-framework-browser.json",
+      "bytes": 2134,
+      "sha256": "a45e6e0686a4a4a3f1dad0cfb756be3c37d90cf321f3f2d73d1838482f8d92e3"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/publication-2.1.2-alpha.1.log",
+      "bytes": 384,
+      "sha256": "84baf2ed654ad3b09d94447b6e4e98ba8f979eba2a45288eeaad04635fe89942"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/publication-final.log",
+      "bytes": 384,
+      "sha256": "94b54d631f2364f6da2eee3eee6750450242a61d8379d5aa6750a0e911d06d0e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/schema-2.1.2-alpha.1.json",
+      "bytes": 1536,
+      "sha256": "c5aa4b3fefeb31103a85df13a4dfc5a067f937667269c82a77073bf46ca5be47"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/test-result-register.json",
+      "bytes": 3333,
+      "sha256": "c9d02d6292b029e48a83500bfe454d4b4f2680d21206662c29d32a8b69793380"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/unit-2.1.2-alpha.1.log",
+      "bytes": 10484,
+      "sha256": "891c645b56bb6d08728a3de77105824162ce1e0dc708ebe05de569c868041b52"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/unit-final.log",
+      "bytes": 7791,
+      "sha256": "520a17cbfa10ddacedcdc7ea02407bd4a19cf39a93cd75c1fdf3e20b12058f13"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/unit-first.log",
+      "bytes": 7395,
+      "sha256": "4cd0ab6b3663102f2c19aae501176dbc3caf4417a03d44c56326c9f60fd2265d"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/test-evidence/verification-summary-2.1.2-alpha.1.md",
+      "bytes": 734,
+      "sha256": "4a084ef61df2d80580701a974da7cdc864de5a18a7ffdccba0c2d5eb89b5f8f6"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/traceability-index.json",
+      "bytes": 10698,
+      "sha256": "51da1e7e098a86df123bd967719d345d4222ec8434fd4c5da833e2802d1fe8a7"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/blank-rcea-worksheet.json",
+      "bytes": 3066,
+      "sha256": "886146cf6a12bfd4260552f532a1b058ff7e12e294f5e0845581aa2374fa019e"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/rcea-worksheet.html",
+      "bytes": 17555,
+      "sha256": "2b59e9943b1bca87db5dbaf44a4f6380f9ef0958d05f2c3aafb5853075e63ce2"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/worksheet-browser-checks.json",
+      "bytes": 1690,
+      "sha256": "b404896910ceb7b1bca4910f7761bc46a986797d336ad8ed7ee58aedf45bf088"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/worksheet-desktop.png",
+      "bytes": 85180,
+      "sha256": "49e220987fc1774ccf8fdd76ea816ddb084796999696eee95311b025edeae2b0"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/worksheet-mobile.png",
+      "bytes": 58458,
+      "sha256": "a16616e3ec3d44514e1cb331b7d9309c1c11d7d87f8bf8c408abb680c27f3186"
+    },
+    {
+      "path": "EATIF_FRAMEWORK_ALIGNMENT_RELEASE/worksheet/worksheet.schema.json",
+      "bytes": 23002,
+      "sha256": "21586a4ced254836f9eee733d2d5aebe737fe08c1e180ec022510a69ca20d138"
+    },
+    {
+      "path": "methods/config/eatif-illustrative-profiles.v1.json",
+      "bytes": 2100,
+      "sha256": "4321e4429973f99fa696cd81b248eec32efc1999789f15e623bbbf7109887185"
+    },
+    {
+      "path": "methods/config/screening-sensitivity.v1.json",
+      "bytes": 1069,
+      "sha256": "b36c2972aec0f10b46d803b6fe9dce2f10b07f73fb9e1da736b305773c4f940a"
+    },
+    {
+      "path": "methods/engineering_reconstruction_release/science/verify_transmission_context.py",
+      "bytes": 11773,
+      "sha256": "e854d4c3bc60c1898c9e849fe2a75e41026159a30165f30f43c4f4605e799590"
+    },
+    {
+      "path": "methods/src/product/eatif-domain.js",
+      "bytes": 32085,
+      "sha256": "ef4305f296ed70a3c843570d90f29c1a30522c325f0ab051654f018c99a96fec"
+    },
+    {
+      "path": "methods/src/product/eatif-policy-v1.js",
+      "bytes": 31365,
+      "sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700"
+    },
+    {
+      "path": "methods/src/product/eatif-policy.js",
+      "bytes": 13609,
+      "sha256": "4289b1eb1e994ff5b8edc3b57a8f0b4eb183f1822c1ac13d52f3053dc9ec2837"
+    },
+    {
+      "path": "methods/src/product/eatif-report.js",
+      "bytes": 10113,
+      "sha256": "5a46450fca99e4d2b0046463fe67cd032c2d6795b6ff4ad21600ae6a833a74d8"
+    },
+    {
+      "path": "methods/tests/eatif-browser.mjs",
+      "bytes": 10078,
+      "sha256": "d74dba9e93ce47d42b89c63bebdf4a5f4cde9ce4182173bb00147c26e6c26e47"
+    },
+    {
+      "path": "methods/tests/eatif-correction-browser.mjs",
+      "bytes": 16774,
+      "sha256": "0eaf8b0103fd7e798ec368f17b2d2e537a5156b972ffd8f207ecd760b39500f7"
+    },
+    {
+      "path": "methods/tests/eatif-current-applicability.test.cjs",
+      "bytes": 19317,
+      "sha256": "653b2a4393a26bce40e1a6cb4b0e80e159bd4719936990f5a03bfa3d1d88de3f"
+    },
+    {
+      "path": "methods/tests/eatif-fictional-fixture.cjs",
+      "bytes": 12155,
+      "sha256": "4cfbcd4040a958fb179cdea8e71672701d466f027e49a22f0a977a92ed6e7376"
+    },
+    {
+      "path": "methods/tests/eatif-reference-oracle.cjs",
+      "bytes": 13175,
+      "sha256": "da8de168056498c1b63bb7cfb555703ae9fbc1f833bd149e480483387d262615"
+    },
+    {
+      "path": "methods/tests/eatif-workspace.test.cjs",
+      "bytes": 4566,
+      "sha256": "100510b450aed1daf9f773664aa5f94627eb329ace9296d73c61f2b97568fdef"
+    },
+    {
+      "path": "methods/tests/helpers/chrome.mjs",
+      "bytes": 8314,
+      "sha256": "d2daa55a392acfc399dc3bcc141cd3c866f714d48173a22d4a7c3e4a82647b9f"
+    },
+    {
+      "path": "methods/tests/worksheet-browser.mjs",
+      "bytes": 7478,
+      "sha256": "5e6bef1bc0055b1af10a50a01677156e1df9aaaeabbfc1431319c43d461562d6"
+    },
+    {
+      "path": "methods/tools/analyze_screening.py",
+      "bytes": 9426,
+      "sha256": "82b5ca11665da074370d8a800bc83c63eaa4e975fdde63a0e14962e4b5e4d6c6"
+    },
+    {
+      "path": "methods/tools/package_eatif_correction.py",
+      "bytes": 13169,
+      "sha256": "def3a7482a1a3367a6f49d67d18a5405577cffa72d5364f344051f3ce48d6f0b"
+    },
+    {
+      "path": "methods/tools/verify_screening.py",
+      "bytes": 25223,
+      "sha256": "3e31822ebc72ea2331a47c891f38e5823c66ff61dba115f5537a07493124d853"
+    }
+  ]
+}

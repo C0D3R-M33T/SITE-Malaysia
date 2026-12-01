@@ -1,0 +1,58 @@
+PASS Blank draft contains no automatically selected judgement or rationale
+PASS Independent draft creations have distinct stable identities
+PASS Draft editing returns a new record with the same ID
+PASS Advance is allowed while utility engineering evidence remains unresolved
+PASS Every disposition is manually entered without desirability ordering
+PASS Finalisation needs analyst rationale limitations next action and conditions
+PASS Finalisation captures an independent as-assessed snapshot
+PASS Finalised assessments cannot be silently edited or finalised twice
+PASS Reassessment creates a new draft ID and revision with a reason
+PASS Committing a revision preserves original snapshot and links both records
+PASS Superseded history cannot start an unfinalisable second revision branch
+PASS Final history cannot be overwritten through draft replacement or recommit
+PASS Colliding identity cannot replace a different project's draft during commit
+PASS Archive restore and withdrawal retain semantic history
+PASS Lifecycle reasons are retained and withdrawal restoration is explicit
+PASS A-only scope is distinct from project and explicit A/B comparison
+PASS Geographic scopes cannot be created without actual selected alternatives
+PASS Wrong project or register ownership cannot finalise a judgement
+PASS Wrong-project evidence cannot be used for finalisation or reassessment
+PASS Unknown tasks wrong-task references and wrong-scope rows are rejected
+PASS Exact canonical requirement and flood product keys are validated
+PASS Closed due diligence is retained without engineering-satisfaction conversion
+PASS Freshly finalised assessment has no reassessment requirement
+PASS 80 to 150 MW change flags reassessment without rewriting old reasoning
+PASS Selected-cell changes preserve original cells and scope
+PASS Unrelated B selection and display-name changes do not stale A assessment
+PASS Task owner priority and followup changes are cosmetic to assessment
+PASS Response and evidence-review changes trigger explicit reassessment
+PASS Material reference changes are detected while old references stay frozen
+PASS Manual task review flag archive and removal each require reassessment
+PASS Raw source changes below displayed rounding and source hash changes are detected
+PASS Full assessment workspace round trip retains final snapshots and linked IDs
+PASS Legacy project and Phase1 workspaces remain usable with initially empty histories
+PASS Duplicate IDs unknown fields invalid cells and bad ownership are rejected
+PASS Malformed duplicate-key prototype nonfinite and deeply nested JSON are rejected
+PASS Invalid dates and overlong draft fields are rejected independently of final snapshots
+PASS Unsafe reference text and final-snapshot rationale mismatch are rejected
+PASS Malformed embedded source task and scope containers reject safely without type crashes
+PASS Import copy remaps projects tasks references and assessment revision graph coherently
+PASS Actual Phase1 importer mappings propagate through historical task and reference links
+PASS Removed task historical snapshots survive import without live substitution
+PASS Fresh copied history remains fresh after remapping and retains original geography
+PASS Raw JSON import has a bounded byte limit before state application
+PASS Assessment history cap rejects new records without losing old drafts
+PASS Snapshot flood support exposure and approximate facility context stay unchanged
+PASS Self-declared observation cannot become independently authenticated evidence
+PASS Python-created final snapshots parse and remain fresh in JavaScript
+PASS JavaScript-created snapshots validate and remain fresh in Python
+{"tests":48,"passed":48,"failed":0}
+✔ tests_analyst_assessment_v1/test_interface.js (5340.481125ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5347.527875

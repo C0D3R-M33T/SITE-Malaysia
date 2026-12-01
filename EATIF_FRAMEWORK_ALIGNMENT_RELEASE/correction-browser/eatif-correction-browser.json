@@ -1,0 +1,884 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "startedAt": "2026-11-25T20:27:10.836Z",
+  "buildManifestSha256": "dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a",
+  "sourceFixtureSha256": "fa28f21f61d39efb1e88ee3945a1cf6f558e2b0a8fefed257e7b987d7bcdfe68",
+  "legacyWorkspaceSha256": "be9eaf86596fc0e276394dff09d3d4692b6e6749fe8eff6e2b7a3660ceff7fb4",
+  "checks": [
+    {
+      "name": "Corrective application opens an empty workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 pinned r1 starts with the expected favourable current result",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 initial finalisation captures favourable readiness without authorisation",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 editor created the exact successor identity",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 Compare shows the non-favourable current assessment",
+      "status": "PASS",
+      "observedLabel": "NOT ASSESSABLE"
+    },
+    {
+      "name": "F01 keeps the original pinned revision and affected obligation visible in Compare",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 current report carries the same blocker without rewriting the pinned action",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 historical report is byte-identical after the live revision",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 post-revision finalisation captures the blocker with the original predecessor",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 new historical report reconstructs the blocked result",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 pinned r1 starts with the expected favourable current result",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 initial finalisation captures favourable readiness without authorisation",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 editor created the exact successor identity",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 Compare shows the non-favourable current assessment",
+      "status": "PASS",
+      "observedLabel": "EVIDENCE NOT SUFFICIENT"
+    },
+    {
+      "name": "F02 keeps the original pinned revision and affected obligation visible in Compare",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 current report carries the same blocker without rewriting the pinned action",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 historical report is byte-identical after the live revision",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 post-revision finalisation captures the blocker with the original predecessor",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 new historical report reconstructs the blocked result",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 pinned r1 starts with the expected favourable current result",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 initial finalisation captures favourable readiness without authorisation",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 editor created the exact successor identity",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 Compare shows the non-favourable current assessment",
+      "status": "PASS",
+      "observedLabel": "OUTSIDE SCOPE / REFER"
+    },
+    {
+      "name": "F03 keeps the original pinned revision and affected obligation visible in Compare",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 current report carries the same blocker without rewriting the pinned action",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 historical report is byte-identical after the live revision",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 post-revision finalisation captures the blocker with the original predecessor",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 new historical report reconstructs the blocked result",
+      "status": "PASS"
+    },
+    {
+      "name": "Prior 2.1.1 workspace imports with its original captured result",
+      "status": "PASS",
+      "archivedResult": "evidence_not_sufficient"
+    },
+    {
+      "name": "Prior 2.1.1 historical report renders with its captured software and result",
+      "status": "PASS"
+    },
+    {
+      "name": "Workspace exports all revised projects and the earlier 2.1.1 project",
+      "status": "PASS"
+    },
+    {
+      "name": "F01 exported workspace retains both assessment snapshots and successor revision",
+      "status": "PASS"
+    },
+    {
+      "name": "F02 exported workspace retains both assessment snapshots and successor revision",
+      "status": "PASS"
+    },
+    {
+      "name": "F03 exported workspace retains both assessment snapshots and successor revision",
+      "status": "PASS"
+    },
+    {
+      "name": "Opt-in backup recovers the combined projects",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import preview includes RCEA graphs",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F01 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F01 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F02 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F02 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F03 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup F03 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F01 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F01 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F02 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F02 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F03 preserves both historical results under the remapped project",
+      "status": "PASS"
+    },
+    {
+      "name": "Combined import F03 rerenders the current blocker after recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Loopback workflow executed without external traffic or browser errors",
+      "status": "PASS"
+    }
+  ],
+  "cases": {
+    "F01": {
+      "projectId": "6b352dfa-9925-4f42-9e91-23211bf958d1",
+      "historicalId": "ef1f0013-8b11-4fbd-820e-dfdc2f413ec6",
+      "reassessmentId": "31c1390b-d97c-4057-b57c-6729c516ad5a",
+      "historicalResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "evidential_basis_supported_for_review",
+        "label": "EVIDENTIAL BASIS SUPPORTED FOR REVIEW",
+        "blockers": [],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "supported",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "supported",
+                "label": "SUPPORTED",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "supported"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": false,
+          "outsideScope": false,
+          "authorityState": "recorded",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": []
+      },
+      "reassessmentResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "not_assessable",
+        "label": "NOT ASSESSABLE",
+        "blockers": [
+          {
+            "code": "authority_withdrawn",
+            "message": "The current authority revision withdraws the recorded delegation."
+          }
+        ],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "supported",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "supported",
+                "label": "SUPPORTED",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "supported"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": true,
+          "outsideScope": false,
+          "authorityState": "missing",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": [
+          {
+            "level": "invalid",
+            "code": "authority_withdrawn",
+            "message": "The current authority revision withdraws the recorded delegation.",
+            "pinnedRef": {
+              "id": "sponsor",
+              "revisionId": "r1"
+            },
+            "currentRef": {
+              "id": "sponsor",
+              "revisionId": "r2"
+            },
+            "obligationRefs": [
+              {
+                "id": "A-2-O1",
+                "revisionId": "r1"
+              }
+            ],
+            "changeReason": "F01 fictional governance update withdraws decision authority."
+          }
+        ]
+      },
+      "historicalHtmlSha256": "9a85bd2b5fadbbda733b9f3acbfbcf1eb89da63fab4420428a3d9167690a1df2",
+      "currentHtmlSha256": "207c58497d3264bfd9812f4c888d2121a1cdfb193cd74e1bf2922fd06418c144"
+    },
+    "F02": {
+      "projectId": "b71b6007-944b-4596-88fd-baf161276d4d",
+      "historicalId": "371bc645-bf08-4769-a2de-ed05c44e530f",
+      "reassessmentId": "f158b970-8fcc-4f75-b7a3-c621b24a1193",
+      "historicalResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "evidential_basis_supported_for_review",
+        "label": "EVIDENTIAL BASIS SUPPORTED FOR REVIEW",
+        "blockers": [],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "supported",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "supported",
+                "label": "SUPPORTED",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "supported"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": false,
+          "outsideScope": false,
+          "authorityState": "recorded",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": []
+      },
+      "reassessmentResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "evidence_not_sufficient",
+        "label": "EVIDENCE NOT SUFFICIENT",
+        "blockers": [
+          {
+            "code": "claim_superseded",
+            "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence."
+          }
+        ],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "stale",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "stale",
+                "label": "STALE",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [
+                  {
+                    "code": "change_impact",
+                    "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence."
+                  }
+                ],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "stale"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": false,
+          "outsideScope": false,
+          "authorityState": "recorded",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [
+            {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            }
+          ],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": [
+          {
+            "level": "evidence",
+            "code": "claim_superseded",
+            "message": "The pinned claim was superseded. Reassess the affected obligation against the revised proposition and its own evidence.",
+            "pinnedRef": {
+              "id": "A-plan",
+              "revisionId": "r1"
+            },
+            "currentRef": {
+              "id": "A-plan",
+              "revisionId": "r2"
+            },
+            "obligationRefs": [
+              {
+                "id": "A-2-O1",
+                "revisionId": "r1"
+              }
+            ],
+            "changeReason": "F02 fictional investigation plan is revised without qualifying evidence."
+          }
+        ]
+      },
+      "historicalHtmlSha256": "a3a8509a7175cd267bb58e13d31b614351a2eafd342c7e594c1d90a0b234b435",
+      "currentHtmlSha256": "d9458d3495f486e7ad6f6a391e821d5c7949fe720fb74bcd8a267f0333dbc2f5"
+    },
+    "F03": {
+      "projectId": "479db6af-8338-476e-b598-49a79e42cb4c",
+      "historicalId": "9c6190fa-9102-4e9d-a979-2a3bc51ce8c0",
+      "reassessmentId": "09df0ed5-1d5a-41ac-b22f-232438687d8c",
+      "historicalResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "evidential_basis_supported_for_review",
+        "label": "EVIDENTIAL BASIS SUPPORTED FOR REVIEW",
+        "blockers": [],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "supported",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "supported",
+                "label": "SUPPORTED",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "supported"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": false,
+          "outsideScope": false,
+          "authorityState": "recorded",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": []
+      },
+      "reassessmentResult": {
+        "schemaVersion": "site.eatif.assessment-result.v1",
+        "policyVersion": "site.eatif.policy.provisional.v2",
+        "actionRef": {
+          "id": "A-2",
+          "revisionId": "r1"
+        },
+        "policyRef": {
+          "id": "policy-A2",
+          "revisionId": "r1"
+        },
+        "profileId": "A2",
+        "assessmentDate": "2026-11-26",
+        "status": "outside_scope_refer",
+        "label": "OUTSIDE SCOPE / REFER",
+        "blockers": [
+          {
+            "code": "policy_outside_scope",
+            "message": "The current policy excludes this action from scope."
+          }
+        ],
+        "obligations": [
+          {
+            "obligationRef": {
+              "id": "A-2-O1",
+              "revisionId": "r1"
+            },
+            "requirementRef": {
+              "id": "gathering",
+              "revisionId": "r1"
+            },
+            "rationale": "Prepare and review the case-specific material evidence for this action",
+            "status": "supported",
+            "criticality": "mandatory",
+            "aggregation": "all",
+            "nonWaivable": false,
+            "applicable": true,
+            "invalid": false,
+            "findings": [],
+            "conditions": [],
+            "claims": [
+              {
+                "claimRef": {
+                  "id": "A-plan",
+                  "revisionId": "r1"
+                },
+                "status": "supported",
+                "label": "SUPPORTED",
+                "invalid": false,
+                "conditions": [],
+                "arguments": [
+                  {
+                    "linkRef": {
+                      "id": "A-plan-argument-A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "evidenceRef": {
+                      "id": "A-PLAN",
+                      "revisionId": "r1"
+                    },
+                    "relationship": "supports",
+                    "material": true,
+                    "scopeCompatibility": "pass",
+                    "eligible": true,
+                    "stale": false,
+                    "contextual": false,
+                    "invalid": false,
+                    "issues": [],
+                    "reviewerAssertion": true,
+                    "independentlyAuthenticated": false,
+                    "supersession": null,
+                    "conditions": []
+                  }
+                ],
+                "findings": [],
+                "obligationScope": {
+                  "spatial": true,
+                  "temporal": true
+                }
+              }
+            ],
+            "beforeDependencies": "supported"
+          }
+        ],
+        "statusVector": {
+          "invalidContext": false,
+          "outsideScope": true,
+          "authorityState": "recorded",
+          "contradictedMandatory": [],
+          "unresolvedMandatory": [],
+          "unresolvedConditional": [],
+          "conditionalEligible": false
+        },
+        "conditions": [],
+        "humanDecisionRequired": true,
+        "authorisedDecision": null,
+        "applicability": [
+          {
+            "level": "refer",
+            "code": "policy_outside_scope",
+            "message": "The current policy excludes this action from scope.",
+            "pinnedRef": {
+              "id": "policy-A2",
+              "revisionId": "r1"
+            },
+            "currentRef": {
+              "id": "policy-A2",
+              "revisionId": "r2"
+            },
+            "obligationRefs": [
+              {
+                "id": "A-2-O1",
+                "revisionId": "r1"
+              }
+            ],
+            "changeReason": "F03 fictional policy excludes this action from scope."
+          }
+        ]
+      },
+      "historicalHtmlSha256": "c460ed986325f6f4c310be97d764cd2a2e165fe6fdd17eaec441565a433490e8",
+      "currentHtmlSha256": "2c88a85591a572add1ea8361326a3eb636548641d4aa8dc9b1218e0d54fe3fd8"
+    }
+  },
+  "softwareVersion": "2.1.2-alpha.1",
+  "externalRequests": 0,
+  "runtimeErrors": 0,
+  "consoleErrors": 0,
+  "passed": true,
+  "completedAt": "2026-11-25T20:27:23.651Z"
+}

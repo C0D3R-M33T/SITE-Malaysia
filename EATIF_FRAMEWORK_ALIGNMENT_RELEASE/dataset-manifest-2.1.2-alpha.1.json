@@ -1,0 +1,84 @@
+{
+  "schema_version": "site.eatif.freeze-dataset-manifest.v1",
+  "version": "2.1.2-alpha.1",
+  "baseline_source_manifest_sha256": "a4bcffcd5c5fed01ee9873a7d6b69d95acf89669fe6b2f87c656005a9e88b37f",
+  "runtime_identity": {
+    "dataset": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+    "model": "1.1",
+    "software": "2.1.2-alpha.1",
+    "specification": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "transmission": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+  },
+  "files": [
+    {
+      "path": "config/screening-sensitivity.v1.json",
+      "bytes": 1069,
+      "sha256": "b36c2972aec0f10b46d803b6fe9dce2f10b07f73fb9e1da736b305773c4f940a"
+    },
+    {
+      "path": "data/public/assessment-record-schema.json",
+      "bytes": 40403,
+      "sha256": "473f73f7226c1cb15669055a44f8dd7cfa52e800c369fad9359f4b71848d1e44"
+    },
+    {
+      "path": "data/public/assessment-workspace-schema.json",
+      "bytes": 66304,
+      "sha256": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355"
+    },
+    {
+      "path": "data/public/due-diligence-domain-mapping.json",
+      "bytes": 1742,
+      "sha256": "1b594956d5f4ddddeb8b0eb0d597bc31ffc53cf800da2c890b2e926d0aff45f8"
+    },
+    {
+      "path": "data/public/due-diligence-task-schema.json",
+      "bytes": 19116,
+      "sha256": "38143ef3b60b4d8439e88e9d92bc6bd2fc1f3bb4ba82b10ecea7b06ac53e5bb3"
+    },
+    {
+      "path": "data/public/due-diligence-workspace-schema.json",
+      "bytes": 25988,
+      "sha256": "4e35f0b557638c2515d1096a8a0c04eb5135356c5a4a24f36d8d1dcd5c88018f"
+    },
+    {
+      "path": "data/public/facility-registry-data.json",
+      "bytes": 489259,
+      "sha256": "179206f79cf2dfff7be86e5fc0924c80f26ab78b827d47394c4874e3a7a9f365"
+    },
+    {
+      "path": "data/public/management-report-schema.json",
+      "bytes": 50164,
+      "sha256": "311251c01381b9cb2f100db41680b1fec837c5234715dc7742256a99284b4059"
+    },
+    {
+      "path": "data/public/operator-planner-demos.json",
+      "bytes": 5458,
+      "sha256": "fc86f6994e1768080d5c0194c4cd78b750df3b53639f757bd7cc4447a074d067"
+    },
+    {
+      "path": "data/public/operator-planner-schema.json",
+      "bytes": 5526,
+      "sha256": "a90172451e231465f280c6309e28f79f9477283b394d2e6a58ddba8754b7d7df"
+    },
+    {
+      "path": "data/public/site-evidence-data.json",
+      "bytes": 31702121,
+      "sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1"
+    },
+    {
+      "path": "data/source-catalogue.json",
+      "bytes": 46909,
+      "sha256": "0b6298d37156236a60f76ebe81b0368672902809131c5812d445059c4ccfd00c"
+    },
+    {
+      "path": "data/transmission-context.manifest.json",
+      "bytes": 276,
+      "sha256": "2ac747ac1898a74cb718fb1a17d225fe03b5bc970459c6d176de02b426ec02be"
+    },
+    {
+      "path": "public/evidence/transmission-lines-v1.geojson",
+      "bytes": 540748,
+      "sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    }
+  ]
+}

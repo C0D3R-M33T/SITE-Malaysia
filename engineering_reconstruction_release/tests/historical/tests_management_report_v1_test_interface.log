@@ -1,0 +1,78 @@
+PASS Separate report version and fixed title identify the generator
+PASS Historical source is copied without mutating frozen input
+PASS Historical 80 MW remains distinct from current 150 MW
+PASS Current comparison is explicitly unevaluated when not supplied
+PASS Unchanged current context is evaluated without inventing differences
+PASS As-assessed Requested is not replaced with a later Response Received
+PASS Analyst explanation and reconsideration conditions remain verbatim
+PASS Advance is permitted while missing utility evidence remains explicit
+PASS Draft input cannot become a final memorandum
+PASS Incoherent finalised rationale is rejected rather than silently rewritten
+PASS Wrong-project current context is rejected
+PASS Fixed generation metadata produces deterministic JSON and HTML
+PASS Generation time stays separate from source assessment dates
+PASS Malformed generation dates are rejected
+PASS Actual frozen-cell allowlist is honoured by report validation
+PASS Only four original resource formulas derive historical planning estimates
+PASS Missing dependencies remain unknown and no peak requirement is inferred
+PASS Explicit zero inputs remain zero
+PASS Overflowing arithmetic retains a valid historical report with unknown estimates
+PASS Archive and withdrawal metadata cannot overwrite historical reasoning
+PASS Closed workflow and analyst-reviewed reference metadata do not authenticate engineering facts
+PASS Unavailable revision history is labelled rather than fabricated
+PASS A/B comparison retains both original alternative identities
+PASS Project scope does not invent a parcel or geographical source product
+PASS Original source metadata and raw flood values are copied unchanged
+PASS Executive memorandum and technical annex stay separate
+PASS Current changes have their own labelled section
+PASS Six original source-status groups remain distinguishable
+PASS Class C coordinates and modelled-zero uncertainty remain qualified
+PASS User markup is inert in HTML and exact in the structured export
+PASS Long multiline analyst reasoning is not silently truncated
+PASS Standalone memorandum contains no scripts or remote resource dependencies
+PASS JavaScript report embeds the exact versioned print styles
+PASS Structured report export round-trips the full historical source
+PASS Unknown report fields and versions are rejected
+PASS Nonfinite values and prototype-related structures are rejected
+PASS Tampered source identities are rejected
+PASS Fabricated planning calculations are rejected
+PASS Invalid data cannot be rendered or exported
+PASS Unknown current context cannot claim a fresh comparison
+PASS Reassessment flag must agree with recorded changed groups
+PASS Current summary cannot cross project ownership
+PASS Duplicate current task identities are rejected
+PASS Source and sub-display-precision raw changes flag review without rewriting history
+PASS Cosmetic rename is separate current metadata without false reassessment
+PASS Removed current tasks remain in the historical investigation plan
+PASS Supplied history must include the exact selected source record
+PASS Duplicate and foreign history records are rejected
+PASS Mandatory authority scientific and saving limits cannot be removed
+PASS Unknown report generation options do not silently create approval semantics
+PASS Report identifiers are bounded inert metadata
+PASS A maximum-length source ID produces a valid default report ID
+PASS Invalid live inputs leave a valid historical memorandum available
+PASS Legacy-valid primitive facility source is rejected at the report boundary
+PASS Legacy-valid primitive facility record is rejected at the report boundary
+PASS Legacy-valid primitive flood phase is rejected at the report boundary
+PASS Legacy-valid primitive flood threshold is rejected at the report boundary
+PASS Legacy-valid primitive flood source is rejected at the report boundary
+PASS Legacy-valid numeric geographical product label is rejected at the report boundary
+PASS Legacy-valid numeric source product label is rejected at the report boundary
+PASS Legacy-valid list output schema is rejected at the report boundary
+PASS Legacy-valid primitive capacity observation is rejected at the report boundary
+PASS Report validation rejects malformed consumed source containers
+PASS Malformed report rendering and export use controlled rejection
+PASS Formatted annex preserves values bases and stages without raw schema or product dumps
+PASS Python and JavaScript construct semantically identical report data
+PASS Python-created report data validates in JavaScript
+PASS JavaScript-created report data validates in Python
+{"tests":68,"passed":68,"failed":0}
+✔ tests_management_report_v1/test_interface.js (6799.826458ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6810.113666

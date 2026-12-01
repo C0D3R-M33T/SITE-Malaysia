@@ -1,0 +1,12 @@
+{
+  "schema_version": "site.eatif.evaluation-version.v1",
+  "designation": "draft materials mapped to verified EATIF v0.1 §§9, 11, 12 and 14",
+  "material_revision": "alignment-provisional.1",
+  "study_version_approved": false,
+  "issued_to_participants": false,
+  "source_specification": "EATIF Framework Specification and Theoretical Development Report v0.1",
+  "verified_source_specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "software_and_policy_identity": "Use release project_status.json. Freeze a specific approved evaluation version before use.",
+  "participant_manifest": "../participant-materials-manifest.json",
+  "notes": "Participant sheets and researcher-only instruments are separate. No study has been conducted."
+}

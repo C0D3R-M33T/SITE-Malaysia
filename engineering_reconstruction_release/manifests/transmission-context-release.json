@@ -1,0 +1,7 @@
+{
+  "schema_version": "site.transmission-context.manifest.v1",
+  "dataset_id": "site.transmission_context.v1",
+  "path": "public/evidence/transmission-lines-v1.geojson",
+  "sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f",
+  "license": "ODbL-1.0"
+}

@@ -1,0 +1,292 @@
+{
+  "schema_version": "site.eatif.independent-oracle-results.v1",
+  "status": "FAIL",
+  "cases": 46,
+  "failed": 1,
+  "specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "specification_locally_verified": true,
+  "expected_sha256": "b1299eb2c39caf7b2cfe25b149dbe67c0a067ddf62ef4ee5175763bf5b405ad6",
+  "fixture_sha256": "fa28f21f61d39efb1e88ee3945a1cf6f558e2b0a8fefed257e7b987d7bcdfe68",
+  "domain_sha256": "ef4305f296ed70a3c843570d90f29c1a30522c325f0ab051654f018c99a96fec",
+  "policy_sha256": "d780dd48ea7470b385ddae31528b67e5cde0775d792ea4be2fd032c9c9e3f578",
+  "executed_at_utc": "2026-11-25T20:22:41.795Z",
+  "method": "Expected table fixed separately from code. Production policy and domain are used only for observations, validation and captured historical state.",
+  "checks": [
+    {
+      "id": "A-mapped",
+      "expected": "supported",
+      "observed": "supported",
+      "status": "PASS"
+    },
+    {
+      "id": "A-power",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "A-water",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "A-land",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "A-flood",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "A-preliminary",
+      "expected": "evidential_basis_supported_for_review",
+      "observed": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "A-consequential",
+      "expected": "evidence_not_sufficient",
+      "observed": "evidence_not_sufficient",
+      "status": "PASS"
+    },
+    {
+      "id": "B-mapped",
+      "expected": "supported",
+      "observed": "supported",
+      "status": "PASS"
+    },
+    {
+      "id": "B-power",
+      "expected": "conditional",
+      "observed": "conditional",
+      "status": "PASS"
+    },
+    {
+      "id": "B-water",
+      "expected": "supported",
+      "observed": "supported",
+      "status": "PASS"
+    },
+    {
+      "id": "B-land",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "B-flood",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "B-preliminary",
+      "expected": "evidential_basis_supported_for_review",
+      "observed": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "B-consequential",
+      "expected": "evidence_not_sufficient",
+      "observed": "evidence_not_sufficient",
+      "status": "PASS"
+    },
+    {
+      "id": "C-initial",
+      "expected": "conflicting",
+      "observed": "conflicting",
+      "status": "PASS"
+    },
+    {
+      "id": "C-closed-without-resolution",
+      "expected": "conflicting",
+      "observed": "conflicting",
+      "status": "PASS"
+    },
+    {
+      "id": "C-confirmed-limit",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "status": "PASS"
+    },
+    {
+      "id": "C-120-review",
+      "expected": "incompatibility_identified",
+      "observed": "incompatibility_identified",
+      "status": "PASS"
+    },
+    {
+      "id": "C-80-successor",
+      "expected": "supported",
+      "observed": "supported",
+      "status": "PASS"
+    },
+    {
+      "id": "C-80-review",
+      "expected": "evidential_basis_supported_for_review",
+      "observed": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "C-historical-unchanged",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "C-impact-reports-before-after",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "recorded-supersession-preserves-conflict-history",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "rank-independent",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "missing-policy",
+      "expected": "not_assessable",
+      "observed": "not_assessable",
+      "status": "PASS"
+    },
+    {
+      "id": "missing-authority",
+      "expected": "not_assessable",
+      "observed": "not_assessable",
+      "status": "PASS"
+    },
+    {
+      "id": "empty-mandatory",
+      "expected": "not_assessable",
+      "observed": "not_assessable",
+      "status": "PASS"
+    },
+    {
+      "id": "external-request",
+      "expected": "outside_scope_refer",
+      "observed": "outside_scope_refer",
+      "status": "PASS"
+    },
+    {
+      "id": "external-retains-incompatibility",
+      "expected": true,
+      "observed": false,
+      "status": "FAIL"
+    },
+    {
+      "id": "no-auto-authorisation",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "scope-mismatch",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "temporal-eligibility-mismatch",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "expired-support",
+      "expected": "stale",
+      "observed": "stale",
+      "status": "PASS"
+    },
+    {
+      "id": "retained-ineligible-contrary",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "status": "PASS"
+    },
+    {
+      "id": "all-with-conflict",
+      "expected": "evidence_not_sufficient",
+      "observed": "evidence_not_sufficient",
+      "status": "PASS"
+    },
+    {
+      "id": "any-without-permission",
+      "expected": "not_assessable",
+      "observed": "not_assessable",
+      "status": "PASS"
+    },
+    {
+      "id": "explicit-any",
+      "expected": "evidential_basis_supported_for_review",
+      "observed": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "not-applicable-reviewed",
+      "expected": "not_applicable",
+      "observed": "not_applicable",
+      "status": "PASS"
+    },
+    {
+      "id": "protected-duty-waiver",
+      "expected": "not_assessable",
+      "observed": "not_assessable",
+      "status": "PASS"
+    },
+    {
+      "id": "bounded-conditional",
+      "expected": "conditional_review_only",
+      "observed": "conditional_review_only",
+      "status": "PASS"
+    },
+    {
+      "id": "unbounded-conditional",
+      "expected": "evidence_not_sufficient",
+      "observed": "evidence_not_sufficient",
+      "status": "PASS"
+    },
+    {
+      "id": "candidate-b-passes-for-its-own-water-only",
+      "expected": "evidential_basis_supported_for_review",
+      "observed": "evidential_basis_supported_for_review",
+      "status": "PASS"
+    },
+    {
+      "id": "cross-project-import-rejected",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "duplicate-revision-rejected",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "dangling-revision-rejected",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "id": "snapshot-context-mismatch-rejected",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    }
+  ]
+}

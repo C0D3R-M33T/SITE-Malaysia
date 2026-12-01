@@ -1,0 +1,6 @@
+{
+  "checks": 300,
+  "passed": true,
+  "errors": [],
+  "scope": "Package checksums and all product ZIP members; no new application, scientific or stakeholder execution."
+}

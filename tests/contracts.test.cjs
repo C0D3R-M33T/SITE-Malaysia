@@ -150,7 +150,8 @@ test('the automated demo prepares a valid fictional workspace and report from th
   });
   assert.equal(report.current_comparison.requires_reassessment, false);
   const html = Report.renderReport(report);
-  assert.match(html, /Investigate Location A \(JNS-01124\) first/);
+  assert.match(html, /Review Location A \(JNS-01124\) and Location B \(JNS-01093\)/);
+  assert.equal(assessment.disposition, 'hold_pending_evidence');
   assert.match(html, /Human review pending/);
 });
 test('the automated demo stops before creating a workspace if two scored cells are unavailable', () => {

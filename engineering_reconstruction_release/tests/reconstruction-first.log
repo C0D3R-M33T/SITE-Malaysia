@@ -1,0 +1,7 @@
+PASS Blank session and vector-first map
+PASS Legacy import previews before creating projects
+PASS Imported scenarios and preserved history are fictional
+PASS Map search locates a cell without changing selection
+PASS Mapped transmission overlay is visibly enabled
+FAIL Formal review requires evidence and scoped sites independently of the rank
+{"started_at_utc":"2026-11-25T18:25:41.551Z","browser":"Chrome/158.0.8127.37","checks":[{"name":"Blank session and vector-first map","status":"PASS"},{"name":"Legacy import previews before creating projects","status":"PASS"},{"name":"Imported scenarios and preserved history are fictional","status":"PASS"},{"name":"Map search locates a cell without changing selection","status":"PASS"},{"name":"Mapped transmission overlay is visibly enabled","status":"PASS"},{"name":"Formal review requires evidence and scoped sites independently of the rank","status":"FAIL"}],"timings_ms":{"initial_ready_wall":1059},"screenshots":["desktop-intelligence-dashboard.png"],"build_manifest_sha256":"ecbfa9321c8b046db19b2795ea44bada81f9768c21b9180412801fffc81f7f53","passed":false,"error":"Formal review requires evidence and scoped sites independently of the rank","boot_error":null,"completed_at_utc":"2026-11-25T18:25:45.202Z"}

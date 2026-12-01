@@ -1,0 +1,21 @@
+{
+  "scope": "Single observations on one host. Cache, parallel tasks, browser GC and OSM request timing can differ.",
+  "baseline": {
+    "ready_wall_ms": 857,
+    "html_bytes": 32445843,
+    "observed_heap_bytes": 191845756,
+    "build_seconds": 2.03
+  },
+  "revised": {
+    "ready_wall_ms": 1368,
+    "html_bytes": 32987437,
+    "observed_heap_bytes": 159016467,
+    "build_seconds": 2.0,
+    "export_observations_ms": {
+      "initial_ready_wall": 1371,
+      "fictional-current-investigation-brief.html": 178,
+      "fictional-evidence-aware-workspace.json": 285,
+      "site-evidence-aware-workspaces.json": 265
+    }
+  }
+}

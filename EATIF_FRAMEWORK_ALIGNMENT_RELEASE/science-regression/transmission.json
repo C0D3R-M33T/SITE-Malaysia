@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": {
+    "way_sets_match": true,
+    "all_qualifying_way_references_resolved": true,
+    "all_source_properties_match": true,
+    "all_geometry_within_2_cm": true,
+    "all_cell_ids_match": true,
+    "all_distances_within_2_cm": true
+  },
+  "geojson_sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f",
+  "method": "OSM PBF way and referenced dense-node decoding without the GDAL OSM reader, EPSG:3375 clip, projected round-trip Hausdorff and length agreement, direct point-to-segment vector arithmetic across all retained segments",
+  "raw_ways_by_power_tag": {
+    "line": 2915,
+    "cable": 44,
+    "minor_line": 46
+  },
+  "raw_ways_connectivity_tag_scan": {
+    "telecom=exchange": 34,
+    "telecom=data_center": 60,
+    "telecom=data_centre": 4,
+    "communication=line": 26
+  },
+  "communication_line_geography": {
+    "tagged_submarine": 25,
+    "outside_pilot": 26,
+    "submarine_tag_unknown": 1
+  },
+  "scope_of_connectivity_scan": "Exact telecom, communication and fibre-related cable tags on ways. Does not establish carrier routes, geometry availability, area coverage or connectivity.",
+  "searched_node_ids": 54111,
+  "referenced_nodes_resolved": 54111,
+  "qualifying_ways_with_missing_references": [],
+  "pilot_expected_ways": 721,
+  "pilot_observed_ways": 721,
+  "pilot_observed_line_parts": 737,
+  "missing_pilot_ways": [],
+  "unexpected_pilot_ways": [],
+  "bad_properties": [],
+  "maximum_geometry_discrepancy_m": 7.919879863038659e-09,
+  "distances_checked": 1144,
+  "maximum_distance_discrepancy_km": 4.999467506650035e-10
+}

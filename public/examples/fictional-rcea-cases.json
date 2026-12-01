@@ -1,0 +1,311 @@
+{
+  "schemaVersion": "site.eatif.rcea-project.v1",
+  "project": {
+    "id": "fictional-willow-walkthrough",
+    "name": "Willow Learning · fictional practice",
+    "objectives": "Prepare questions about power and water for a classroom site exercise.",
+    "sponsor": "Fictional learning sponsor",
+    "scope": "Question planning only for the invented Willow learning site.",
+    "timeHorizon": "2027 classroom exercise",
+    "fictional": true
+  },
+  "alternatives": [
+    {
+      "id": "willow-site",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "siteReference": "Willow training site, fictional and unlocated",
+      "spatialPrecision": "indicative_site",
+      "assumptions": "No real parcel or map match."
+    }
+  ],
+  "roles": [
+    {
+      "id": "willow-sponsor",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "name": "Fictional learning sponsor",
+      "roles": [
+        "decision_owner",
+        "sponsor"
+      ],
+      "authority": {
+        "type": "organisational",
+        "reference": "Invented classroom memo W-01",
+        "scope": "Prepare learning questions for Willow only",
+        "profileIds": [
+          "A2"
+        ],
+        "allowsConditionalReview": false
+      }
+    },
+    {
+      "id": "willow-reviewer",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "name": "Fictional training reviewer",
+      "roles": [
+        "verifier"
+      ],
+      "expertise": "Classroom evidence checks"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "willow-questions",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "specification": "List the questions and who should answer each one",
+      "condition": "A scoped enquiry list with assigned responsibilities",
+      "units": "",
+      "effectiveDate": "2026-11-26",
+      "owner": "Fictional learning sponsor",
+      "changeReason": "Starter exercise",
+      "alternativeRefs": [
+        {
+          "id": "willow-site",
+          "revisionId": "r1"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "willow-plan",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "alternativeRef": {
+        "id": "willow-site",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "willow-questions",
+            "revisionId": "r1"
+          },
+          "part": "Named questions and responders"
+        }
+      ],
+      "proposition": "The enquiry list names questions about power and water and assigns each to an evidence holder.",
+      "kind": "investigation_plan",
+      "metric": "Question and responsible responder recorded",
+      "spatialScope": "Willow training site, fictional and unlocated",
+      "temporalScope": "For the 2027 classroom enquiry",
+      "assumptions": "Classroom example.",
+      "statusRationale": "Read the invented note and compare it to the precise claim."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "willow-note",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "type": "documentary_statement",
+      "source": "Fictional Willow enquiry list W-02",
+      "publisher": "Fictional workshop group",
+      "sourceDate": "2026-11-25",
+      "observationPeriod": "Fictional planning session on 25 November 2026",
+      "geographicScope": "Willow training site, fictional and unlocated",
+      "projectScope": "fictional-willow-walkthrough",
+      "alternativeRef": {
+        "id": "willow-site",
+        "revisionId": "r1"
+      },
+      "units": "",
+      "method": "Read the invented workshop note",
+      "limitations": "Names who should answer. It does not answer the power or water questions.",
+      "rights": "Invented training statement, supplied for practice",
+      "reference": "Fictional note W-02"
+    }
+  ],
+  "links": [
+    {
+      "id": "willow-link",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "claimRef": {
+        "id": "willow-plan",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "willow-note",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "rationale": "The note names the utility as the power responder and the water provider as the water responder.",
+      "scopeCompatibility": "Refers to the same invented training site and classroom exercise",
+      "reviewerRef": {
+        "id": "willow-reviewer",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-26",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Matches the fictional exercise only"
+        }
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Supports the enquiry-plan proposition only"
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Practice obligation accepts the fictional document for the plan"
+      },
+      "conditions": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "willow-policy",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "profileId": "A2",
+      "name": "Fictional enquiry preparation",
+      "scope": "Questions only at Willow",
+      "rationale": "Practise asking and recording questions.",
+      "allowsAny": false,
+      "allowsConditionalReview": false
+    }
+  ],
+  "actions": [
+    {
+      "id": "willow-enquiries",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "profileId": "A2",
+      "purpose": "Prepare and review enquiries for the Willow training site",
+      "alternativeRef": {
+        "id": "willow-site",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "willow-sponsor",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "willow-policy",
+        "revisionId": "r1"
+      },
+      "commitment": "Classroom review of questions only",
+      "cost": "No real-world spend",
+      "reversibility": "Questions can be refined",
+      "deadline": "2027-06-30"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "willow-duty",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "actionRef": {
+        "id": "willow-enquiries",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "willow-questions",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "willow-plan",
+          "revisionId": "r1"
+        }
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "eligibleEvidenceTypes": [
+        "documentary_statement"
+      ],
+      "requiredSpatialScope": "Willow training site, fictional and unlocated",
+      "requiredTemporalScope": "For the 2027 classroom enquiry",
+      "rationale": "Know who can answer before preparing the enquiries.",
+      "dueDate": "2027-06-30",
+      "dependencies": [],
+      "conditions": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "willow-task",
+      "revisionId": "r1",
+      "projectId": "fictional-willow-walkthrough",
+      "ownerRef": {
+        "id": "willow-sponsor",
+        "revisionId": "r1"
+      },
+      "verifierRef": {
+        "id": "willow-reviewer",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "willow-plan",
+          "revisionId": "r1"
+        }
+      ],
+      "obligationRefs": [
+        {
+          "id": "willow-duty",
+          "revisionId": "r1"
+        }
+      ],
+      "requestedEvidence": "Check that the fictional note names both responders before filing the training questions.",
+      "materiality": "Shows who should answer but cannot show service availability",
+      "priority": "Normal",
+      "priorityRationale": "Plan the questions before seeking answers.",
+      "dueDate": "2027-06-30",
+      "progress": "open",
+      "reviewResult": ""
+    }
+  ],
+  "supersessions": [],
+  "assessments": [],
+  "decisions": [],
+  "reviews": []
+}

@@ -1,0 +1,17 @@
+<eatif-worktree>/src/product/eatif-domain.js:287
+        throw new Error('An assessment successor requires a prior record of the same action.');
+        ^
+
+Error: An assessment successor requires a prior record of the same action.
+    at validate (<eatif-worktree>/src/product/eatif-domain.js:287:15)
+    at append (<eatif-worktree>/src/product/eatif-domain.js:348:12)
+    at Object.finalise (<eatif-worktree>/src/product/eatif-domain.js:404:12)
+    at record (<eatif-worktree>/tests/eatif-reference-oracle.cjs:42:17)
+    at Object.<anonymous> (<eatif-worktree>/tests/eatif-reference-oracle.cjs:98:15)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+
+Node.js v24.11.0

@@ -1,0 +1,237 @@
+✔ unmodified A-2 retains its favourable evidential basis for review (10.76075ms)
+✖ F01 is non-favourable for the existing current action without rebinding the basis (3.259458ms)
+✖ F01 remains non-favourable after recording an immaterial-change review (17.904292ms)
+✖ F02 is non-favourable for the existing current action without rebinding the basis (2.416458ms)
+✖ F02 remains non-favourable after recording an immaterial-change review (13.037292ms)
+✖ F03 is non-favourable for the existing current action without rebinding the basis (1.436916ms)
+✖ F03 remains non-favourable after recording an immaterial-change review (11.012625ms)
+✖ a superseded current action cannot reuse its previously favourable assessment (1.709583ms)
+✖ restricting an exact authority delegation excludes the current out-of-scope alternative or action (1.32025ms)
+✔ revision of an unrelated proposition leaves the current A-2 obligations supported for review (1.392458ms)
+✔ tighter evidence eligibility is applied to the current action obligation (1.811458ms)
+✖ a withdrawn conditional-review permission cannot survive through an earlier authority or policy pin (2.298375ms)
+✔ a new non-waivable live obligation can block the favourable A-2 baseline (1.517334ms)
+✔ invalid exact dependency references are rejected during domain validation and cannot produce a favourable raw policy result (1.304916ms)
+✖ legacy A-2 history, exact report, and workspace remap survive all three materially changed live pins (18.16ms)
+✖ finalising a changed current action records a non-favourable decision basis and preserves the original snapshot (15.961875ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 5
+ℹ fail 11
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 171.744083
+
+✖ failing tests:
+
+test at tests/eatif-current-applicability.test.cjs:65:3
+✖ F01 is non-favourable for the existing current action without rebinding the basis (3.259458ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:68:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:83:3
+✖ F01 remains non-favourable after recording an immaterial-change review (17.904292ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:99:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:65:3
+✖ F02 is non-favourable for the existing current action without rebinding the basis (2.416458ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:68:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:83:3
+✖ F02 remains non-favourable after recording an immaterial-change review (13.037292ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:99:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:65:3
+✖ F03 is non-favourable for the existing current action without rebinding the basis (1.436916ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:68:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:83:3
+✖ F03 remains non-favourable after recording an immaterial-change review (11.012625ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:99:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:103:1
+✖ a superseded current action cannot reuse its previously favourable assessment (1.709583ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:106:3)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:110:1
+✖ restricting an exact authority delegation excludes the current out-of-scope alternative or action (1.32025ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:116:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:136:1
+✖ a withdrawn conditional-review permission cannot survive through an earlier authority or policy pin (2.298375ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received conditional_review_only
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:150:5)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:176:1
+✖ legacy A-2 history, exact report, and workspace remap survive all three materially changed live pins (18.16ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!favourable.has(assess(graph).status))
+  
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:180:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/eatif-current-applicability.test.cjs:198:1
+✖ finalising a changed current action records a non-favourable decision basis and preserves the original snapshot (15.961875ms)
+  AssertionError [ERR_ASSERTION]: Expected a non-favourable live result, received evidential_basis_supported_for_review
+      at assertBlocked (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:48:10)
+      at TestContext.<anonymous> (<eatif-worktree>/tests/eatif-current-applicability.test.cjs:208:3)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

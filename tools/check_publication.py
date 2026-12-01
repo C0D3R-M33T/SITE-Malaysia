@@ -41,7 +41,11 @@ def check() -> dict:
     required = ["index.html", "build-manifest.json", "examples/fictional_assessment_workspace.json",
                 "examples/fictional_due_diligence_workspace.json", "facility_registry_v1_1/facility_directory.csv",
                 "facility_registry_v1_1/registry_statistics.json", "docs/USER_GUIDE.md", "docs/QA_REPORT.md",
-                "docs/DATA_AND_REPRODUCIBILITY.md", "handbook/index.html"]
+                "docs/DATA_AND_REPRODUCIBILITY.md", "handbook/index.html",
+                "handbook/walkthrough/index.html", "data-and-methods/index.html",
+                "examples/fictional-rcea-cases.json", "docs/SOURCE_CATALOGUE.json",
+                "docs/EATIF_RELEASE_STATUS.json", "docs/EATIF_VALIDATION_SUMMARY.md",
+                "docs/SCIENTIFIC_REPLAY.json"]
     for relative in required:
         if not (built / relative).is_file():
             errors.append("Missing deployed asset: " + relative)

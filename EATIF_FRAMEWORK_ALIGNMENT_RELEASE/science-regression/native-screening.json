@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "purpose": "Numerical reconstruction, independent of production modules.",
+  "payload_sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+  "grid": {
+    "cell_count": 1144,
+    "crs": "EPSG:3375",
+    "sha256": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+    "version": "v1.1-7abe2c41fdddedb7"
+  },
+  "phase2b_run_id": "5d86a862843b1b4e43eac01ecbdfa080731dbf977cc90d9f5fa653184bbe3bcd",
+  "python_version": "3.12.15",
+  "summary": {
+    "ranked_cells": {
+      "baseline": 1031,
+      "power_priority": 1031,
+      "road_priority": 1031,
+      "population_priority": 1031
+    },
+    "leading_cells": {
+      "baseline": "JNS-01124",
+      "power_priority": "JNS-01124",
+      "road_priority": "JNS-00446",
+      "population_priority": "JNS-00822"
+    },
+    "flood_support_counts": {
+      "riverine_rp50": {
+        "fully_supported": 973,
+        "partially_supported": 139,
+        "unsupported": 32
+      },
+      "riverine_rp100": {
+        "fully_supported": 973,
+        "partially_supported": 139,
+        "unsupported": 32
+      },
+      "coastal_rp50": {
+        "fully_supported": 1098,
+        "partially_supported": 46,
+        "unsupported": 0
+      },
+      "coastal_rp100": {
+        "fully_supported": 1098,
+        "partially_supported": 46,
+        "unsupported": 0
+      }
+    }
+  },
+  "native": {
+    "status": "Executed raw-source and processed-reference comparisons",
+    "boundary_effect": {
+      "scope": "Compare clipped reference distances against the same broader cached OSM query on frozen centroids.",
+      "clipped_qualifying_substations": 99,
+      "unclipped_qualifying_substations": 264,
+      "clipped_roads": 11712,
+      "unclipped_roads": 42666,
+      "cells_with_shorter_distance_over_1mm": {
+        "power": 61,
+        "road": 55
+      },
+      "maximum_distance_reduction_km": {
+        "power": 36.71287356931234,
+        "road": 16.110083355282768
+      }
+    },
+    "environment": {
+      "geopandas": "1.2.0",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0"
+    }
+  },
+  "checks": {
+    "baseline identity": {
+      "status": "PASS",
+      "checks": 2,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "stored population": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "stored eligibility": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "stored transformations": {
+      "status": "PASS",
+      "checks": 3432,
+      "failed": 0,
+      "largest_absolute_error": 1.1102230246251565e-16
+    },
+    "stored aggregation": {
+      "status": "PASS",
+      "checks": 4576,
+      "failed": 0,
+      "largest_absolute_error": 2.842170943040401e-14
+    },
+    "stored flood partition": {
+      "status": "PASS",
+      "checks": 32032,
+      "failed": 0,
+      "largest_absolute_error": 1.0058283805847168e-07
+    },
+    "stored flood support state": {
+      "status": "PASS",
+      "checks": 4576,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "stored flood derived statistics": {
+      "status": "PASS",
+      "checks": 36608,
+      "failed": 0,
+      "largest_absolute_error": 2.220446049250313e-16
+    },
+    "stored flood threshold": {
+      "status": "PASS",
+      "checks": 9152,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "stored flood missing bound": {
+      "status": "PASS",
+      "checks": 4576,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "stored rank order": {
+      "status": "PASS",
+      "checks": 4,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native source hashes": {
+      "status": "PASS",
+      "checks": 8,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native grid CRS": {
+      "status": "PASS",
+      "checks": 1,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native CRS roundtrip degrees": {
+      "status": "PASS",
+      "checks": 2,
+      "failed": 0,
+      "largest_absolute_error": 1.1102230246251565e-14
+    },
+    "native grid size": {
+      "status": "PASS",
+      "checks": 1,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native grid ordering": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native grid area km2": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native grid symmetric difference m2": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native grid eligibility": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native baseline identity": {
+      "status": "PASS",
+      "checks": 6864,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native WorldPop pixel centres": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native WorldPop sum": {
+      "status": "PASS",
+      "checks": 1144,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native substation qualification": {
+      "status": "PASS",
+      "checks": 1531,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native substation position m": {
+      "status": "PASS",
+      "checks": 765,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native road source membership": {
+      "status": "PASS",
+      "checks": 11712,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native proxy distance km": {
+      "status": "PASS",
+      "checks": 2288,
+      "failed": 0,
+      "largest_absolute_error": 0.0
+    },
+    "native flood headers": {
+      "status": "PASS",
+      "checks": 4,
+      "failed": 0,
+      "largest_absolute_error": null
+    },
+    "native flood area m2": {
+      "status": "PASS",
+      "checks": 41184,
+      "failed": 0,
+      "largest_absolute_error": 1.862645149230957e-08
+    },
+    "native flood conditional statistics and bounds": {
+      "status": "PASS",
+      "checks": 41184,
+      "failed": 0,
+      "largest_absolute_error": 3.3306690738754696e-16
+    },
+    "native flood maximum support area": {
+      "status": "PASS",
+      "checks": 4576,
+      "failed": 0,
+      "largest_absolute_error": 3.725290298461914e-09
+    }
+  },
+  "total_checks": 214230,
+  "total_failures": 0,
+  "first_failures": []
+}

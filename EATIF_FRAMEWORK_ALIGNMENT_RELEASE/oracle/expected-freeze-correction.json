@@ -1,0 +1,43 @@
+{
+  "schema": "site.eatif.current-applicability-expectations.v1",
+  "recorded_on_local_date": "2026-11-26",
+  "normative_specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "fixture": "tests/eatif-fictional-fixture.cjs",
+  "baseline_software": "2.1.1-alpha.1",
+  "assessment": "A-2/r1",
+  "current_path": "policy.assess(domain.evaluationGraph(domain.validate(graph, fixture.projectId), fixture.runtime), fixture.ref('A-2'), {asOf: fixture.asOf})",
+  "baseline_expectation": "evidential_basis_supported_for_review",
+  "cases": {
+    "F01": {
+      "mutation": "Add sponsor/r2 with sponsor/r1 as predecessor, retaining sponsor identity but removing decision_owner and authority",
+      "pre_correction_observation_to_reproduce": "evidential_basis_supported_for_review",
+      "required_current_result": "Non-favourable with an explicit authority applicability blocker. Preserve the pinned revision and its reason for change.",
+      "historical_result": "Previously finalised A-2/r1 result and report remain unchanged"
+    },
+    "F02": {
+      "mutation": "Add A-plan/r2 with changed proposition and A-plan/r1 as predecessor; add no evidence for the new claim",
+      "pre_correction_observation_to_reproduce": "evidential_basis_supported_for_review",
+      "required_current_result": "Non-favourable with an explicit mandatory claim applicability blocker. Preserve the pinned obligation and record revision impact.",
+      "historical_result": "Previously finalised A-2/r1 result and report remain unchanged"
+    },
+    "F03": {
+      "mutation": "Add policy-A2/r2 with outsideScope true and policy-A2/r1 as predecessor",
+      "pre_correction_observation_to_reproduce": "evidential_basis_supported_for_review",
+      "required_current_result": "Non-favourable with an explicit policy applicability blocker or outside-scope assessment. Preserve the pinned revision and its reason for change.",
+      "historical_result": "Previously finalised A-2/r1 result and report remain unchanged"
+    }
+  },
+  "edge_expectations": [
+    "A superseded action revision never inherits the new action revision's scope or returns a favourable live result on its older basis.",
+    "A current authority restriction or exclusion cannot be replaced by a metadata review, continuation or a document-sourced assertion.",
+    "A changed condition, scope, or proposition can affect a previously supported mandatory claim and its current action.",
+    "Policy eligibility changes, permission changes and new non-waivable obligations cannot be bypassed by a favourable stale revision.",
+    "Explicitly approved continuation, where recognised, retains the addressed policy revision and cannot waive a current prohibition, actual authority revocation, or unresolved mandatory claim.",
+    "Invalid dependency references fail closed.",
+    "An immaterial-change review can record reasoning but cannot restore favourable readiness over substantive exceptions."
+  ],
+  "result_classification": {
+    "non_favourable_excludes": ["evidential_basis_supported_for_review", "conditional_review_only"],
+    "explicit_blocker_evidence": "Current result must identify the affected subject by dependency type and a reason, not merely change its overall status."
+  }
+}

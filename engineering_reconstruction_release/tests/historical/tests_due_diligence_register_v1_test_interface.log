@@ -1,0 +1,52 @@
+PASS Management suggestions preserve real matrix and project exactly
+PASS Task identity is stable while separate creations receive distinct IDs
+PASS Closed enquiry permits missing evidence without acceptance assertion
+PASS Documentation support needs reviewed reference and review notes
+PASS Not-applicable evidence requires explicit analyst justification
+PASS Manual project owner enquiry has no geographical cell
+PASS Duplicate suggestion click cannot silently create duplicate enquiry
+PASS Archived suggestion history still prevents silent duplicate creation
+PASS The same utility enquiry for A and B is independent
+PASS Editing notes retains stable ID and does not mutate earlier register
+PASS Cross-project task insertions and edits are rejected
+PASS Archive is reversible without deleting notes or references
+PASS Task removal requires an explicit confirmed action
+PASS 80 to 150 MW triggers relevant requirement review only
+PASS Water enquiry depends on utilization and water-boundary assumptions
+PASS Changing B leaves an A enquiry fresh
+PASS Changing A retains original linked cell until explicit relink
+PASS Cleared location retains stale task history
+PASS Closed stale task keeps both statuses notes and references
+PASS Explicit requirement review preserves status and appends old baseline
+PASS Four flood products have stable independent requirement identities
+PASS Source version and actual evidence changes independently need review
+PASS Geographical source metadata change triggers source-context review
+PASS Project-wide owner task does not gain site dependencies
+PASS Workspace explicit JSON roundtrip preserves all unchanged project fields
+PASS Original operator-only JSON remains unchanged and valid
+PASS Workspace rejects duplicate project/task/reference identities
+PASS Workspace rejects mismatched record ownership and unknown active project
+PASS Invalid versions extra fields and unknown selected cells are rejected
+PASS Suggested keys cannot spoof another domain or flood source product
+PASS Manual-only extension cannot masquerade as a system suggestion
+PASS Strict parser rejects malformed duplicate poison and oversized JSON
+PASS Calendar validation distinguishes invalid rollover from valid leap day
+PASS Nonfinite values cannot become accepted workspace numbers
+PASS References reject active URI schemes and binary-looking payload fields
+PASS Import cloning remaps project task and reference IDs without mutating source
+PASS Python and JavaScript resolve semantically identical real-cell snapshots
+PASS Python-created tasks stay fresh in JavaScript despite float text formatting
+PASS JavaScript-created tasks stay fresh in Python after explicit transfer
+PASS Raw power evidence changes remain detectable below display precision
+PASS Manual review flag is reasoned reversible and preserves old analyst states
+PASS Core has no implicit browser persistence or remote project transfer
+{"tests":42,"passed":42,"failed":0}
+✔ tests_due_diligence_register_v1/test_interface.js (594.471625ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 601.516625

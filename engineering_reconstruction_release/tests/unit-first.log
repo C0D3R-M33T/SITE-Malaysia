@@ -1,0 +1,89 @@
+
+> site-malaysia@2.1.0-alpha.1 test
+> node --test tests/*.test.cjs && python3 -B -m unittest discover -s tests -p 'test_*.py'
+
+✔ blank project does not add numerical engineering assumptions (1.91ms)
+✔ annual IT energy follows MW times 8760 hours times utilisation fraction (0.233541ms)
+✔ annual facility energy uses annual PUE on IT energy (0.135834ms)
+✔ annual water uses IT-energy WUE boundary and litres per kWh (0.144417ms)
+✔ daily average water converts litres to cubic metres over 365 days (0.131833ms)
+✔ explicit zero is preserved without treating missing inputs as zero (0.146708ms)
+✔ renewables and contracted capacity do not offset the four arithmetic results (0.2095ms)
+✔ out-of-range utilisation remains invalid (0.100458ms)
+✔ legacy project roundtrip keeps independent user inputs (1.646125ms)
+✔ malformed or prototype-polluting input rejects without mutation (1.255ms)
+✔ scenario comparison produces no attractiveness ranking (0.507583ms)
+✔ frozen evidence contains all 1144 unique original screening cells (0.445375ms)
+✔ frozen experimental weight sets are unchanged (0.090375ms)
+✔ candidate discovery ranks the published values for all four presets (3.147417ms)
+✔ candidate discovery respects a selected state and both distance limits (0.868584ms)
+✔ an unsupported state produces an empty shortlist without falling back to another state (0.273ms)
+✔ distance filters include exact boundaries and keep unknown and unscored cells separate (0.097958ms)
+✔ tied scores use a stable cell ID order without sorting the source array (1.190125ms)
+✔ candidate discovery rejects unknown presets and invalid distance limits (0.307708ms)
+✔ the automated demo prepares a valid fictional workspace and report from the bundled brief (1479.590583ms)
+✔ the automated demo stops before creating a workspace if two scored cells are unavailable (1.457042ms)
+✔ flood source products stay distinct by type and return period (0.099292ms)
+✔ all four modelled exposure records remain attached to every cell (1.704209ms)
+✔ public facility context retains its approximate marker limitation (1.611667ms)
+✔ enquiry workflow and evidence-review status remain separate contracts (0.084167ms)
+✔ assessment dispositions remain analyst actions, without investment approval (0.054542ms)
+✔ full assessment workspace validates with exact frozen cell identities (183.929625ms)
+✔ workspace export/import preserves finalised historical snapshots (330.247791ms)
+✔ independent import remaps project and assessment ownership coherently (9.086541ms)
+✔ management report retains historical 80 MW with current 150 MW separately (130.537875ms)
+✔ a draft cannot become the authoritative report source (0.393917ms)
+✔ editing finalised judgement without a revision is rejected (67.576041ms)
+✔ project-level assessment options do not imply geographical evidence links (2.322792ms)
+✔ physical proximity, a historical modelled zero and a closed enquiry leave feasibility unresolved (5.16675ms)
+✔ formal review respects the current parcel and each critical finding (3.966042ms)
+✔ formal review uses action requirements and reserves human judgement even after qualifying documentation (2.68475ms)
+✔ competing scoped conclusions, explicit replacements and conditional conclusions remain distinct (1.1675ms)
+✔ review and a source checksum cannot qualify a contextual record or an incomplete external record (2.68125ms)
+✔ requirements, dataset identity and target changes invalidate the appropriate findings (1.367917ms)
+✔ alternate location has its own parcel, evidence and enquiry scope (0.601458ms)
+✔ historical information cannot satisfy a current constraint and missing context has an explicit state (0.551292ms)
+✔ settings validate imports and round-trip findings while rejecting dates and dangerous selectors (0.479667ms)
+✔ field-level reassessment links affected requirements and enquiries and preserves the saved judgement (3.440583ms)
+✔ unsupported exposure remains unknown with zero valid support (1.514625ms)
+✔ exploratory exposure filters distinguish unknown and zero (0.270167ms)
+✔ coverage filter preserves published scores and counts partial and unsupported source support (0.362125ms)
+✔ every frozen flood record can be displayed and source coverage stays product-specific (8.12275ms)
+✔ legacy transport preserves the original bytes and evidence-aware transport validates ownership (1.613167ms)
+✔ invalid settings and malformed files fail before any workspace can be applied (62.462584ms)
+✔ current report retains identifiers and renders untrusted project fields as text (1.049458ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2667.114667
+E....
+======================================================================
+ERROR: setUpClass (test_publication.PublicationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<engineering-worktree>/tests/test_publication.py", line 58, in setUpClass
+    if cls.result.returncode:raise RuntimeError(cls.result.stdout+cls.result.stderr)
+RuntimeError: Traceback (most recent call last):
+  File "<detached-build>/checkout/tools/build.py", line 238, in <module>
+    main()
+  File "<detached-build>/checkout/tools/build.py", line 231, in main
+    result = build(args.output)
+  File "<detached-build>/checkout/tools/build.py", line 113, in build
+    software_version = json.loads((ROOT / "package.json").read_text())["version"]
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '<detached-build>/checkout/package.json'
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.615s
+
+FAILED (errors=1)

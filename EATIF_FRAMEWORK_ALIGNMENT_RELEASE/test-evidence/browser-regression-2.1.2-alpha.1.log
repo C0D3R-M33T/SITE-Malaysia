@@ -1,0 +1,90 @@
+PASS All original modules and the new product shell initialise
+PASS First use has no automatically active fictional project
+PASS The document has one map and no duplicate control identities
+PASS All five primary destinations are available
+PASS The toolbar handbook opens alongside the workspace
+PASS First use exposes create, labelled fictional demonstration and import actions
+PASS Desktop landing does not overflow horizontally
+PASS The workspace uses natural page scrolling without a second full-height content scroller
+PASS Create opens one blank project with empty investigation histories
+PASS All four original arithmetic results survive relocated forms
+PASS Planner delegated form inputs remain inside their original form
+PASS Resource estimates are accessible in Overview
+PASS First Explore view uses actual analytical coverage
+PASS Basemap is disabled until the user opts in
+PASS Experimental index colours start off without hiding selectable cells
+PASS Original experimental colours can be explicitly enabled
+PASS Existing road and substation map layers remain available
+PASS A/B selectors update one shared map and active project
+PASS Actual pointer click on frozen cell geometry selects Location A
+PASS Keyboard map resizing preserves the original map instance and selections
+PASS Original source-aware A/B comparison remains accessible
+PASS Original requirement evidence is retained
+PASS Returning to Explore preserves map view and instance
+PASS Facility context preserves original search and approximate records
+PASS Opening a facility reveals original evidence and coordinate limits
+PASS Show facility reference keeps context and scrolls the same map into view
+PASS Empty register avoids eight zero dashboard cards
+PASS Manual enquiry uses the original scoped identity and status contracts
+PASS Unsaved task form survives navigation
+PASS Explicit task save records independent workflow/evidence statuses
+PASS Task archive is reversible and preserves the record
+PASS Task restore returns the original record
+PASS Project assessment has no visible geographical choice lists
+PASS Unsaved assessment form survives navigation
+PASS Location assessment retains scoped evidence and all four source products
+PASS Explicit finalisation captures analyst reasoning despite unresolved requirements
+PASS Changed requirements flag reassessment without rewriting the historical snapshot
+PASS Report preserves historical 80 MW and current 150 MW separately
+PASS Report preview is sandboxed and read-only
+PASS Report iframe height follows its document instead of creating a nested vertical reader
+PASS Browser print uses the selected historical memorandum
+PASS View report source routes to the same assessment history
+PASS Reassessment creates a new revision with no automatic disposition
+PASS Finalised successor links history while preserving the earlier snapshot
+PASS Assessment archive retains original finalised content
+PASS Assessment archive restoration preserves history
+PASS Assessment withdrawal records a reason without destroying the snapshot
+PASS Withdrawal restoration retains reasoned lifecycle history
+PASS Full workspace download retains project enquiry and finalised snapshot
+PASS Full workspace import creates independent coherently remapped history
+PASS Malformed import rejects without partial replacement
+PASS Legacy project files import with empty investigation histories
+PASS Management workspace import retains enquiries without inventing assessment history
+PASS Duplicate retains inputs while starting fresh investigation histories
+PASS Project selector restores original independent history and A/B
+PASS Project action cancellation preserves unsaved assessment text and project count
+PASS Keyboard reaches the next labelled field with visible focus
+PASS tablet overview has no horizontal page overflow
+PASS tablet explore has no horizontal page overflow
+PASS tablet compare has no horizontal page overflow
+PASS tablet investigate has no horizontal page overflow
+PASS tablet reports has no horizontal page overflow
+PASS mobile overview has no horizontal page overflow
+PASS mobile explore has no horizontal page overflow
+PASS mobile compare has no horizontal page overflow
+PASS mobile investigate has no horizontal page overflow
+PASS mobile reports has no horizontal page overflow
+PASS Data and Methods remains a separate secondary view
+PASS Facility downloads resolve inside the hosted project directory
+PASS Navigation never recreates the map or loses scientific data
+PASS No implicit browser storage was introduced
+PASS Refresh starts a fresh session without silently persisting project records
+PASS Explicit demonstration choice loads only labelled fictional scenarios
+PASS Discovery follows the project region and explains the published baseline
+PASS Discovery applies both distance limits and highlights the five ranked results on one map
+PASS Viewing a candidate leaves the project and assessment workspace untouched
+PASS Manual selection still accepts cells that have no published score
+PASS Explicit candidate assignment can be compared with a manually selected cell
+PASS Compare renders the selected candidate and manual cell through the existing evidence view
+PASS An uncovered project region clears the shortlist and map ranks
+PASS An explicit region override restores candidates and fits the mobile viewport
+PASS One homepage click prepares the fictional report with the top two Johor cells
+PASS The demo opens a readable decision brief and keeps the technical report closed
+PASS The comparison fits a 320-pixel screen without clipping
+PASS Print and Save as PDF target the same decision brief preview
+PASS The download matches the decision brief preview and the workspace keeps twenty open enquiries
+PASS The technical memorandum is still available on demand
+PASS The review link opens the exact assessment used for the demo report
+PASS A repeat run reopens the demo report and keeps the separate project data
+{"passed":true,"checks":89,"passed_checks":89,"error":null}

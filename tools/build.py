@@ -12,6 +12,7 @@ from pathlib import Path
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
+RELEASE_VERSION = "2.1.2-alpha.1"
 
 
 def digest(data: bytes) -> str:
@@ -52,8 +53,11 @@ def build(output: Path | None = None) -> dict:
     if destination == ROOT or destination in ROOT.parents:
         raise ValueError("Build output must not be the repository or an ancestor")
     design = accepted_design()
-    product_names = ("tokens.css", "product.css", "spatial-discovery.js", "automated-demo.js",
-                     "decision-brief.js", "product.js")
+    product_names = ("tokens.css", "product.css", "evidence-framework.css", "spatial-discovery.js", "automated-demo.js",
+                     "decision-brief.js", "transmission-layer.js", "evidence-framework.js",
+                     "evidence-framework-ui.js", "workspace-recovery.js", "workspace-controls.js",
+                     "investigation-report.js", "eatif-domain.js", "eatif-policy-v1.js", "eatif-policy.js", "eatif-report.js",
+                     "eatif-workbench.js", "product.js")
     missing = [name for name in product_names if not (ROOT / "src/product" / name).is_file()]
     if missing:
         raise ValueError("Functional product build requires: " + ", ".join(missing))
@@ -83,7 +87,16 @@ def build(output: Path | None = None) -> dict:
             replacement = original
         else:
             relative = "assets/" + source.stem + "." + block["sha256"][:12] + source.suffix
-            content[relative] = raw
+            if source.name == "explorer.js":
+                original_tiles = 'byId("layer-basemap").checked = onlineAllowed;'
+                tile_mount = "if (onlineAllowed) tileLayer.addTo(map);"
+                if text.count(original_tiles) != 1 or text.count(tile_mount) != 1:
+                    raise ValueError("The preserved online basemap startup hook changed")
+                deployed = text.replace(original_tiles, 'byId("layer-basemap").checked = false;').replace(tile_mount, "").encode()
+                relative = "assets/" + source.stem + "." + digest(deployed)[:12] + source.suffix
+                content[relative] = deployed
+            else:
+                content[relative] = raw
             replacement = ('<link rel="stylesheet" href="' + relative + '">' if kind == "style"
                            else '<script src="' + relative + '"></script>')
         page = page.replace(marker, replacement)
@@ -99,6 +112,42 @@ def build(output: Path | None = None) -> dict:
                         demo_json + '</script></head>', 1)
     inputs.append({"path": demo_source.relative_to(ROOT).as_posix(), "sha256": digest(demo_bytes),
                    "bytes": len(demo_bytes)})
+    package = ROOT / "package.json"
+    if package.is_file() and json.loads(package.read_text())["version"] != RELEASE_VERSION:
+        raise ValueError("Package version disagrees with the build release identity")
+    software_version = RELEASE_VERSION
+    dataset = next(block for block in manifest["blocks"] if block["path"].endswith("/site-evidence-data.json"))
+    catalogue = json.loads((ROOT / "data/source-catalogue.json").read_text())
+    transmission_manifest_path = ROOT / "data/transmission-context.manifest.json"
+    transmission_manifest_raw = transmission_manifest_path.read_bytes()
+    transmission = json.loads(transmission_manifest_raw)
+    transmission_path = ROOT / "public/evidence/transmission-lines-v1.geojson"
+    transmission_bytes = transmission_path.read_bytes()
+    transmission_data = json.loads(transmission_bytes)
+    if (transmission["path"] != transmission_path.relative_to(ROOT).as_posix() or
+            transmission["dataset_id"] != transmission_data["metadata"]["dataset_id"] or
+            transmission["sha256"] != digest(transmission_bytes)):
+        raise ValueError("Transmission context does not match its pinned release identity")
+    specification_path = ROOT / "data/eatif-specification.manifest.json"
+    specification_raw = specification_path.read_bytes()
+    specification = json.loads(specification_raw)
+    inputs.append({"path": specification_path.relative_to(ROOT).as_posix(),
+                   "sha256": digest(specification_raw), "bytes": len(specification_raw)})
+    identity = {"software": software_version, "dataset": dataset["sha256"],
+                "specification": specification["sha256"],
+                "model": catalogue["evidence"]["baseline"]["model_version"],
+                "transmission": transmission["sha256"]}
+    page = page.replace("</head>", '<script id="site-engineering-identity" type="application/json">' +
+                        json.dumps(identity).replace("<", "\\u003c") + '</script></head>', 1)
+    transmission_json = json.dumps(transmission_data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    page = page.replace("</head>", '<script id="transmission-context-data" type="application/json">' +
+                        transmission_json + '</script></head>', 1)
+    inputs.extend([
+        {"path": transmission_path.relative_to(ROOT).as_posix(),
+         "sha256": transmission["sha256"], "bytes": len(transmission_bytes)},
+        {"path": transmission_manifest_path.relative_to(ROOT).as_posix(),
+         "sha256": digest(transmission_manifest_raw), "bytes": len(transmission_manifest_raw)},
+    ])
     product_files = []
     for name in product_names:
         source = ROOT / "src/product" / name
@@ -119,6 +168,8 @@ def build(output: Path | None = None) -> dict:
     import re
     page = re.sub(r"<title>.*?</title>", "<title>S.I.T.E. Malaysia | Infrastructure screening workspace</title>", page, count=1)
     page = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="An evidence-aware workspace for preliminary infrastructure investigation in Johor and Negeri Sembilan.">', page, count=1)
+    page = page.replace('> OpenStreetMap basemap</label>',
+                        '> OpenStreetMap basemap (sends view tile requests)</label>', 1)
     # Externalized local assets need the same-origin permission; retain the
     # existing no-form/no-connect boundary and sandboxed report frame support.
     page = page.replace("script-src 'unsafe-inline'", "script-src 'self' 'unsafe-inline'", 1)
@@ -159,7 +210,12 @@ body.product-loading noscript{display:block;margin:1rem auto;max-width:36rem;pad
     documentation = {
         "docs/USER_GUIDE.md": "docs/USER_GUIDE.md",
         "docs/QA_REPORT.md": "docs/QA_REPORT.md",
+        "docs/ENGINEERING_WALKTHROUGH.md": "docs/engineering/ENGINEERING_WALKTHROUGH.md",
         "docs/DATA_AND_REPRODUCIBILITY.md": "docs/data/README.md",
+        "docs/SOURCE_CATALOGUE.json": "data/source-catalogue.json",
+        "docs/EATIF_RELEASE_STATUS.json": "docs/data/eatif-release-status-2.1.2-alpha.1.json",
+        "docs/EATIF_VALIDATION_SUMMARY.md": "docs/data/eatif-validation-summary-2.1.2-alpha.1.md",
+        "docs/SCIENTIFIC_REPLAY.json": "docs/data/scientific-replay-2.1.2-alpha.1.json",
     }
     for deployed, original in documentation.items():
         source = ROOT / original
@@ -171,11 +227,14 @@ body.product-loading noscript{display:block;margin:1rem auto;max-width:36rem;pad
             inputs.append({"path": original, "sha256": digest(raw), "bytes": len(raw)})
     result = {
         "schema_version": "site.product.build.v1",
-        "product_version": "2.0A",
+        "product_version": software_version,
+        "documentation_revision": "2.1.2-alpha.1-docs.1",
+        "research_baseline_version": "2.0A",
+        "runtime_identity": identity,
         "source_release_sha256": manifest["source_html_sha256"],
         "accepted_design": design,
         "scientific_values_recalculated": False,
-        "presentation_adjustments": ["Product title and description", "Same-origin script/style/image CSP permission for extracted assets", "Product startup loading state when presentation is present"],
+        "presentation_adjustments": ["Product title and description", "OpenStreetMap tile requests require opt-in", "Same-origin script/style/image CSP permission for extracted assets", "Product startup loading state when presentation is present"],
         "product_files": product_files,
         "inputs": inputs,
         "artifacts": [{"path": key, "sha256": digest(value), "bytes": len(value)} for key, value in sorted(content.items())],
@@ -200,7 +259,7 @@ def main() -> None:
     args = parser.parse_args()
     result = build(args.output)
     size = sum(item["bytes"] for item in result["artifacts"])
-    print(f"Built S.I.T.E. Product Experience 2.0A: {len(result['artifacts'])} files, {size / 1024**2:.2f} MiB")
+    print(f"Built S.I.T.E. Malaysia {result['product_version']}: {len(result['artifacts'])} files, {size / 1024**2:.2f} MiB")
     print("Output:", (args.output or ROOT / "dist").absolute())
 
 

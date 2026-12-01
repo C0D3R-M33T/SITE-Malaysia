@@ -1,0 +1,12 @@
+✔ unsupported exposure remains unknown with zero valid support (12.643875ms)
+✔ exploratory exposure filters distinguish unknown and zero (0.271334ms)
+✔ coverage filter preserves published scores and counts partial and unsupported source support (0.134708ms)
+✔ every frozen flood record can be displayed and source coverage stays product-specific (12.352084ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 391.264792

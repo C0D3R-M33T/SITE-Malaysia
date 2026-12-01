@@ -1,0 +1,871 @@
+{
+  "version": "2.1.2-alpha.1",
+  "buildManifestSha256": "8362631a6636f772b64e6fdd54001dbb9f166b305d158eb97b418aafa0519870",
+  "appSha256": "5a467b47748fd741e1a7b46db5ed168839d467f6295bfd99deee34e9db5d3dd0",
+  "browser": "Chrome/158.0.8127.37",
+  "startedAt": "2026-11-25T20:53:54.553Z",
+  "completedAt": "2026-11-25T20:54:40.662Z",
+  "remoteRequests": 0,
+  "runtimeErrors": 0,
+  "consoleErrors": 0,
+  "frames": [
+    {
+      "group": "Start with practice",
+      "filename": "01-welcome.png",
+      "title": "Find your starting point",
+      "steps": [
+        "Use Create project to start empty.",
+        "Use Open fictional examples to practice with editable made-up projects.",
+        "Use Run fictional screening to watch a prepared comparison. Use Import workspace when you already have a saved file."
+      ],
+      "note": "The menu on the left is your map of the app. Handbook opens a guide in another tab.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "a4eabd15c2f9dabe3b7195fa9bc67e1d2c0863e017be43e777de3e90983221c0"
+    },
+    {
+      "group": "Start with practice",
+      "filename": "02-fictional-projects.png",
+      "title": "Switch between practice projects",
+      "steps": [
+        "Open Active project at the top and choose one of the three examples.",
+        "Check the Fictional demonstration label before practising."
+      ],
+      "note": "Each project keeps its own inputs, areas and records.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "4b5a8cd3e932ac40141b91a2690a8bba3b42338a61cc201bb87a75003a11c4f2"
+    },
+    {
+      "group": "Start with practice",
+      "filename": "03-blank.png",
+      "title": "Start a blank project",
+      "steps": [
+        "Choose Create project from the welcome screen.",
+        "Read the empty summary in Overview. Open Project brief to add known needs.",
+        "Leave a field empty if you do not know its answer."
+      ],
+      "note": "Unknown answers should stay blank. A zero is a number you must choose deliberately.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "dbc067316f2e68b237ee2cb1a76d80f34ac2d8cc7fb617ca176c82605c1e223c"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "04-project-identity.png",
+      "title": "Name the project and choose a region",
+      "steps": [
+        "In Overview → Project brief, expand Project identity.",
+        "Enter Practice intake · fictional example, then set Preferred state to Johor."
+      ],
+      "note": "The map screens cover Johor and Negeri Sembilan. A state preference is a filter or description, not an approval.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "db09519fe69c88a2cf8133b81ffdbc1f63ab99b56db38c765572520eeebad5e7"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "05-power-inputs.png",
+      "title": "Enter a power scenario",
+      "steps": [
+        "Open Electrical requirements.",
+        "For this exercise use 40 MW IT design load, 80 MW requested grid connection, 50% annual-average utilisation, and PUE of 1.2.",
+        "Leave peak facility power and contracted capacity blank unless separately documented."
+      ],
+      "note": "IT load belongs to computing equipment. A requested connection is the size the project is asking for.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "06913f5054b86865da55c5225523002bd714bc2d557e76d79fd4b858fa8b31d7"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "06-water-inputs.png",
+      "title": "Enter a water assumption",
+      "steps": [
+        "Open Water requirements and put 1.5 into Annual WUE.",
+        "Record average and peak water requirements separately when you have them."
+      ],
+      "note": "Water usage effectiveness (WUE) says how much on-site water is used per unit of IT electricity.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "cdae5b723d33e9315eec25f3e0301ed13fdb94dfc18da937fee0eb08d46dd180"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "07-other-inputs.png",
+      "title": "Check cooling, connections and land",
+      "steps": [
+        "Read Cooling requirements, Connectivity requirements and Land & expansion.",
+        "Enter the known equipment, routes, site area or phases. Leave the unknown ones open."
+      ],
+      "note": "A cooling choice alone cannot tell you how much water is available. Map cells cannot show available land.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "5a867f00f784a61bc03dd86f376865d501977e9b0e8268780c669c2cec21fa7e"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "08-expansion-phase.png",
+      "title": "Describe an expansion phase",
+      "steps": [
+        "In Land & expansion, choose Add development phase.",
+        "Enter a phase label and any verified date, power or space assumptions. Keep missing values blank."
+      ],
+      "note": "This is a planning entry. It records a possible later stage.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "67e92681dc29bf424d09acc703149b3b5310a5e995e55bdef7026133893fe479"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "09-estimates.png",
+      "title": "Read the estimates and their units",
+      "steps": [
+        "Choose Resource estimates in Overview.",
+        "Compare the example with about 175,200 MWh of IT electricity per year, 210,240 MWh facility electricity per year, and 720 m³ of average daily on-site water."
+      ],
+      "note": "These are simple average calculations for the entered values. Peak demand and provider availability require separate evidence.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "34484a4351e290765a5d62c74147c30d0ee27c2c1d71f7caac4f03d2a2198bac"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "10-project-framing.png",
+      "title": "Record the purpose before researching",
+      "steps": [
+        "Expand Define the project objective and scope.",
+        "Write the purpose, named sponsor or owner, boundaries and time horizon. Press Save project framing."
+      ],
+      "note": "Use a separate fresh fictional project for the standalone Willow import later. A saved framing record counts as RCEA content.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "90c2ae059c44274a6d6e5195f3b161a2e2c006a8f794db14084ee6c858c39706"
+    },
+    {
+      "group": "Describe a project",
+      "filename": "11-fictional-brief.png",
+      "title": "Follow a prepared investigation",
+      "steps": [
+        "Choose Run fictional screening. The tool opens a separate fictional Harbour Learning DC project and its brief.",
+        "Read the two area summaries and the caution about what still needs evidence. Use the links under Review the investigation to inspect its steps."
+      ],
+      "note": "The prepared brief is a training demonstration. Its recommendation concerns an investigation step.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "24fdd1e072d1536f19a6807dcf8afba57c635d758ef204c19c1d4d75e63934cb"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "12-map.png",
+      "title": "Get your bearings on the map",
+      "steps": [
+        "Choose Explore → Areas. Use plus and minus to zoom, and drag to move around.",
+        "Notice the study boundary and the A and B outlines."
+      ],
+      "note": "The starting map works without online tiles. Screening cells are boxes for regional analysis, not land lots.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "a59965a86404df5ae7a36999501597be0d330b75641dba069b15b18369383eb7"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "13-layers.png",
+      "title": "Turn map layers on and off",
+      "steps": [
+        "Open Map layers and tick only the layers you need. Try the screening colours, major roads, mapped substations and mapped high-voltage lines.",
+        "Use the map legend to interpret the colour classes and the A and B outlines."
+      ],
+      "note": "Colours describe relative scores. Nearby infrastructure does not show spare capacity or a connection offer.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "402afbb87b34dd2ed0e8f2084dd42dd4ea7fb3ac413a1facfc5e9bd40eb66858"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "14-locate-cell.png",
+      "title": "Look up a known area ID",
+      "steps": [
+        "Type JNS-00614 in Locate a screening area by ID.",
+        "Choose Locate on map. To use that area, assign it to A or B separately."
+      ],
+      "note": "Locating an area only moves the map. It does not change the selected pair.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "77929359bd1c841877820751527e2989e4b67459a57a194648c7b29500832e3d"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "15-shortlist-controls.png",
+      "title": "Set a shortlist search",
+      "steps": [
+        "Choose Find candidates. Use the project region or select a covered region.",
+        "Try the road-priority score preset and example limits of 2.5 km to a qualifying substation and 1.5 km to a major road.",
+        "Read the separate historical flood product and evidence filter before pressing Find candidates."
+      ],
+      "note": "Try without a flood filter first. An unknown or incomplete source can change the shortlist without changing the index.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "14fd433172d3c8820cc324becee5888b0d6ed886539fd52c2992cd24f2f7b16e"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "16-shortlist-results.png",
+      "title": "Read ranking, filter and source notes",
+      "steps": [
+        "Read Candidate shortlist, the count, the selected weights and the overlap with other presets.",
+        "Open a result’s Score breakdown and flood evidence. Review conditions and the underlying support before assigning a cell."
+      ],
+      "note": "Scores help choose questions worth asking. A high score does not answer those questions.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "2dfc941f8835a149a2b6cc6f3ad62205f8d5f6449de194197f8f22a3a519e8a1"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "17-flood-filter.png",
+      "title": "Try one flood evidence filter",
+      "steps": [
+        "Select one Historical flood model and choose a flood evidence filter, then rerun Find candidates.",
+        "Read how many areas lack enough evidence for the filter. Reset to Any source support or modelled exposure to include them in review."
+      ],
+      "note": "The filter is exploratory. Model support is different from flood depth, hazard or safety.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "cbe7620cb36839078a64e6091bafc5c5376c75351f83f63ae47776a1b6f95b3a"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "18-assign-areas.png",
+      "title": "Assign two different cells",
+      "steps": [
+        "Press Use as A on one shortlisted result, then Use as B on another.",
+        "Use Compare A and B. You can instead assign specific cell IDs under Areas."
+      ],
+      "note": "Keep track of the exact ID, not just the rank number. The pair belongs to the active project.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "00ac7b0c180486c9a33ed1d70d0695c69358d49a62d3cb3904168a3f77d11cc7"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "19-area-comparison.png",
+      "title": "Read the side-by-side area summary",
+      "steps": [
+        "In Compare → Area comparison, confirm the two cell IDs.",
+        "Read the summary and the differences. Open Recorded indicators & score scenarios if you need exact values."
+      ],
+      "note": "A smaller distance has its own meaning. Check what was measured and what remains unverified.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f488c3f6118592c1d479781fa50bc97f24245a8ba896c42f9c652e1271a7180c"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "20-flood-support.png",
+      "title": "Keep the flood products separate",
+      "steps": [
+        "In Area comparison, scroll to Flood evidence at a glance.",
+        "Read product, return period, support and exposure separately. Open the detailed flood results and bounds when needed."
+      ],
+      "note": "A modelled zero is a measured result from the model. Missing support is an unknown.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f52214aa63e73415be17ed10a0381c658bf2b29383c038a5f56043b5f6fcd3fe"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "21-flood-bounds.png",
+      "title": "Read exposure and bounds when needed",
+      "steps": [
+        "Expand Modelled flood exposure & bounds. Read the valid-support and positive-only measures separately.",
+        "Scroll wide tables sideways to keep A and B in context."
+      ],
+      "note": "Bounds display what follows from stated assumptions about missing coverage. They are not safety thresholds.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "5a7a9264cd45660219f1754f6b44c95475530da2ef30a9842890297f6ebfa924"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "22-requirements-evidence.png",
+      "title": "Turn each requirement into a question",
+      "steps": [
+        "Choose Requirements & evidence. Expand the technical evidence matrix.",
+        "Compare the recorded requirement with the type and limits of the evidence available."
+      ],
+      "note": "One example question is whether the utility can offer the exact requested connection at a defined location and time.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "77f9f78702704898b8861868e23d4e282b31a4b07b3d3a0f5020b76e73336f96"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "23-scenario-comparison.png",
+      "title": "Compare assumptions between projects",
+      "steps": [
+        "Choose Project scenarios and expand the comparison.",
+        "Check the displayed projects, assumptions and resource estimates before discussing differences."
+      ],
+      "note": "The comparison shows inputs and results side by side. It does not pick a winner.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "7866d7c9592fd7ffc98255a6b4508a30181fe51b4d4dc563622d36e0a967c424"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "24-facility-search.png",
+      "title": "Look up facility context",
+      "steps": [
+        "Choose Explore → Facility context. Try typing AirTrunk into the search.",
+        "Check which locations and sources the registry reports."
+      ],
+      "note": "A registry record helps you research an existing industry location. Its status or coordinates can be approximate.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "ff2f26629d91d1519ebfd3ad23dcb8a545464b031be350d9f17613d53392f818"
+    },
+    {
+      "group": "Explore the map and compare",
+      "filename": "25-facility-source.png",
+      "title": "Open the original facility reference",
+      "steps": [
+        "Select a facility and read the source and evidence limits in its details.",
+        "Use Show reference on map only when it is available."
+      ],
+      "note": "A regional dot or approximate locality does not establish an exact site or prove service availability.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d24da0573a134541ab98d2df113c8bedde92d4cc1024e1ae734ca59225cd1ebc"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "26-suggested-enquiries.png",
+      "title": "Choose which suggested questions matter",
+      "steps": [
+        "Choose Investigate → Enquiries and open Review suggested enquiries.",
+        "Read a question, check its scope and add it only if your investigation needs it."
+      ],
+      "note": "A suggested question is a starting point. It is not a request sent to a provider.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "70ad8386d773a453052807609e8d0c914c5e6962c699f93f2adbb02c28ea3ac8"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "27-create-enquiry.png",
+      "title": "Create a clearly scoped enquiry",
+      "steps": [
+        "Open Create a manual enquiry. Choose Location A and Electricity.",
+        "Give the task a clear title and say exactly what evidence you need.",
+        "Press Add manual enquiry."
+      ],
+      "note": "A task asks for evidence. Creating it does not verify the answer.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "90e278230af7aac3c34a755245861d5a44846783acb1f4adf82bb23b52aeca7d"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "28-edit-enquiry.png",
+      "title": "Separate task progress from review",
+      "steps": [
+        "Open the saved enquiry to edit it. Example: mark progress Requested and evidence Not received.",
+        "Save your enquiry changes."
+      ],
+      "note": "Requested, closed or archived describes work progress. It does not say whether a claim has been established.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e9b56a7a8b798c3f354f20682da53464a66ca87dd03a2b85a1b326532ee91ebe"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "29-filter-enquiries.png",
+      "title": "Find and revisit your tasks",
+      "steps": [
+        "Use the enquiry filters or Search visible enquiries to find the task.",
+        "Open it to review status, owners, notes and evidence references. Use archive and restore for records you need to keep out of the main list."
+      ],
+      "note": "A filter only changes the visible records. It does not delete work.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e2b34e225205e5bd862ecb12fe457a2e29c61996c322aef9b6310b1a514891a5"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "30-rcea-import.png",
+      "title": "Bring in the separate Willow practice file",
+      "steps": [
+        "Use a fictional project with no saved RCEA records or EATIF framing. This walkthrough uses Harbour Learning DC.",
+        "Open Investigate → RCEA records → RCEA project file and manual worksheet.",
+        "Choose the Willow practice JSON linked at the top of this guide."
+      ],
+      "note": "The imported file contains invented questions and sources. It is separate from the formal research cases.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8ad8d8b63341fd0bc6cd40a0e89d5665e98d46d293088c02e4531bd316b39225"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "31-record-order.png",
+      "title": "Follow dependency order",
+      "steps": [
+        "Review Record entry order and authority. Start with alternatives, occupants of governance roles, and a policy.",
+        "Then record requirements and claims, evidence and its links, followed by an action, obligations and tasks.",
+        "Use save only when linked IDs and revisions are correct."
+      ],
+      "note": "In a fresh project, New record template creates the next record structure. The imported example already has linked records.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "2f2a227059ad161ffc33343374a11498e8db22ddd5bcfdc479fffc5b2247c407"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "32-rcea-alternative.png",
+      "title": "Name the alternative",
+      "steps": [
+        "In RCEA records, change Record type and select willow-site/r1 under Existing identity to revise.",
+        "Check a precise site reference and record its spatial precision. Willow is an invented indicative site."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "7b023baf48f6aa8b76fd290e16c13d56d5f0e9916651d4ba3431141726216796"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "33-rcea-role.png",
+      "title": "Record the responsible role",
+      "steps": [
+        "In RCEA records, change Record type and select willow-sponsor/r1 under Existing identity to revise.",
+        "Read the role, scope and stated authority reference. A name alone gives nobody decision authority."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "df93bb016c80dd8ff04485407ffb817abf5635bec0551c2c28fd1995db4d9b1f"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "34-rcea-policy.png",
+      "title": "Read the applicable policy",
+      "steps": [
+        "In RCEA records, change Record type and select willow-policy/r1 under Existing identity to revise.",
+        "Confirm what kind of action is allowed and whether alternative routes or conditional review are permitted."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e17e9242f1bb3367f707e53172f4cdd99eff137ec5129a0f4fbe9060f878a060"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "35-rcea-requirement.png",
+      "title": "Define what is required",
+      "steps": [
+        "In RCEA records, change Record type and select willow-questions/r1 under Existing identity to revise.",
+        "Check the scope, requirement text and the version of the alternative it refers to."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d9f498cb97d4fe4051f690412c75b5d1fc38c5a12111162108336bf29ce916de"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "36-rcea-claim.png",
+      "title": "State one testable proposition",
+      "steps": [
+        "In RCEA records, change Record type and select willow-plan/r1 under Existing identity to revise.",
+        "A claim says exactly what someone proposes is true. Here it is that an enquiry plan exists and names its responders."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "82873fabc663d6e78f15d0647b79dd78b3bad98e5d7485a31b6f52c9c39e3b08"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "37-rcea-evidence.png",
+      "title": "Record what the source actually says",
+      "steps": [
+        "In RCEA records, change Record type and select willow-note/r1 under Existing identity to revise.",
+        "Check its publisher, date, site scope, method, limits and rights. This note assigns respondents. It does not state supply is available."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "aa7e33ba1bde50fe8c73b0969584e9e045d9030494fd2d548754e87c4c337d84"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "38-rcea-link.png",
+      "title": "Connect the source to one claim",
+      "steps": [
+        "In RCEA records, change Record type and select willow-link/r1 under Existing identity to revise.",
+        "Read the relationship, exact claim and evidence revisions, and the reviewer’s reasons and qualifications."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "38429ddcbc7034ea5d77f1f1e24e3de7754a4fdb2e311fad5c9fd6d8825ea271"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "39-rcea-action.png",
+      "title": "Name the next action",
+      "steps": [
+        "In RCEA records, change Record type and select willow-enquiries/r1 under Existing identity to revise.",
+        "The Willow action is to prepare training enquiries. It references the scoped alternative, authority and policy."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "3fe7bd67392bee969efeba591e16bcc2a1e8ee3ae43fc744f32d039e7b0f0c66"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "40-rcea-obligation.png",
+      "title": "Link the duty to exact records",
+      "steps": [
+        "In RCEA records, change Record type and select willow-duty/r1 under Existing identity to revise.",
+        "The obligation connects an exact action, requirement and claim. It names the evidence types and the scope that count."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "0a169acfd198f5cae650cef8face7d2f2ad657a891feeb2fa0a2703b0fc49d5c"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "41-rcea-task.png",
+      "title": "Add a verification task",
+      "steps": [
+        "In RCEA records, change Record type and select willow-task/r1 under Existing identity to revise.",
+        "Record who will collect and review evidence, what is needed, why it matters and when."
+      ],
+      "note": "The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "ec3531846ab811e02cc11b3a9f4452842628523268c15136b845e9baf4c7f930"
+    },
+    {
+      "group": "Record enquiries and evidence",
+      "filename": "42-record-saved.png",
+      "title": "Save an intentional new record",
+      "steps": [
+        "For Tasks, use New record template. Fill a separate example ID, purpose, owner, due date, and matching claim and obligation references.",
+        "Press Save exact revision and read the saved confirmation."
+      ],
+      "note": "To avoid a dangling reference, use a real ID and revision from this practice graph.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d8564d5fa2242d35e5d72b55a463449854a5e3b9ad9c1c16d31aadb5c64758fc"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "43-eatif-compare.png",
+      "title": "Review one contemplated action",
+      "steps": [
+        "Choose Compare → EATIF assessment. Select willow-enquiries/r1.",
+        "Read the status and scroll through each obligation. Confirm the exact evidence arguments supporting the claim."
+      ],
+      "note": "Supported for review applies only to preparing questions for Willow. It does not show utility supply or give permission to build.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "be154f15fe2859a1fc3afe4e9d0042686c738cc008cd0e5091451c321ed4a241"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "44-finalise-form.png",
+      "title": "Enter an EATIF recommendation",
+      "steps": [
+        "In Reports, pick Fictional training reviewer.",
+        "Write the next action and the reason in the two separate boxes.",
+        "Check the selected action in Compare before pressing Finalise selected action assessment."
+      ],
+      "note": "Use small, specific words. Here the judgement is about preparing questions.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "44e7fc2afef7ce7a6ef73df3da8a5d45ee551a986777e476dea2bbaa9632ec0c"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "45-first-assessment.png",
+      "title": "Read the saved assessment",
+      "steps": [
+        "Select the new saved assessment in Reports.",
+        "Check the recorded status, recommendation and rationale. Use Download historical EATIF report (HTML) to save that snapshot."
+      ],
+      "note": "Finalisation records the exact version of the assessment. A person retains decision authority.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "5b55c54836d83f7760252c16bbb4d7aff9f54bd51ddaff5e8e781f286afa63eb"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "46-revise-authority.png",
+      "title": "Practise a material change",
+      "steps": [
+        "In RCEA records, select Governance roles and willow-sponsor/r1.",
+        "Keep the ID and predecessor. In the prepared r2, change roles to [\"sponsor\"], set authority to null, and record why the fictional delegation ended.",
+        "Press Save exact revision."
+      ],
+      "note": "Use only the fictional practice graph for this example. An earlier report retains its own evidence.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "53f9e4db04b3465aa19bb500bb03a7de28caf437854295b2db39dd3ed594d683"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "47-live-blocker.png",
+      "title": "Read the live blocker and the two revisions",
+      "steps": [
+        "Return to Compare → EATIF assessment and choose the same action.",
+        "Read Not assessable and Current applicability. Identify the pinned record, new revision, reason and affected obligation."
+      ],
+      "note": "The prior pinned role remains in history. It cannot clear a withdrawn live delegation.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "17fb892418ee19fff06e328001d8ae1151917bb7c02825ca61ae005bf89c28ee"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "48-reassessment.png",
+      "title": "Read earlier reasoning alongside new changes",
+      "steps": [
+        "In Reports, select the earlier saved assessment.",
+        "Read the saved recommendation and the new reassessment marker. Expand Previous value and Current value in the changes table."
+      ],
+      "note": "Earlier historical report text stays the same. Current applicability updates beside it.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1f1cd9299ba4e05f4b68120243fec6e3def91efe5ce175a0a0c3322a6b954d2e"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "49-successor.png",
+      "title": "Save a successor with the current blocker",
+      "steps": [
+        "Select the earlier assessment as the predecessor in Reports.",
+        "Write the new reason, name the reviewer, and finalise the same selected action.",
+        "The new saved status shows Not assessable."
+      ],
+      "note": "The new record preserves the blocker. The earlier report remains available.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1506e17a26c3ace1d4c19af938e5582fbb2ea4896174b520178428af6e828bc6"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "50-source-supersession.png",
+      "title": "Record when a source is no longer current",
+      "steps": [
+        "Choose Source supersession and New record template.",
+        "Specify the exact source, the replacement if there is one, the affected claims, the date and why the earlier source changed."
+      ],
+      "note": "Treat this as an example form. Saving a supersession can change the evidence basis for a live action.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "4f12fce51aa2416d0bb4107e7e11f7e35e3ef032619fbbedc7f6ebe27a400e87"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "51-external-decision.png",
+      "title": "Record a decision someone else made",
+      "steps": [
+        "Choose External decision records and New record template.",
+        "Use the exact saved assessment and the authority identified in the external record. Copy its reference, date, decision, conditions and any dissent."
+      ],
+      "note": "This form records a real decision made outside the tool. Leave it unsaved in the exercise.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8e8232d936ee6fa6f5251637b492a31bdedd3569a0546dc941e4df9d908fa33e"
+    },
+    {
+      "group": "Assess and explain the decision basis",
+      "filename": "52-change-review.png",
+      "title": "Document a reviewed change",
+      "steps": [
+        "Choose Change reviews and New record template.",
+        "Use the exact saved assessment, reviewer and changed dependency. Record what changed and why it matters."
+      ],
+      "note": "A review explains the effect of a change. It cannot make a revoked authority or unsupported mandatory claim favourable.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "536c52a57921ec6c8354505a145669814d44cbc24b2b9a31a07fccd2a1fa5c2d"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "53-report-choices.png",
+      "title": "Choose the right report output",
+      "steps": [
+        "Use Download current EATIF report for the selected action today.",
+        "Use Download historical EATIF report for the selected saved assessment.",
+        "Keep the workspace JSON as the editable record."
+      ],
+      "note": "HTML reports are read-only output. The earlier screening memorandum uses its own earlier assessment format.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8bad7ed33f84afb084cae9f30197b1d7116cde3de0af1d2c27cd0b910e84815d"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "54-earlier-assessment.png",
+      "title": "Recognise the earlier assessment view",
+      "steps": [
+        "Choose Investigate → Assessments to see earlier analyst drafts and snapshots. Pick a scope and use Create blank assessment draft.",
+        "Enter your role, evidence date and proposed next step. Record why, what is unresolved and when to reconsider. Review the links before using Save draft."
+      ],
+      "note": "This is the earlier screening record format. It does not include a full EATIF action history.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d80c502aa358277a581e1ae28c38bfa9ba9ff25e29920561b999a7fb03a0afaf"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "55-earlier-finalised.png",
+      "title": "Read the frozen earlier assessment",
+      "steps": [
+        "When the draft is ready, use its finalisation button. Check the scope, dates, disposition and saved wording.",
+        "Go to Reports to prepare the memorandum from this snapshot."
+      ],
+      "note": "The memorandum follows the earlier assessment format. The separate Willow EATIF record is still available.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d1e58e64e6f41ced655f71a536d048e368ea669f4ff193b193e3f6b6991c5b8f"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "56-current-brief.png",
+      "title": "Find the earlier brief and memorandum tools",
+      "steps": [
+        "Open the Current investigation brief section to download a snapshot of current inputs and open gaps.",
+        "Use the separate screening memorandum controls with a finalised earlier assessment.",
+        "Use the correct EATIF download controls if you need the full action and record history."
+      ],
+      "note": "Report names are meaningful. A current brief, a historical EATIF report, and a screening memorandum describe different records.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "faf503316db40fc847fb946889537588e19893cd13736ff078fbf57330644b12"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "57-memorandum-preview.png",
+      "title": "Preview the earlier screening memorandum",
+      "steps": [
+        "Choose the finalised earlier assessment. Select Prepare memorandum from selected snapshot and Preview memorandum.",
+        "Read the source assessment and its reasoning. Use the HTML, JSON or browser print options when you need a copy."
+      ],
+      "note": "A report is a readable output. Save an editable workspace separately.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "65c6377ef6f466ddcd4635bc24e72592bb29aca91958ffa32256ebe1fd60aa59"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "58-workspace-files.png",
+      "title": "Export a complete editable workspace",
+      "steps": [
+        "Choose Workspace files and find the full workspace controls.",
+        "Use Export workspace in the top bar for all projects, or choose the active project export.",
+        "Keep the JSON file in a place you control."
+      ],
+      "note": "A full workspace includes project records and their histories. Earlier file formats retain less information.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d18dd28834c51c3218d34de0feae91efcdb1b3e402e33112f9ce10a3ca876e60"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "59-import-preview.png",
+      "title": "Preview an import before adding it",
+      "steps": [
+        "Choose the full workspace file in Workspace files.",
+        "Read the count and types of projects in the preview. Press Add projects from file when the preview matches what you expect."
+      ],
+      "note": "The app imports projects as separate new entries. Cancel if you selected the wrong file.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "7848395b7d1b75a47756809c0a9f2aefe59ccf13608918be429f0a9e369fe120"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "60-backup-enabled.png",
+      "title": "Opt in to browser backup",
+      "steps": [
+        "In Workspace files, choose Enable browser backup and check the saved message.",
+        "Use Save backup now for an explicit save. Download browser backup can make a portable copy."
+      ],
+      "note": "Browser storage belongs to this browser and address. Keep a separate export too.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "343aac0afed5067b46c8cefad8607b43dfa684fc0ef84bbe677aa10f9e60dfb5"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "61-backup-restore.png",
+      "title": "Restore after reopening the app",
+      "steps": [
+        "Reopen the same app address in this browser profile.",
+        "Go to Workspace files and choose Restore browser backup. Check the active project and saved assessment afterward."
+      ],
+      "note": "Nothing is restored into the active project list until you choose Restore.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "4830f256a2e269d46215e29177ccd45047eb8d55a7e3225973f42b377f97c88f"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "62-restore-done.png",
+      "title": "Check that recovery completed",
+      "steps": [
+        "Check the browser backup status and active project.",
+        "Return to Compare or Reports and confirm your exact assessment and history are present."
+      ],
+      "note": "Delete browser backup affects the browser’s stored copy. Keep downloaded files as needed.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f418ea9a332202c0d0e3d6f42b69ab96343f087646ae25ab0831d7e0d75706f5"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "63-methods.png",
+      "title": "Find the data and methods reader",
+      "steps": [
+        "Choose Data & Methods in the sidebar.",
+        "Use the full reader and its evidence links to check dataset sources, formulas, limitations, policy and release details."
+      ],
+      "note": "Use the methods when you need to explain where a number came from or whether it fits a claim.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "be3180f559bce78f90cc2090ba632abe9247de645c6831852612f2f1693f38cd"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "64-mobile.png",
+      "title": "Use the same workflow on a small screen",
+      "steps": [
+        "Use the five main views across the top. Scroll to the relevant section and open its tabs.",
+        "Use a larger screen for wide evidence tables if that makes review easier."
+      ],
+      "note": "The workflow is the same. Horizontal scrolling is available on wide data tables.",
+      "width": 390,
+      "height": 844,
+      "sha256": "98ba13b1b5294d17c9b048552ae1c612fd5bd4535a15f6d286d870b92dd31869"
+    },
+    {
+      "group": "Report and protect your work",
+      "filename": "65-manual-worksheet.png",
+      "title": "Use the printable RCEA worksheet",
+      "steps": [
+        "Open the standalone printable RCEA worksheet from Investigate → RCEA records or from this guide.",
+        "Fill the worksheet sections and download its JSON or print it. Read the file type before trying to import it."
+      ],
+      "note": "Worksheet JSON belongs to the worksheet. It is separate from a full SITE workspace or an application RCEA project file.",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "49e220987fc1774ccf8fdd76ea816ddb084796999696eee95311b025edeae2b0"
+    }
+  ]
+}

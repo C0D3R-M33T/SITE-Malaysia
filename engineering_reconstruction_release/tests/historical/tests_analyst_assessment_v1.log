@@ -1,0 +1,20 @@
+.................................................................................F.................
+======================================================================
+FAIL: test_all_1002_preexisting_files_remain_identical (test_preservation.PreservationTests.test_all_1002_preexisting_files_remain_identical)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<isolated-research-copy>/DC_MAP_Pilot_Project/tests_analyst_assessment_v1/test_preservation.py", line 31, in test_all_1002_preexisting_files_remain_identical
+    self.assertEqual(changed, [])
+AssertionError: Lists differ: ['.DS_Store', 'Datasets/.DS_Store', 'outputs/.DS_Store'] != []
+
+First list contains 3 additional elements.
+First extra element 0:
+'.DS_Store'
+
+- ['.DS_Store', 'Datasets/.DS_Store', 'outputs/.DS_Store']
++ []
+
+----------------------------------------------------------------------
+Ran 99 tests in 24.533s
+
+FAILED (failures=1)

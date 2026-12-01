@@ -1,0 +1,70 @@
+
+> site-malaysia@2.1.0-alpha.1 test
+> node --test tests/*.test.cjs && python3 -B -m unittest discover -s tests -p 'test_*.py'
+
+✔ blank project does not add numerical engineering assumptions (1.656334ms)
+✔ annual IT energy follows MW times 8760 hours times utilisation fraction (0.198875ms)
+✔ annual facility energy uses annual PUE on IT energy (0.118ms)
+✔ annual water uses IT-energy WUE boundary and litres per kWh (0.1245ms)
+✔ daily average water converts litres to cubic metres over 365 days (0.11525ms)
+✔ explicit zero is preserved without treating missing inputs as zero (0.131625ms)
+✔ renewables and contracted capacity do not offset the four arithmetic results (0.157625ms)
+✔ out-of-range utilisation remains invalid (0.166667ms)
+✔ legacy project roundtrip keeps independent user inputs (0.879625ms)
+✔ malformed or prototype-polluting input rejects without mutation (0.349833ms)
+✔ scenario comparison produces no attractiveness ranking (0.311834ms)
+✔ frozen evidence contains all 1144 unique original screening cells (0.196083ms)
+✔ frozen experimental weight sets are unchanged (0.057458ms)
+✔ candidate discovery ranks the published values for all four presets (1.778875ms)
+✔ candidate discovery respects a selected state and both distance limits (0.388583ms)
+✔ an unsupported state produces an empty shortlist without falling back to another state (0.113958ms)
+✔ distance filters include exact boundaries and keep unknown and unscored cells separate (0.065792ms)
+✔ tied scores use a stable cell ID order without sorting the source array (0.588834ms)
+✔ candidate discovery rejects unknown presets and invalid distance limits (0.176083ms)
+✔ the automated demo prepares a valid fictional workspace and report from the bundled brief (3263.859584ms)
+✔ the automated demo stops before creating a workspace if two scored cells are unavailable (5.418ms)
+✔ flood source products stay distinct by type and return period (0.129958ms)
+✔ all four modelled exposure records remain attached to every cell (1.198666ms)
+✔ public facility context retains its approximate marker limitation (2.950417ms)
+✔ enquiry workflow and evidence-review status remain separate contracts (0.081834ms)
+✔ assessment dispositions remain analyst actions, without investment approval (0.053791ms)
+✔ full assessment workspace validates with exact frozen cell identities (287.806541ms)
+✔ workspace export/import preserves finalised historical snapshots (368.7925ms)
+✔ independent import remaps project and assessment ownership coherently (5.332792ms)
+✔ management report retains historical 80 MW with current 150 MW separately (108.919625ms)
+✔ a draft cannot become the authoritative report source (0.380125ms)
+✔ editing finalised judgement without a revision is rejected (16.304917ms)
+✔ project-level assessment options do not imply geographical evidence links (2.860375ms)
+✔ physical proximity, a historical modelled zero and a closed enquiry leave feasibility unresolved (5.682834ms)
+✔ formal review respects the current parcel and each critical finding (2.778042ms)
+✔ formal review uses action requirements and reserves human judgement even after qualifying documentation (3.088917ms)
+✔ competing scoped conclusions, explicit replacements and conditional conclusions remain distinct (2.532292ms)
+✔ review and a source checksum cannot qualify a contextual record or an incomplete external record (1.161625ms)
+✔ requirements, dataset identity and target changes invalidate the appropriate findings (0.860375ms)
+✔ alternate location has its own parcel, evidence and enquiry scope (0.665125ms)
+✔ historical information cannot satisfy a current constraint and missing context has an explicit state (0.332958ms)
+✔ settings validate imports and round-trip findings while rejecting dates and dangerous selectors (0.764084ms)
+✔ field-level reassessment links affected requirements and enquiries and preserves the saved judgement (1.416833ms)
+✔ lack of evidence for one alternative cannot become a conclusion for the other (0.289125ms)
+✔ a changed linked enquiry has a field-level delta without altering its earlier material (0.551209ms)
+✔ foreign records and mismatched spatial selections are refused at the assessment boundary (0.135ms)
+✔ unsupported exposure remains unknown with zero valid support (0.817542ms)
+✔ exploratory exposure filters distinguish unknown and zero (0.205875ms)
+✔ coverage filter preserves published scores and counts partial and unsupported source support (0.108459ms)
+✔ every frozen flood record can be displayed and source coverage stays product-specific (6.138834ms)
+✔ legacy transport preserves the original bytes and evidence-aware transport validates ownership (1.770459ms)
+✔ invalid settings and malformed files fail before any workspace can be applied (47.434834ms)
+✔ current report retains identifiers and renders untrusted project fields as text (1.16825ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 53
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4358.395042
+.....................
+----------------------------------------------------------------------
+Ran 21 tests in 8.266s
+
+OK

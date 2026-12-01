@@ -83,10 +83,23 @@ class PublicationTests(unittest.TestCase):
     def test_automation_brief_is_bundled_from_the_published_handbook_file(self):
         source = self.checkout / 'public/handbook/files/01-base-project-brief.json'
         self.assertEqual(json.loads(self.markup.data['automation-demo-brief']), json.loads(source.read_text()))
-    def test_frozen_scripts_and_styles_are_present_with_exact_original_hashes(self):
-        expected={b['sha256'] for b in self.manifest['blocks'] if b['kind'] in ('script','style')}
-        actual={hashlib.sha256((self.output/p).read_bytes()).hexdigest() for p in self.markup.assets}
+    def test_frozen_scripts_and_styles_are_exact_except_for_explicit_basemap_opt_in(self):
+        expected = {block['sha256'] for block in self.manifest['blocks']
+                    if block['kind'] in ('script', 'style') and not block['path'].endswith('/explorer.js')}
+        actual = {hashlib.sha256((self.output/asset).read_bytes()).hexdigest() for asset in self.markup.assets}
         self.assertTrue(expected.issubset(actual))
+        frozen_path = next(block['path'] for block in self.manifest['blocks'] if block['path'].endswith('/explorer.js'))
+        frozen = (self.checkout/frozen_path).read_text()
+        deployed_asset = next(asset for asset in self.markup.assets if asset.startswith('assets/explorer.') and asset.endswith('.js'))
+        deployed = (self.output/deployed_asset).read_text()
+        self.assertIn('byId("layer-basemap").checked = false;', deployed)
+        self.assertNotIn('if (onlineAllowed) tileLayer.addTo(map);', deployed)
+        reverse_opt_in = deployed.replace('byId("layer-basemap").checked = false;',
+                                         'byId("layer-basemap").checked = onlineAllowed;')
+        self.assertEqual(reverse_opt_in.replace(
+            '\n    \n    // Keep required infrastructure attribution',
+            '\n    if (onlineAllowed) tileLayer.addTo(map);\n    // Keep required infrastructure attribution',
+        ), frozen)
     def test_static_document_has_unique_control_identities(self):
         self.assertEqual(len(self.markup.ids),len(set(self.markup.ids)))
     def test_external_assets_are_allowed_by_output_csp(self):
@@ -101,25 +114,43 @@ class PublicationTests(unittest.TestCase):
     def test_full_workspace_and_public_registry_downloads_exist(self):
         for name in ('examples/fictional_assessment_workspace.json','examples/fictional_due_diligence_workspace.json','facility_registry_v1_1/facility_directory.csv','facility_registry_v1_1/registry_statistics.json'):
             self.assertTrue((self.output/name).is_file(),name)
-    def test_handbook_links_resolve_under_a_project_path(self):
-        handbook = self.output / 'handbook/index.html'
-        markup = Markup()
-        markup.feed(handbook.read_text(encoding='utf-8'))
-        self.assertIn('../index.html', markup.links)
-        self.assertIn('files/07-revised-workspace-with-history.json', markup.links)
-        self.assertTrue(markup.images)
+    def assert_help_links_resolve(self, page):
         prefix = '/SITE-Malaysia/'
-        base = 'https://example.invalid' + prefix + 'handbook/index.html'
-        links = [href for href in markup.links if urlsplit(href).scheme not in ('http', 'https')]
-        for reference in links + markup.images:
-            with self.subTest(reference=reference):
+        base = 'https://example.invalid' + prefix + page
+        markup = Markup()
+        markup.feed((self.output / page).read_text(encoding='utf-8'))
+        self.assertEqual(len(markup.ids), len(set(markup.ids)))
+        links = [href for href in markup.links if not urlsplit(href).scheme]
+        for reference in links + markup.images + markup.assets:
+            with self.subTest(page=page, reference=reference):
                 url = urlsplit(urljoin(base, reference))
                 self.assertEqual(url.netloc, 'example.invalid')
                 self.assertTrue(url.path.startswith(prefix))
                 target = self.output / unquote(url.path[len(prefix):])
-                self.assertTrue(target.is_file())
-                if target == handbook and url.fragment:
-                    self.assertIn(unquote(url.fragment), markup.ids)
+                if url.path.endswith('/'):
+                    target = target / 'index.html'
+                self.assertTrue(target.is_file(), target)
+                if target.suffix == '.html' and url.fragment:
+                    destination = Markup()
+                    destination.feed(target.read_text(encoding='utf-8'))
+                    self.assertIn(unquote(url.fragment), destination.ids)
+        return markup
+
+    def test_handbook_links_resolve_under_a_project_path(self):
+        markup = self.assert_help_links_resolve('handbook/index.html')
+        self.assertIn('../index.html', markup.links)
+        self.assertIn('files/07-revised-workspace-with-history.json', markup.links)
+        self.assertIn('walkthrough/index.html', markup.links)
+        self.assertTrue(markup.images)
+
+    def test_current_method_and_screenshot_guide_links_resolve(self):
+        methods = self.assert_help_links_resolve('data-and-methods/index.html')
+        self.assertTrue({'sources', 'screening', 'flood', 'eatif', 'validation'}.issubset(methods.ids))
+        walkthrough = self.assert_help_links_resolve('handbook/walkthrough/index.html')
+        self.assertTrue(walkthrough.images)
+        self.assertEqual(json.loads((self.output / 'docs/EATIF_RELEASE_STATUS.json').read_text())
+                         ['software']['version'], '2.1.2-alpha.1')
+
     def test_build_does_not_publish_research_inputs_source_code_or_git(self):
         for p in self.output.rglob('*'):
             self.assertFalse(set(p.relative_to(self.output).parts)&{'.git','Datasets','.facility_registry_v1_1_internal','node_modules','.venv'})
@@ -134,6 +165,7 @@ class PublicationTests(unittest.TestCase):
             raw=(self.output/a['path']).read_bytes();self.assertEqual(len(raw),a['bytes']);self.assertEqual(hashlib.sha256(raw).hexdigest(),a['sha256'])
     def test_public_http_entry_and_download_are_served(self):
         for path in ('/', '/handbook/', '/handbook/files/07-revised-workspace-with-history.json',
+                     '/handbook/walkthrough/', '/data-and-methods/', '/examples/fictional-rcea-cases.json',
                      '/examples/fictional_assessment_workspace.json', '/facility_registry_v1_1/facility_directory.csv'):
             with urlopen(self.url+path,timeout=10) as response:
                 self.assertEqual(response.status,200);self.assertEqual(response.headers['X-Content-Type-Options'],'nosniff')

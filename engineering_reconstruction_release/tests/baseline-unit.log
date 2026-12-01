@@ -1,0 +1,50 @@
+
+> site-malaysia@2.0.0-alpha.1 test
+> node --test tests/*.test.cjs && python3 -B -m unittest discover -s tests -p 'test_*.py'
+
+✔ blank project does not add numerical engineering assumptions (2.020708ms)
+✔ annual IT energy follows MW times 8760 hours times utilisation fraction (0.179167ms)
+✔ annual facility energy uses annual PUE on IT energy (0.110625ms)
+✔ annual water uses IT-energy WUE boundary and litres per kWh (0.11825ms)
+✔ daily average water converts litres to cubic metres over 365 days (0.10025ms)
+✔ explicit zero is preserved without treating missing inputs as zero (0.118834ms)
+✔ renewables and contracted capacity do not offset the four arithmetic results (0.1695ms)
+✔ out-of-range utilisation remains invalid (0.100292ms)
+✔ legacy project roundtrip keeps independent user inputs (1.113084ms)
+✔ malformed or prototype-polluting input rejects without mutation (0.369833ms)
+✔ scenario comparison produces no attractiveness ranking (0.326334ms)
+✔ frozen evidence contains all 1144 unique original screening cells (0.191041ms)
+✔ frozen experimental weight sets are unchanged (0.054334ms)
+✔ candidate discovery ranks the published values for all four presets (1.891ms)
+✔ candidate discovery respects a selected state and both distance limits (0.417708ms)
+✔ an unsupported state produces an empty shortlist without falling back to another state (0.156166ms)
+✔ distance filters include exact boundaries and keep unknown and unscored cells separate (0.083875ms)
+✔ tied scores use a stable cell ID order without sorting the source array (0.620333ms)
+✔ candidate discovery rejects unknown presets and invalid distance limits (0.187333ms)
+✔ the automated demo prepares a valid fictional workspace and report from the bundled brief (1006.999834ms)
+✔ the automated demo stops before creating a workspace if two scored cells are unavailable (0.950084ms)
+✔ flood source products stay distinct by type and return period (0.05975ms)
+✔ all four modelled exposure records remain attached to every cell (0.869084ms)
+✔ public facility context retains its approximate marker limitation (2.548125ms)
+✔ enquiry workflow and evidence-review status remain separate contracts (0.054ms)
+✔ assessment dispositions remain analyst actions, without investment approval (0.044708ms)
+✔ full assessment workspace validates with exact frozen cell identities (96.156833ms)
+✔ workspace export/import preserves finalised historical snapshots (236.924125ms)
+✔ independent import remaps project and assessment ownership coherently (5.296542ms)
+✔ management report retains historical 80 MW with current 150 MW separately (81.456625ms)
+✔ a draft cannot become the authoritative report source (0.349833ms)
+✔ editing finalised judgement without a revision is rejected (15.260375ms)
+✔ project-level assessment options do not imply geographical evidence links (2.124667ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1816.8915
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 6.051s
+
+OK

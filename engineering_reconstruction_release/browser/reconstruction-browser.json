@@ -1,0 +1,104 @@
+{
+  "started_at_utc": "2026-11-25T18:32:51.889Z",
+  "browser": "Chrome/158.0.8127.37",
+  "checks": [
+    {
+      "name": "Blank session and vector-first map",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy import previews before creating projects",
+      "status": "PASS"
+    },
+    {
+      "name": "Imported scenarios and preserved history are fictional",
+      "status": "PASS"
+    },
+    {
+      "name": "Map search locates a cell without changing selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared A/B selection records both requested cells",
+      "status": "PASS"
+    },
+    {
+      "name": "Mapped transmission overlay is visibly enabled",
+      "status": "PASS"
+    },
+    {
+      "name": "Formal review requires evidence and scoped sites independently of the rank",
+      "status": "PASS"
+    },
+    {
+      "name": "All four historical flood products appear in comparison",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile comparison fits page width",
+      "status": "PASS"
+    },
+    {
+      "name": "Report export includes stage, review state and fictional classification",
+      "status": "PASS"
+    },
+    {
+      "name": "Portable workspace includes linked framework settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload leaves saved data pending explicit restore",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser recovery restores project, enquiry and assessment counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser recovery remaps finding-to-enquiry references",
+      "status": "PASS"
+    },
+    {
+      "name": "Re-exported finding points to the restored enquiry ID",
+      "status": "PASS"
+    },
+    {
+      "name": "Recovery restores the selected evidence action",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancelled preview leaves current records intact",
+      "status": "PASS"
+    },
+    {
+      "name": "Rejected import does not mutate the current workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "Deleting the opted-in backup does not delete the live projects",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale indexed backup revisions are rejected atomically",
+      "status": "PASS"
+    }
+  ],
+  "timings_ms": {
+    "initial_ready_wall": 1371,
+    "fictional-current-investigation-brief.html": 178,
+    "fictional-evidence-aware-workspace.json": 285,
+    "site-evidence-aware-workspaces.json": 265
+  },
+  "screenshots": [
+    "desktop-intelligence-dashboard.png",
+    "desktop-evidence-comparison.png",
+    "mobile-evidence-comparison.png"
+  ],
+  "build_manifest_sha256": "47f87ea98f547e8ba38a5633069c25758d1601894c61e2c518ca3cdb664c9fd5",
+  "external_requests": 0,
+  "non_get_requests": 0,
+  "runtime_errors": 0,
+  "console_errors": 0,
+  "passed": true,
+  "completed_at_utc": "2026-11-25T18:33:02.697Z"
+}

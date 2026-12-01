@@ -1,0 +1,9 @@
+# Security data rights and limitations
+
+Workspace input is bounded by byte and record counts. The RCEA domain validates exact ownership, reference chains, member project IDs, fictional classification and scoped documentary authority. Assessment imports reject changed retained revisions or results which do not reproduce. The record editor parses JSON and validates before mutation. Generated HTML escapes project data and treats documentary source references as text. A restrictive report policy blocks external resource loads.
+
+The preserved application opens with the embedded vector map. Online map tiles retain explicit opt-in. The aligned case flow had no external requests. Local file references are assertions about evidence, and the app cannot verify a real provider, statutory approval, delegated authority or digital signature. Anyone with sufficient device or browser profile access may read or replace the saved local data. Exports need deliberate review before sharing.
+
+The preserved scientific inputs and processed resources retain their existing licensing and release boundaries. The complete authorised local archive can reconstruct the application and includes all runtime data. The original raw geographic and other restricted inputs remain in the authorised research archive and are referenced for native reconstruction. The public and professional release blocker remains open. Institutional handling, data-licence approvals, supervision, participant access and applicable ethics approval are separately recorded.
+
+The study package contains fictional case material. Participant-facing files are physically separate from researcher-only instruments and expected outcomes. The technical review found and corrected application issues described in [independent review](independent-review.md). It supplies no security certification or legal determination.

@@ -1,0 +1,48 @@
+{
+  "standard": "JSON Schema draft 2020-12",
+  "scope": "Canonical shape and embedded legacy content",
+  "schema_sha256": {
+    "rcea-project.schema.json": "c9a1b1b0dbe75634f5e5600acb85ef9a31823f393796d33f7f7a94fd9f5c274f",
+    "eatif-workspace.schema.json": "e694202f8c53d829030abe8000a06839dfe7d0fb8b476a68bc1aa0844cf135f6",
+    "legacy-assessment-workspace.schema.json": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355"
+  },
+  "checks": [
+    {
+      "sample": "oracle/fictional-rcea-cases.json",
+      "schema": "graph",
+      "passed": true,
+      "sha256": "fa28f21f61d39efb1e88ee3945a1cf6f558e2b0a8fefed257e7b987d7bcdfe68",
+      "issues": []
+    },
+    {
+      "sample": "oracle/fictional-case-c-revision.json",
+      "schema": "graph",
+      "passed": true,
+      "sha256": "33b6ae02f2cc33e0b7f0e3781735ba429e5ef3a426981961980bda114bc88650",
+      "issues": []
+    },
+    {
+      "sample": "test-evidence/browser/fictional-eatif-workspace.json",
+      "schema": "workspace",
+      "passed": true,
+      "sha256": "a33a36669488b2d16ea1f42d69b4ea8fcbe61567a1d2db4a6cfff9dcb7d85c01",
+      "issues": []
+    },
+    {
+      "sample": "Missing obligation time scope rejected",
+      "schema": "graph",
+      "passed": true
+    },
+    {
+      "sample": "An authorised decision cannot be embedded in a computed result",
+      "schema": "graph",
+      "passed": true
+    },
+    {
+      "sample": "Empty RCEA workspace envelope rejected",
+      "schema": "workspace",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

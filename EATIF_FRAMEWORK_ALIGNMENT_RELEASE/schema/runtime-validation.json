@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "source_hashes": {
+    "src/product/eatif-domain.js": "4e61c386efee7a163b2044cbf6384d0105ac6f316dcf8900731d028903b5ccf3",
+    "src/product/eatif-policy.js": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700",
+    "src/product/workspace-recovery.js": "961d941a686a92a7cecff426c8b7aa33e6ebed64ca6418d6f38139284af4018d"
+  },
+  "samples": [
+    {
+      "sample": "oracle/fictional-rcea-cases.json",
+      "sha256": "fa28f21f61d39efb1e88ee3945a1cf6f558e2b0a8fefed257e7b987d7bcdfe68",
+      "checks": [
+        "RCEA domain validator"
+      ],
+      "passed": true
+    },
+    {
+      "sample": "oracle/fictional-case-c-revision.json",
+      "sha256": "ba782bb91ff23d6c8e1b3e2aa0b86ea88046568dbefb5a8323a2b8523a8f81a4",
+      "checks": [
+        "RCEA domain validator"
+      ],
+      "passed": true
+    },
+    {
+      "sample": "test-evidence/browser/fictional-eatif-workspace.json",
+      "sha256": "50bec42dae912692dcfe8da78aa39867e6214be4ed72a8b59012ad2b004a0f8d",
+      "checks": [
+        "Workspace transport",
+        "Legacy assessment parser",
+        "RCEA domain validator"
+      ],
+      "passed": true
+    }
+  ]
+}

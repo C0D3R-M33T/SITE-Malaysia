@@ -1,0 +1,182 @@
+{
+  "schema_version": "site.engineering.feature-register.v1",
+  "scope": "Local prototype implementation and evidence",
+  "features": [
+    {
+      "id": "F01",
+      "capability": "Study freeze and separate engineering checkout",
+      "status": "PASS",
+      "implementation": "Preserves the verified 224-member study artefact and uncommitted original work.",
+      "limitation": "Historical Finder housekeeping metadata changed before the new work; the study ZIP is intact.",
+      "report_number": "21"
+    },
+    {
+      "id": "F02",
+      "capability": "Dataset catalogue and adoption decisions",
+      "status": "PASS",
+      "implementation": "Machine and human registers describe source identities, fit, missingness and adoption.",
+      "limitation": "Terms and required permissions remain open for some historical files.",
+      "report_number": "06"
+    },
+    {
+      "id": "F03",
+      "capability": "Original score and rank preservation",
+      "status": "PASS",
+      "implementation": "Four original presets and their cell values independently reproduced.",
+      "limitation": "Weights and cutoff parameters remain experimental.",
+      "report_number": "09"
+    },
+    {
+      "id": "F04",
+      "capability": "Scoped mandatory constraints and readiness",
+      "status": "PASS",
+      "implementation": "Action policy reports alternative-level outcomes and supports reported, unknown, conditional, conflicting and qualifying states.",
+      "limitation": "Qualification relies on an entered reviewer record and source evidence.",
+      "report_number": "13"
+    },
+    {
+      "id": "F05",
+      "capability": "Versioned quantitative screening and sensitivity",
+      "status": "PARTIAL",
+      "implementation": "Published presets and reproducible exploratory parameter sweeps, removal and missingness tests.",
+      "limitation": "Custom transforms and weights are in offline configuration. The UI retains the published presets.",
+      "report_number": "12"
+    },
+    {
+      "id": "F06",
+      "capability": "Electricity, transmission and connection context",
+      "status": "PARTIAL",
+      "implementation": "Dated mapped lines and nearest distance by cell, alongside substations and provider verification enquiries.",
+      "limitation": "Topology, electrical routing, headroom and schedule require utility evidence.",
+      "report_number": "11"
+    },
+    {
+      "id": "F07",
+      "capability": "Four distinct flood products",
+      "status": "PASS",
+      "implementation": "Visible source-specific coverage and exposure, analyst filters, independent native-cell oracle.",
+      "limitation": "Hazard remains a parallel assessment; parcel-level or current risk information is external.",
+      "report_number": "10"
+    },
+    {
+      "id": "F08",
+      "capability": "Fibre, carriers and latency",
+      "status": "BLOCKED",
+      "implementation": "Explicit missing evidence and site/provider verification tasks.",
+      "limitation": "No qualified mapped pilot fibre route or verified service data.",
+      "report_number": "11"
+    },
+    {
+      "id": "F09",
+      "capability": "Water, terrain, environmental and parcel feasibility",
+      "status": "PARTIAL",
+      "implementation": "Source inventory, historical context and scoped investigation requirements.",
+      "limitation": "Definitive evidence and rights are missing for proposed site-level use.",
+      "report_number": "10"
+    },
+    {
+      "id": "F10",
+      "capability": "Project intelligence overview",
+      "status": "PASS",
+      "implementation": "Project requirements, calculated estimates and unresolved work are distinct.",
+      "limitation": "Detailed financing and site engineering belong to external studies.",
+      "report_number": "25"
+    },
+    {
+      "id": "F11",
+      "capability": "Map-led discovery",
+      "status": "PASS",
+      "implementation": "Cell search, shared A/B, manual selection, map context, score and flood support disclosures.",
+      "limitation": "Search uses known cell IDs, not external address geocoding.",
+      "report_number": "25"
+    },
+    {
+      "id": "F12",
+      "capability": "Compare executive evidence view",
+      "status": "PASS",
+      "implementation": "Action status, parcel scope, four product summaries and preserved source details.",
+      "limitation": "Legacy details remain lengthy by design.",
+      "report_number": "18"
+    },
+    {
+      "id": "F13",
+      "capability": "Facility and market directory",
+      "status": "PARTIAL",
+      "implementation": "Filterable preserved operator and facility context with source and coordinate limits.",
+      "limitation": "No confirmed census, live status ingestion or capacity aggregation.",
+      "report_number": "06"
+    },
+    {
+      "id": "F14",
+      "capability": "Enquiry workspace",
+      "status": "PASS",
+      "implementation": "Scoped suggested/manual tasks, role and evidence-review metadata, filters and search.",
+      "limitation": "Task review and source validation remain distinct; no external transmission.",
+      "report_number": "13"
+    },
+    {
+      "id": "F15",
+      "capability": "Assessment changes and history",
+      "status": "PARTIAL",
+      "implementation": "Field comparisons, source staleness and historical reasoning remain accessible.",
+      "limitation": "Legacy snapshots do not package the new framework-settings policy history.",
+      "report_number": "13"
+    },
+    {
+      "id": "F16",
+      "capability": "Fictional screening workflow",
+      "status": "PASS",
+      "implementation": "Explicitly fictional, with comparable areas and human-review boundary.",
+      "limitation": "Scripted study fixture remains separate from analyst judgement.",
+      "report_number": "02"
+    },
+    {
+      "id": "F17",
+      "capability": "Professional reports",
+      "status": "PARTIAL",
+      "implementation": "Current brief, preserved calculation report, historical memorandum and assessment appendix.",
+      "limitation": "Standalone specialist template families remain future presentation work.",
+      "report_number": "25"
+    },
+    {
+      "id": "F18",
+      "capability": "Workspace import, backup and restore",
+      "status": "PASS",
+      "implementation": "Preview, schema validation, versioned transport, remapped identity links, opt-in optimistic local backup.",
+      "limitation": "Recovery creates independent IDs and depends on profile retention.",
+      "report_number": "04"
+    },
+    {
+      "id": "F19",
+      "capability": "Build, security and governance",
+      "status": "PARTIAL",
+      "implementation": "Local detached builds, package rules, explicit map networking, checked imports and safe text output.",
+      "limitation": "Public deployment and independent hosting/privacy audit are outstanding.",
+      "report_number": "19"
+    },
+    {
+      "id": "F20",
+      "capability": "DSR and empirical validation",
+      "status": "PARTIAL",
+      "implementation": "Original requirements and revised design mechanisms trace to executed tests.",
+      "limitation": "Theoretical and professional validity require external evaluation.",
+      "report_number": "14"
+    },
+    {
+      "id": "F21",
+      "capability": "Performance and device coverage",
+      "status": "PARTIAL",
+      "implementation": "Local build, load, export and single-user Chrome metrics across tested layouts.",
+      "limitation": "Multi-user, wider browsers, accessibility conformance and geographic scale are untested.",
+      "report_number": "20"
+    },
+    {
+      "id": "F22",
+      "capability": "Portable engineering review",
+      "status": "PASS",
+      "implementation": "Numbered reports, machine registers and verified archive manifest.",
+      "limitation": "The review archive excludes executable build payloads and restricted datasets.",
+      "report_number": "24"
+    }
+  ]
+}

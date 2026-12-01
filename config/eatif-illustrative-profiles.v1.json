@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "site.eatif.illustrative-profiles.v1",
+  "policyVersion": "site.eatif.policy.provisional.v2",
+  "specificationSha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "researchStatus": "Provisional illustrative profiles. Configure action obligations and document authority for each case.",
+  "defaults": {
+    "allowsAny": false,
+    "allowsConditionalReview": false
+  },
+  "qualificationDimensions": [
+    "authority",
+    "provenance",
+    "currency",
+    "geographic",
+    "project",
+    "metric",
+    "method",
+    "completeness",
+    "relevance",
+    "review",
+    "rights"
+  ],
+  "profiles": [
+    {
+      "id": "A1",
+      "label": "Initial opportunity exploration",
+      "framing": "Define the objective and a plausible regional alternative.",
+      "external": false
+    },
+    {
+      "id": "A2",
+      "label": "Preliminary information gathering",
+      "framing": "Define the verification questions and identify responsible actors.",
+      "external": false
+    },
+    {
+      "id": "A3",
+      "label": "Detailed due diligence",
+      "framing": "Identify the site or record an explicitly limited investigation scope, and define the investigation plan.",
+      "external": false
+    },
+    {
+      "id": "A4",
+      "label": "Engineering feasibility investigation",
+      "framing": "Specify the technical questions and identify a competent referral.",
+      "external": false
+    },
+    {
+      "id": "A5",
+      "label": "Commercial and regulatory investigation",
+      "framing": "Specify the commercial and institutional questions and identify relevant referrals.",
+      "external": false
+    },
+    {
+      "id": "A6",
+      "label": "Referral for formal management review",
+      "framing": "List the action obligations and disclose all material gaps. Discussion can record those gaps.",
+      "external": false
+    },
+    {
+      "id": "A7",
+      "label": "Acquisition, financing or construction authorisation",
+      "framing": "Refer the commitment to the competent external governance process.",
+      "external": true
+    }
+  ]
+}

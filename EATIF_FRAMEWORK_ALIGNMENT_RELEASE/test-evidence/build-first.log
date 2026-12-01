@@ -1,0 +1,6 @@
+
+> site-malaysia@2.1.1-alpha.1 build
+> python3 tools/build.py
+
+Built S.I.T.E. Malaysia 2.1.1-alpha.1: 103 files, 50.90 MiB
+Output: <eatif-worktree>/dist

@@ -1,0 +1,52 @@
+{
+  "schema_version": "site.eatif.worksheet-browser-checks.v1",
+  "browser": "Chrome/158.0.8127.37",
+  "started_at_utc": "2026-11-25T20:25:55.662Z",
+  "finished_at_utc": "2026-11-25T20:25:56.616Z",
+  "stylesheet_and_document_sha256": "2b59e9943b1bca87db5dbaf44a4f6380f9ef0958d05f2c3aafb5853075e63ce2",
+  "status": "PASS",
+  "method": "Real Chrome over DevTools Protocol with file navigation, actual download/import, and PDF print output.",
+  "http_requests": 0,
+  "checks": [
+    {
+      "name": "The browser opens the standalone local file with the exact neutral blank data",
+      "status": "PASS"
+    },
+    {
+      "name": "Additional entries support separate records and retain zero as a literal",
+      "status": "PASS"
+    },
+    {
+      "name": "The export downloads versioned JSON with input text and no data submission",
+      "status": "PASS"
+    },
+    {
+      "name": "The exported file reopens with both entries and decisions stay blank",
+      "status": "PASS"
+    },
+    {
+      "name": "A wrong-version import leaves entered records unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "An oversized import is rejected and leaves the workspace unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "A replacement may be cancelled without losing edits",
+      "status": "PASS"
+    },
+    {
+      "name": "Printing renders the complete by-section content as literal text",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile width preserves access to every labelled field without horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "No external browser requests or uncaught errors were observed",
+      "status": "PASS"
+    }
+  ]
+}

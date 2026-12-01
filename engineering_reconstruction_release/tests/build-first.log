@@ -1,0 +1,6 @@
+
+> site-malaysia@2.1.0-alpha.1 build
+> python3 tools/build.py
+
+Built S.I.T.E. Malaysia 2.1.0-alpha.1: 97 files, 50.78 MiB
+Output: <engineering-worktree>/dist

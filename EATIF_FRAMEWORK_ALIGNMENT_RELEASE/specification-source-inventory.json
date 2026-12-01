@@ -1,0 +1,47 @@
+{
+  "inventory_date_local": "2026-11-26",
+  "source": {
+    "filename": "EATIF_Framework_Specification_and_Theoretical_Development_Report_v0.1.docx",
+    "expected_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "verified_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "status": "VERIFIED",
+    "bytes": 56964,
+    "original_local_location": "SITE_Malaysia_Engineering/EATIF_Framework_Specification_and_Theoretical_Development_Report_v0.1.docx",
+    "version": "0.1",
+    "document_date_malaysia": "2026-11-26",
+    "inspection": "Read-only paragraph and table-cell extraction from word/document.xml. Section references follow the document\u2019s numbering."
+  },
+  "engineering_brief": {
+    "sha256": "be17f8ef75064b53b6c1c1cda45d2e0ac762651873ad06cd166ae32c62d556d7",
+    "status": "AVAILABLE",
+    "scope": "User-supplied summaries and executable requirements"
+  },
+  "searched": [
+    {
+      "scope": "Project and thesis area",
+      "method": "61 DOCX file byte identities, including renamed files. ZIP member names in 18 project archives.",
+      "matching_source": null
+    },
+    {
+      "scope": "User Desktop, Documents, Downloads and Codex attachments",
+      "method": "File-name enumeration using EATIF, theoretical development and framework specification names.",
+      "matching_source": null
+    },
+    {
+      "scope": "Local user Spotlight index",
+      "method": "Metadata filename search using EATIF.",
+      "matching_source": null
+    },
+    {
+      "scope": "Locally mounted Google Drive and iCloud Documents roots",
+      "method": "Name matching for EATIF, theoretical development and framework specification. This excludes remote-only material not represented in local mounts.",
+      "matching_source": null
+    },
+    {
+      "scope": "User-supplied file in original engineering copy after initial search",
+      "method": "Verified exact byte digest. Read the document content after verification.",
+      "matching_source": "EATIF_Framework_Specification_and_Theoretical_Development_Report_v0.1.docx"
+    }
+  ],
+  "limit": "The initial lookup had no match. The user subsequently supplied the exact DOCX. Byte identity holds separately from academic approval and external release rights."
+}

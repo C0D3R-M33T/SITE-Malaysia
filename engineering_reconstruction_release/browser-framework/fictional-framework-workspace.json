@@ -1,0 +1,51 @@
+{
+  "schema_version": "site.engineering.workspace.v1",
+  "assessment_workspace_json": "{\n  \"schema_version\": \"site.analyst.assessment-workspace.v1\",\n  \"workspace_id\": \"assessment-workspace-dadc22f3608044428bfabe3c5190b2a1\",\n  \"active_project_id\": \"3602aa76-461f-475f-8f4a-be9253b223de\",\n  \"projects\": [\n    {\n      \"project\": {\n        \"schema_version\": \"site.operator.project.v1\",\n        \"project_id\": \"3602aa76-461f-475f-8f4a-be9253b223de\",\n        \"fictional\": true,\n        \"identity\": {\n          \"name\": \"FICTIONAL framework check\",\n          \"category\": \"unspecified\",\n          \"development_type\": \"unspecified\",\n          \"commissioning_year\": null,\n          \"preferred_state\": \"\",\n          \"description\": \"\"\n        },\n        \"electrical\": {\n          \"it_design_load_mw\": null,\n          \"peak_facility_demand_mw\": null,\n          \"requested_grid_connection_mw\": 60,\n          \"contracted_utility_capacity_mw\": null,\n          \"redundancy_preference\": \"\",\n          \"preferred_connection_voltage_kv\": null,\n          \"annual_average_utilisation_pct\": null,\n          \"annual_pue\": null,\n          \"onsite_renewable_capacity_mw\": null,\n          \"onsite_renewable_annual_mwh\": null,\n          \"backup_generation_capacity_mw\": null\n        },\n        \"water\": {\n          \"average_daily_demand_m3\": null,\n          \"peak_daily_supply_m3\": null,\n          \"annual_wue_l_per_kwh\": null,\n          \"preferred_sources\": [],\n          \"minimum_reclaimed_share_pct\": null,\n          \"cooling_water_quality\": \"\",\n          \"supply_redundancy\": \"\"\n        },\n        \"cooling\": {\n          \"system_type\": \"undecided\",\n          \"operating_conditions\": \"\",\n          \"redundancy_requirements\": \"\",\n          \"efficiency_assumptions\": \"\"\n        },\n        \"telecom\": {\n          \"minimum_carrier_count\": null,\n          \"route_diversity_requirements\": \"\",\n          \"latency_requirement_ms\": null,\n          \"redundancy_preference\": \"\"\n        },\n        \"land\": {\n          \"required_area_ha\": null,\n          \"expansion_area_ha\": null,\n          \"phase_count\": null,\n          \"phases\": []\n        },\n        \"selected_cells\": {\n          \"A\": \"JNS-00614\",\n          \"B\": null\n        }\n      },\n      \"register\": {\n        \"schema_version\": \"site.due_diligence.register.v1\",\n        \"project_id\": \"3602aa76-461f-475f-8f4a-be9253b223de\",\n        \"tasks\": [\n          {\n            \"schema_version\": \"site.due_diligence.task.v1\",\n            \"task_id\": \"task-4ee130ca59334ffa9cfc86b5b4754387\",\n            \"project_id\": \"3602aa76-461f-475f-8f4a-be9253b223de\",\n            \"scenario_reference\": \"FICTIONAL framework check\",\n            \"origin\": \"manual\",\n            \"scope\": \"A\",\n            \"linked_cell_id\": \"JNS-00614\",\n            \"domain\": \"electricity\",\n            \"requirement_key\": \"framework.v1/electricity\",\n            \"title\": \"Verify electricity serviceability\",\n            \"information_needed\": \"Obtain dated confirmation for the parcel, requested deliverable capacity, connection date, reinforcement and reliability conditions. Triggered by the evidence state further specialist verification required.\",\n            \"reason\": \"Analyst-defined preliminary due-diligence enquiry.\",\n            \"available_evidence_summary\": \"No mapped finding is assigned to this manual enquiry.\",\n            \"unresolved_fact\": \"Define and obtain project-specific information from an appropriate provider, authority or specialist.\",\n            \"suggested_role\": \"Electricity network operator and electrical engineer\",\n            \"dependency_snapshot\": {\n              \"requirements\": {\n                \"identity\": {\n                  \"category\": \"unspecified\",\n                  \"development_type\": \"unspecified\",\n                  \"commissioning_year\": null\n                },\n                \"electrical\": {\n                  \"it_design_load_mw\": null,\n                  \"peak_facility_demand_mw\": null,\n                  \"requested_grid_connection_mw\": 42,\n                  \"contracted_utility_capacity_mw\": null,\n                  \"redundancy_preference\": \"\",\n                  \"preferred_connection_voltage_kv\": null,\n                  \"annual_average_utilisation_pct\": null,\n                  \"annual_pue\": null,\n                  \"onsite_renewable_capacity_mw\": null,\n                  \"onsite_renewable_annual_mwh\": null,\n                  \"backup_generation_capacity_mw\": null\n                },\n                \"water\": null,\n                \"cooling\": null,\n                \"telecom\": null,\n                \"land\": {\n                  \"required_area_ha\": null,\n                  \"expansion_area_ha\": null,\n                  \"phase_count\": null,\n                  \"phases\": []\n                },\n                \"preferred_state\": null\n              },\n              \"cell\": {\n                \"scope\": \"A\",\n                \"selected_cell_id\": \"JNS-00614\",\n                \"state\": \"Johor\"\n              },\n              \"sources\": {\n                \"grid_sha256\": \"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\",\n                \"grid_version\": \"v1.1-7abe2c41fdddedb7\",\n                \"phase2b_run_id\": null,\n                \"context_json\": \"{\\\"boundaries\\\":{\\\"file\\\":\\\"data_cache/states_adm1.geojson\\\",\\\"file_sha256\\\":\\\"de8b44337315de60019951d76744765ebdd5efc9c5823e0933b4dc15a0ed20d4\\\",\\\"provider_reference\\\":\\\"https://www.geoboundaries.org/\\\",\\\"url\\\":\\\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1.geojson\\\"},\\\"power_and_roads\\\":{\\\"file\\\":\\\"data_cache/osm_pilot.json\\\",\\\"file_sha256\\\":\\\"42471e39d9832235e7d64b92cb69e63af0378107dda5085ca26358b294a3d497\\\",\\\"provider_reference\\\":\\\"https://www.openstreetmap.org/about\\\",\\\"url\\\":\\\"https://overpass.private.coffee/api/interpreter\\\"}}\",\n                \"products\": []\n              },\n              \"evidence\": {\n                \"requirement_key\": \"framework.v1/electricity\",\n                \"row_status\": null,\n                \"requirement_value_json\": \"{}\",\n                \"evidence_json\": \"{\\\"power_km\\\":7.403219514651161,\\\"row\\\":[]}\",\n                \"finding\": \"\",\n                \"verification\": [],\n                \"source_product_id\": null\n              }\n            },\n            \"responsible_organisation\": \"\",\n            \"assigned_contact\": \"\",\n            \"enquiry_status\": \"not_requested\",\n            \"evidence_status\": \"not_assessed\",\n            \"request_date\": null,\n            \"follow_up_date\": null,\n            \"response_date\": null,\n            \"analyst_notes\": \"\",\n            \"evidence_review_notes\": \"\",\n            \"not_applicable_reason\": \"\",\n            \"manual_review_reason\": \"\",\n            \"evidence_references\": [],\n            \"priority\": \"none\",\n            \"archived\": false,\n            \"created_at\": \"2026-11-25T18:32:54Z\",\n            \"updated_at\": \"2026-11-25T18:32:54Z\",\n            \"review_history\": []\n          }\n        ]\n      },\n      \"assessments\": []\n    }\n  ]\n}\n",
+  "framework_settings": [
+    {
+      "project_id": "3602aa76-461f-475f-8f4a-be9253b223de",
+      "state": {
+        "schemaVersion": "site.framework.settings.v1",
+        "stage": "formal_review",
+        "additionalRequirements": [],
+        "targets": {
+          "A": {
+            "cellId": "JNS-00614",
+            "reference": "FICTIONAL parcel 91"
+          }
+        },
+        "findings": [
+          {
+            "id": "f83ab6d0-4fe8-42dc-8d71-8b8aa03f6678",
+            "scope": "A",
+            "cellId": "JNS-00614",
+            "requirementId": "electricity",
+            "target": "FICTIONAL parcel 91",
+            "outcome": "not_satisfied",
+            "classification": "externally_verified",
+            "reviewState": "reviewed",
+            "verificationStatus": "verified",
+            "recordedAt": "2026-11-26",
+            "supersedes": null,
+            "context": "{\"identity\":{\"category\":\"unspecified\",\"commissioning_year\":null,\"development_type\":\"unspecified\",\"preferred_state\":\"\"},\"sections\":{\"electrical\":{\"annual_average_utilisation_pct\":null,\"annual_pue\":null,\"backup_generation_capacity_mw\":null,\"contracted_utility_capacity_mw\":null,\"it_design_load_mw\":null,\"onsite_renewable_annual_mwh\":null,\"onsite_renewable_capacity_mw\":null,\"peak_facility_demand_mw\":null,\"preferred_connection_voltage_kv\":null,\"redundancy_preference\":\"\",\"requested_grid_connection_mw\":42},\"land\":{\"expansion_area_ha\":null,\"phase_count\":null,\"phases\":[],\"required_area_ha\":null}},\"sources\":{\"grid\":{\"cell_count\":1144,\"crs\":\"EPSG:3375\",\"sha256\":\"7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5\",\"version\":\"v1.1-7abe2c41fdddedb7\"},\"powerAndRoads\":{\"file\":\"data_cache/osm_pilot.json\",\"file_sha256\":\"42471e39d9832235e7d64b92cb69e63af0378107dda5085ca26358b294a3d497\",\"provider_reference\":\"https://www.openstreetmap.org/about\",\"url\":\"https://overpass.private.coffee/api/interpreter\"}}}",
+            "source": "FICTIONAL provider <test reference>",
+            "sourceDate": "2026-01-01",
+            "observationPeriod": "",
+            "retrievedOn": "",
+            "spatialScope": "FICTIONAL parcel 91",
+            "units": "",
+            "method": "",
+            "limitations": "",
+            "reviewer": "FICTIONAL grid engineer",
+            "basis": "FICTIONAL shortfall for review.",
+            "integrity": "",
+            "credibility": "FICTIONAL provider example",
+            "completeness": "Covers scope and demand",
+            "relevance": "Matches the exact proposed site and connection",
+            "linkedEnquiryId": "task-4ee130ca59334ffa9cfc86b5b4754387"
+          }
+        ]
+      }
+    }
+  ]
+}

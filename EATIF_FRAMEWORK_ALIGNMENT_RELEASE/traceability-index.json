@@ -1,0 +1,210 @@
+{
+  "schema": "eatif.traceability-index.v1",
+  "source": {
+    "version": "0.1",
+    "sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "principles_section": 10,
+    "acceptance_section": 13
+  },
+  "note": "Per-ID mappings allocate observable evidence within the authoritative grouped requirements. See release acceptance for outcomes.",
+  "authoritative_acceptance_groups": [
+    {
+      "first_id": "FA01",
+      "last_id": "FA02",
+      "title": "Explicit RCEA",
+      "priority": "P0"
+    },
+    {
+      "first_id": "FA03",
+      "last_id": "FA04",
+      "title": "Historical policy",
+      "priority": "P0"
+    },
+    {
+      "first_id": "FA05",
+      "last_id": "FA07",
+      "title": "Evidence and authority",
+      "priority": "P0"
+    },
+    {
+      "first_id": "FA08",
+      "last_id": "FA11",
+      "title": "Verification and outputs",
+      "priority": "P1"
+    },
+    {
+      "first_id": "FA12",
+      "last_id": "FA14",
+      "title": "Reproducibility",
+      "priority": "P0"
+    }
+  ],
+  "principles": [
+    {
+      "id": "DP01",
+      "exact_label": "Decision first",
+      "warrant": "Decision Quality and NZTA decision-led practice",
+      "requirement": "§§1, 6–7. Frame objective, alternative, scope and contemplated action before indicators.",
+      "observable_mechanism_and_evidence": "A versioned action anchors each assessment. Inspect missing-action, missing-scope and missing-authority cases. [Policy](06_ACTION_POLICY_AND_DECISION_RULES.md)",
+      "research_limit": "Whether users can frame a viable action remains untested."
+    },
+    {
+      "id": "DP02",
+      "exact_label": "Separate assessment dimensions",
+      "warrant": "Front-end governance and decision analysis",
+      "requirement": "§§3, 6. Keep preferences, critical obligations, sufficiency and authority separate.",
+      "observable_mechanism_and_evidence": "Compare the regional experimental index with independent obligation results. Check score-independence and external referral. [Oracle](10_INDEPENDENT_FRAMEWORK_ORACLE.md)",
+      "research_limit": "Comprehension and resistance to rank anchoring require professional evaluation."
+    },
+    {
+      "id": "DP03",
+      "exact_label": "Explicit claims",
+      "warrant": "Assurance cases",
+      "requirement": "§§4–5. State separate, testable propositions with scope and conditions.",
+      "observable_mechanism_and_evidence": "Claim revisions link to the exact requirements and affected facets. Cases A/B distinguish mapped proximity from scoped serviceability. [Domain model](04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md)",
+      "research_limit": "Users' ability to partition compound requirements remains to be studied."
+    },
+    {
+      "id": "DP04",
+      "exact_label": "Qualified links",
+      "warrant": "Contextual information quality",
+      "requirement": "§§4–5. Record evidence-to-claim argument and review.",
+      "observable_mechanism_and_evidence": "Link-level role, rationale and adequacy support multiple evidence records per claim. Test link reuse and scope mismatch. [Claim semantics](05_CLAIM_EVIDENCE_SEMANTICS.md)",
+      "research_limit": "Source identity and policy qualification carry different evidential meaning from independent authentication."
+    },
+    {
+      "id": "DP05",
+      "exact_label": "Preserve critical gaps",
+      "warrant": "Infrastructure preparation and assurance",
+      "requirement": "§§5–6. Mandatory unresolved requirements cannot be compensated through preferences.",
+      "observable_mechanism_and_evidence": "Record a status vector with unknowns, contradictions and conflicts. Test effects on mandatory obligation status. [Oracle](10_INDEPENDENT_FRAMEWORK_ORACLE.md)",
+      "research_limit": "Observe whether users recognise omitted material evidence in formative tasks."
+    },
+    {
+      "id": "DP06",
+      "exact_label": "Distribute responsibilities",
+      "warrant": "Resource dependence and knowledge boundaries",
+      "requirement": "§§2, 7–8. Assign holder, reviewer, investigator and authority roles.",
+      "observable_mechanism_and_evidence": "Track verification and documentary authority separately. Inspect scope and delegation acceptance tests. [Governance](07_GOVERNANCE_AND_AUTHORITY_MODEL.md)",
+      "research_limit": "Actual organisational delegations remain external."
+    },
+    {
+      "id": "DP07",
+      "exact_label": "Prioritise enquiry",
+      "warrant": "Information value and real-options logic",
+      "requirement": "§§2, 6–7. Record decision materiality, timing and costs.",
+      "observable_mechanism_and_evidence": "Verification tasks record priority rationale and preserve task progress separately from claim review. [Domain model](04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md)",
+      "research_limit": "Qualitative priority is a recorded judgement. Effects on expenditure or efficiency remain untested."
+    },
+    {
+      "id": "DP08",
+      "exact_label": "Action-specific sufficiency",
+      "warrant": "Front-end governance and staged investment",
+      "requirement": "§§6–7. Obligation set and criticality vary with the action.",
+      "observable_mechanism_and_evidence": "Evaluate targeted action revisions using explicit ALL or permitted ANY. Check early investigation eligibility and more consequential gaps. [Policy](06_ACTION_POLICY_AND_DECISION_RULES.md)",
+      "research_limit": "Illustrative action eligibility and policies require approval for formative use."
+    },
+    {
+      "id": "DP09",
+      "exact_label": "Preserve decision record",
+      "warrant": "Decision Quality",
+      "requirement": "§§7–8. Record human rationale, evidence basis, dissent and authority.",
+      "observable_mechanism_and_evidence": "Preserve prospective snapshot context and separate documentary decision records. Test historic rendering after live edits and round trips. [History](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md)",
+      "research_limit": "Local preservation has no authenticated organisational custody."
+    },
+    {
+      "id": "DP10",
+      "exact_label": "Reassess on change",
+      "warrant": "Requirements and governance practice",
+      "requirement": "§§7–8. Version linked obligations and assess impact.",
+      "observable_mechanism_and_evidence": "Compare changed requirements and evidence dependencies, retain earlier reasoning and link successor assessments. [History](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md)",
+      "research_limit": "Organisations still need reassessment owners and closure procedures."
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "FA01",
+      "group": "Explicit RCEA",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Unique, project-scoped claim revisions relate to the exact requirement revisions they assess. [Domain model](04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md)"
+    },
+    {
+      "id": "FA02",
+      "group": "Explicit RCEA",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Many-to-many evidence arguments, action obligations and proxy/serviceability distinction. [Oracle](10_INDEPENDENT_FRAMEWORK_ORACLE.md)"
+    },
+    {
+      "id": "FA03",
+      "group": "Historical policy",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "A prospective snapshot captures the exact action, policy, findings, claims, evidence and evidence links. [History](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md)"
+    },
+    {
+      "id": "FA04",
+      "group": "Historical policy",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Historical report uses snapshot context when current records change, with incomplete status for applicable older records. [History](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md)"
+    },
+    {
+      "id": "FA05",
+      "group": "Evidence and authority",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Distinguish reviewer assertions, policy-qualified evidence and independent authentication. [Claim semantics](05_CLAIM_EVIDENCE_SEMANTICS.md)"
+    },
+    {
+      "id": "FA06",
+      "group": "Evidence and authority",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Disclose narrow index scope and keep it distinct from contemplated action sufficiency and readiness. [Scientific regression](09_SCIENTIFIC_REGRESSION_REPORT.md)"
+    },
+    {
+      "id": "FA07",
+      "group": "Evidence and authority",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Define contemplated action and decision authority, with documentary decisions separate from machine assessment. [Governance](07_GOVERNANCE_AND_AUTHORITY_MODEL.md)"
+    },
+    {
+      "id": "FA08",
+      "group": "Verification and outputs",
+      "priority": "P1",
+      "observable_mechanism_and_evidence": "Link verification tasks to claims and obligations, with assigned responsibility. [Domain model](04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md)"
+    },
+    {
+      "id": "FA09",
+      "group": "Verification and outputs",
+      "priority": "P1",
+      "observable_mechanism_and_evidence": "Retain multiple qualifying, contrary and contextual sources. [Claim semantics](05_CLAIM_EVIDENCE_SEMANTICS.md)"
+    },
+    {
+      "id": "FA10",
+      "group": "Verification and outputs",
+      "priority": "P1",
+      "observable_mechanism_and_evidence": "Show the affected obligations and change in evidential basis. [History](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md)"
+    },
+    {
+      "id": "FA11",
+      "group": "Verification and outputs",
+      "priority": "P1",
+      "observable_mechanism_and_evidence": "Provide a standalone and portable RCEA worksheet and structured export. [Worksheet](14_EATIF_MANUAL_WORKSHEET_GUIDE.md)"
+    },
+    {
+      "id": "FA12",
+      "group": "Reproducibility",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Preserve the original baseline and pin isolated source, build, model, dataset and policy identities. [Identities](01_BASELINE_AND_VERSION_IDENTITIES.md)"
+    },
+    {
+      "id": "FA13",
+      "group": "Reproducibility",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Record current independent regression and oracle checks, with failed and blocked results preserved. [Scientific checks](09_SCIENTIFIC_REGRESSION_REPORT.md), [browser checks](11_FUNCTIONAL_AND_BROWSER_TEST_REPORT.md)"
+    },
+    {
+      "id": "FA14",
+      "group": "Reproducibility",
+      "priority": "P0",
+      "observable_mechanism_and_evidence": "Identify the evaluation protocol and fictional cases under the separate technical research freeze status. [Evaluation preparation](15_RESEARCH_EVALUATION_PREPARATION.md), [freeze manifest](18_RESEARCH_FREEZE_MANIFEST.md)"
+    }
+  ]
+}

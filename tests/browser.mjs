@@ -54,6 +54,8 @@ try {
  await nav('overview','estimates');await check('Resource estimates are accessible in Overview',`ProductExperienceApp.getSubview('overview')==='estimates'`);
  await nav('explore','areas');
  await check('First Explore view uses actual analytical coverage',`(()=>{const p=JSON.parse(document.getElementById('site-evidence-data').textContent),m=SiteExplorerV4App.map,b=p.geography.study_bounds;return {passed:m.getZoom()>=6&&m.getZoom()<=11&&m.getBounds().contains([b[1],b[0]])&&m.getBounds().contains([b[3],b[2]]),zoom:m.getZoom(),center:m.getCenter(),study_bounds:b};})()`);
+ await check('Basemap is disabled until the user opts in', "!document.getElementById('layer-basemap').checked");
+ await c.control('layer-basemap', true);
  await c.waitFor('document.querySelectorAll(".leaflet-tile-loaded").length>0',15000);report.live_osm_tiles_verified=true;
  await check('Experimental index colours start off without hiding selectable cells',`!document.getElementById('layer-grid').checked&&SiteExplorerV4App.map.hasLayer(SiteExplorerV4App.layers.grid)`);
  await c.control('layer-grid',true);await check('Original experimental colours can be explicitly enabled',`document.getElementById('layer-grid').checked&&document.getElementById('dd-colour-note').textContent.includes('colours shown')`);await c.control('layer-grid',false);
@@ -233,7 +235,7 @@ try {
  await c.click('#product-automate');
  const demoReady = `ProductExperienceApp.getView() === 'reports' &&
    !document.getElementById('product-automation-result').hidden &&
-   document.getElementById('product-decision-brief').contentDocument?.querySelector('h1')?.textContent === 'Investigate JNS-01124 first' &&
+   document.getElementById('product-decision-brief').contentDocument?.querySelector('h1')?.textContent === 'Compare two screening areas' &&
    !document.getElementById('product-automation-print').disabled`;
  await c.waitFor(demoReady, 40000);
  const demoId = await c.evaluate('OperatorPlannerApp.getActiveId()');
@@ -254,7 +256,7 @@ try {
    const frame = document.getElementById('product-decision-brief');
    const doc = frame.contentDocument;
    const text = doc.body.innerText;
-   return text.includes('0.90 points') && text.includes('JNS-01093 as the fallback') &&
+   return text.includes('0.90 points') && text.includes('JNS-01093') && text.includes('human reviewer decides') &&
      text.includes('River flood models cover only part of JNS-01124') &&
      text.trim().split(/\\s+/).length < 220 &&
      doc.documentElement.scrollWidth <= frame.clientWidth &&

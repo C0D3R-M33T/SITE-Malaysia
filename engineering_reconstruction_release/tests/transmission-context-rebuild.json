@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "executed_on": "2026-11-26 Asia/Kuala_Lumpur",
+  "method": "Regenerated derivative into a temporary directory and verified byte identity with cmp",
+  "sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f",
+  "feature_count": 737,
+  "cell_count": 1144
+}

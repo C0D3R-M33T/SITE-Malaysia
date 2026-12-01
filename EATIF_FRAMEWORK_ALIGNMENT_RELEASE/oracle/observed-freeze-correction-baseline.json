@@ -1,0 +1,31 @@
+{
+  "software": "2.1.1-alpha.1",
+  "policy": "site.eatif.policy.provisional.v1",
+  "baseline": "evidential_basis_supported_for_review",
+  "preregistration_sha256": "0e42bf446b8efc8d8b10793be0cba64dea7f3b9e54f08e2510248ab375445947",
+  "policy_sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700",
+  "domain_sha256": "4e61c386efee7a163b2044cbf6384d0105ac6f316dcf8900731d028903b5ccf3",
+  "observed": [
+    {
+      "id": "F01",
+      "validated": true,
+      "result": "evidential_basis_supported_for_review",
+      "blockers": [],
+      "defectReproduced": true
+    },
+    {
+      "id": "F02",
+      "validated": true,
+      "result": "evidential_basis_supported_for_review",
+      "blockers": [],
+      "defectReproduced": true
+    },
+    {
+      "id": "F03",
+      "validated": true,
+      "result": "evidential_basis_supported_for_review",
+      "blockers": [],
+      "defectReproduced": true
+    }
+  ]
+}

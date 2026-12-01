@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data, assumptions, technical verification and decision rules behind the S.I.T.E. Malaysia research prototype.">
+  <title>Data and methods | S.I.T.E. Malaysia</title>
+  <link rel="stylesheet" href="methods.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to data and methods</a>
+  <header class="top">
+    <div class="page top-inner">
+      <a class="brand" href="../index.html">S.I.T.E. Malaysia</a>
+      <nav aria-label="Project resources">
+        <a href="../index.html">Open the tool</a>
+        <a href="../handbook/index.html">Handbook</a>
+        <a href="../handbook/walkthrough/index.html">Screenshot walkthrough</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page layout">
+    <aside class="contents">
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#scope">Study scope</a></li>
+          <li><a href="#sources">Data and provenance</a></li>
+          <li><a href="#screening">Map screening</a></li>
+          <li><a href="#flood">Modelled flooding</a></li>
+          <li><a href="#resources">Power, water and connectivity</a></li>
+          <li><a href="#eatif">EATIF and evidence</a></li>
+          <li><a href="#assessments">Current and historical assessments</a></li>
+          <li><a href="#validation">Verification and limitations</a></li>
+          <li><a href="#reproduction">Reproduction and preservation</a></li>
+          <li><a href="#governance">Use, privacy and outstanding approvals</a></li>
+          <li><a href="#references">References and research records</a></li>
+        </ol>
+      </nav>
+    </aside>
+    <main id="main-content">
+      <div class="intro">
+        <p class="version">Research candidate 2.1.2-alpha.1</p>
+        <h1>Data and methods</h1>
+        <p class="lede">How the tool compares areas, describes evidence and records what an analyst still needs to find out.</p>
+        <p>If you are new, start with the handbook and screenshot walkthrough to learn where to click. Use this page to find out what a number or assessment means, where it came from and how to reproduce it.</p>
+      </div>
+
+      <section id="scope" aria-labelledby="scope-title">
+        <h2 id="scope-title">Study scope</h2>
+        <p>S.I.T.E. Malaysia is a research prototype for exploring data centre siting questions in <strong>Johor and Negeri Sembilan</strong>. A map cell is a broad area to investigate. Early screening compares three geographic indicators. A separate evidence workflow lets analysts frame a proposed action, examine the backing for it and record who has authority to review it.</p>
+        <dl class="terms">
+          <div><dt>Screening answers</dt><dd>Which areas rise to the top under these selected indicators and weights?</dd></div>
+          <div><dt>Evidence review answers</dt><dd>What evidence supports or challenges this exact claim, and what can be referred for review?</dd></div>
+          <div><dt>Due diligence asks</dt><dd>What must a competent person verify about the parcel, hazards, services, costs, rights and approvals?</dd></div>
+        </dl>
+        <p>The score, flood overlays, operator estimates and EATIF assessment are distinct outputs. A highly ranked cell can still have unknown flood coverage or an unsupported mandatory claim. Parcel due diligence and the decision to commit belong to the relevant professional and authorised organisation.</p>
+        <p>The 2.1.2-alpha.1 candidate corrects current assessment dependency checks while preserving the screening science and captured historical results. The documentation refresh, <code>2.1.2-alpha.1-docs.1</code>, uses the same analytical models and assessment policy and includes updated help and navigation. The research candidate remains local, with academic and governance requirements outstanding. <a href="../docs/EATIF_RELEASE_STATUS.json">Read the frozen release status</a> · <a href="../build-manifest.json">Identify this built copy</a>.</p>
+      </section>
+
+      <section id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Data and provenance</h2>
+        <p>Each row explains what is represented and where it enters the tool. Use the source catalogue for the corresponding source references, dates, licence fields and provenance notes. Different datasets have different effective dates and units. <a href="../docs/SOURCE_CATALOGUE.json">Read the machine-readable source catalogue</a>.</p>
+        <div class="table-scroll" role="region" aria-label="Data source table" tabindex="0">
+          <table>
+            <caption>Released inputs and contextual layers</caption>
+            <thead><tr><th scope="col">Source and vintage</th><th scope="col">Where it is used</th><th scope="col">What to keep in mind</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">geoBoundaries, Malaysia ADM1</th><td>Johor and Negeri Sembilan boundaries. The pinned layer represents 2017, with a December 2023 build. Boundaries define the study mask and cell clipping.</td><td>Approximated administrative geometry, with rights tracked for the exact pinned file. The source catalogue identifies OpenStreetMap/Wambacher and ODbL 1.0 for that file. <a href="https://doi.org/10.1371/journal.pone.0231866">Published geoBoundaries method</a>.</td></tr>
+              <tr><th scope="row">OpenStreetMap, Overpass extraction of 25 October 2026</th><td>Three major road classes and mapped substations furnish two score indicators. The local extraction has 11,712 major-road features and 765 mapped substations, of which 99 meet the score’s transmission-class rule.</td><td>Crowdsourced map features and tags. A mapped line or point describes geographic proximity under the query rules. ODbL 1.0. <a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a>.</td></tr>
+              <tr><th scope="row">WorldPop, Malaysia 2020</th><td>Unconstrained, modelled population counts at 30 arcseconds. The tool aggregates source values to estimate people and density per cell.</td><td>Estimated resident population at the source vintage and resolution. The source models the spatial distribution of population, so the derived density is approximate. CC BY 4.0. <a href="https://hub.worldpop.org/geodata/summary?id=32359">WorldPop dataset</a>.</td></tr>
+              <tr><th scope="row">WRI Aqueduct Floods Hazard Maps v2.0</th><td>Four 30-arcsecond historical baseline depth rasters. Riverine and coastal models each have 50- and 100-year layers.</td><td>Regional model scenarios with support reported separately by product and cell. CC BY 4.0 recorded in the catalogue. <a href="https://datasets.wri.org/datasets/aqueduct-floods-hazard-maps">Aqueduct flood datasets</a>.</td></tr>
+              <tr><th scope="row">OpenStreetMap via Geofabrik, regional snapshot of 27 October 2026</th><td>Separate context showing mapped transmission line and cable ways with qualifying voltage tags. This layer and its distances are outside the score.</td><td>ODbL 1.0. Mapped proximity has no confirmed capacity, connectivity or route implication. <a href="https://download.geofabrik.de/asia/malaysia-singapore-brunei/index.html">Geofabrik regional extract</a>.</td></tr>
+              <tr><th scope="row">Rummah, Malaysia Data Centres Map</th><td>Secondary-publisher facility registry dated 25 October 2026 and retrieved on 11 November. Contains 59 records, 56 approximate markers and three records without map markers.</td><td>Zero independently verified physical-site markers. Capacity values describe different concepts and cannot be totalled as like-for-like. The catalogue records attribution, rights and geometry provenance separately. <a href="https://rummah.my/explore/data-centres">Publisher map</a>. <a href="../facility_registry_v1_1/registry_statistics.json">Released registry statistics</a>.</td></tr>
+              <tr><th scope="row">Project inputs and evidence records</th><td>Operator assumptions, criteria, evidence and approval assertions entered by users, plus fictional practice data distributed with the prototype.</td><td>Local project records depend on the completeness, authority, qualifications and rights of the supplied evidence. Practice inputs depict fictional decisions.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Map tiles can be requested separately for viewing context when the online backdrop is enabled. The bundled vectors and measurements can be used without downloading live source data. Standard OpenStreetMap tile service terms apply to requests for that backdrop. <a href="https://operations.osmfoundation.org/policies/tiles/">OpenStreetMap tile policy</a>.</p>
+        <details>
+          <summary>Research datasets outside the released measures</summary>
+          <p>The project’s 122-record reconstruction register tracks more material than the application uses. It includes Copernicus digital surface elevation, Aqueduct water-stress indicators, HydroRIVERS drainage, protected-area inventory material with unavailable or unusable geometry, an ESA WorldCover tile index, DOSM tables, population projections, flood and landslide catalogues, planning-source discovery, surface-water materials and a limited telecom mapping scan. These entries serve as research context, future evidence leads or preservation records. Some are restricted to the authorised local archive.</p>
+          <p>Modelled height at regional resolution cannot establish a site level or slope design. Basin water stress cannot establish supply, quality or a connection allocation. An inventory name or tile index has insufficient spatial support for a land exclusion. A fibre-related map tag does not establish a serviceable entrance, spare capacity or diverse paths. Refer to the reconstruction register and rights review listed under <a href="#references">research records</a> for the disposition of individual sources.</p>
+        </details>
+      </section>
+
+      <section id="screening" aria-labelledby="screening-title">
+        <h2 id="screening-title">Map screening</h2>
+        <p>The published multicriteria decision analysis, or MCDA, gives a <strong>comparative score from 0 to 100</strong> under user-selected weights. Closer mapped qualifying substations and major roads and lower modelled population density increase the score. The weights are research assumptions. They have no calibrated relationship with the probability of obtaining approval, securing utilities or operating successfully.</p>
+        <ol>
+          <li>The model lays a 5 km square grid over the study area, then clips it to the two state boundaries. Retained fragments cover at least 2 km². Of 1,144 retained cells, 1,031 are rankable in the published baseline, which requires a clipped area of at least 12.5 km² and valid score inputs.</li>
+          <li>For power, it takes straight-line distance from the metric cell centroid to the nearest mapped substation qualifying by maximum parsed voltage of at least 132 kV or a transmission substation tag. For roads, it measures straight-line distance to the nearest mapped motorway, trunk or primary geometry in the study layer.</li>
+          <li>For population, it sums the valid native source pixel counts whose centres are inside the cell, then divides the result by the rounded clipped area in km². The procedure distinguishes a supported zero from missing data.</li>
+          <li>Measures are transformed to scores on a 0–1 scale. The system adds their weighted values and multiplies by 100. Exact score ties break by cell ID. Filtering changes which cells enter a shortlist and which overlap across presets.</li>
+        </ol>
+        <div class="formula" aria-label="Screening score formula">
+          <p>Score = 100 × [<var>w<sub>p</sub></var> × exp(−<var>d<sub>p</sub></var>/15) + <var>w<sub>r</sub></var> × exp(−<var>d<sub>r</sub></var>/5) + <var>w<sub>n</sub></var> ÷ (1 + <var>ρ</var>/100)]</p>
+          <p><var>d<sub>p</sub></var> is substation distance in km, <var>d<sub>r</sub></var> is road distance in km and <var>ρ</var> is estimated people per km². The weights <var>w</var> assign relative importance to the three components. The constants 15 km, 5 km and 100 people/km² describe the chosen decay scales.</p>
+        </div>
+        <div class="table-scroll" role="region" aria-label="Screening weights table" tabindex="0">
+          <table>
+            <caption>Published presets and weights</caption>
+            <thead><tr><th scope="col">Preset</th><th scope="col">Substation distance</th><th scope="col">Road distance</th><th scope="col">Population density</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Baseline</th><td>0.40</td><td>0.25</td><td>0.35</td></tr>
+              <tr><th scope="row">Power priority</th><td>0.60</td><td>0.20</td><td>0.20</td></tr>
+              <tr><th scope="row">Road priority</th><td>0.25</td><td>0.55</td><td>0.20</td></tr>
+              <tr><th scope="row">Population priority</th><td>0.25</td><td>0.20</td><td>0.55</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Worked example.</strong> A hypothetical cell 15 km from a mapped qualifying substation, 5 km from a major road and with 100 modelled people per km² scores about 41.4 under the baseline.</p>
+        <details>
+          <summary>Spatial processing and sensitivity</summary>
+          <p>Source geographic positions use EPSG:4326, and the model uses the metric EPSG:3375 projection for clipping, areas and straight-line distances. The operational cell dataset is identified as <code>v1.1-7abe2c41fdddedb7</code>. The metric centroid represents cell geometry and can fall away from the specific parcel being considered. State clipping and clipped feature coverage can omit nearby mapped features beyond the study boundary.</p>
+          <p>The reconstruction tested 13 deterministic scenarios across the four presets, changes of ±20% in distance decay scales, omission of individual criteria without renormalising the remaining weights and changes to support or area eligibility. The relaxed-area scenario used 1,144 cells and the full riverine RP50 support comparison used 921 candidates. Across the published baseline candidate set, the top-five lists shared one cell under the power preset, one under the road preset and four under the population preset. The specific assumptions influence which cells rise in rank. The results measure sensitivity within these scenarios.</p>
+        </details>
+        <p>Flood depth, transmission line context, registry markers and operator inputs do not enter this score. Evidence about land, power capacity, water supply, fibre service, environmental restrictions, physical conditions, costs and approvals must be considered independently.</p>
+      </section>
+
+      <section id="flood" aria-labelledby="flood-title">
+        <h2 id="flood-title">Modelled flooding</h2>
+        <p>Aqueduct supplies historical-baseline modelled water depth, in metres, for riverine and coastal hazard. A 50-year return period corresponds to a nominal 2% annual exceedance probability, and a 100-year return period to 1%, subject to the model’s assumptions. Read the four scenarios separately. A return period describes probability under the assumptions and gives no date for the next event. <a href="https://www.wri.org/research/aqueduct-floods-methodology">Aqueduct Floods methodology</a>.</p>
+        <div class="table-scroll" role="region" aria-label="Flood support table" tabindex="0">
+          <table>
+            <caption>Raster coverage of the 1,144 cells by individual product</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">Full support</th><th scope="col">Partial support</th><th scope="col">Unsupported</th><th scope="col">Positive modelled overlap</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Riverine, 50-year</th><td>973</td><td>139</td><td>32</td><td>319</td></tr>
+              <tr><th scope="row">Riverine, 100-year</th><td>973</td><td>139</td><td>32</td><td>319</td></tr>
+              <tr><th scope="row">Coastal, 50-year</th><td>1,098</td><td>46</td><td>0</td><td>88</td></tr>
+              <tr><th scope="row">Coastal, 100-year</th><td>1,098</td><td>46</td><td>0</td><td>88</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Read the coverage before the depth.</strong> A supported zero means the source model returned zero where it had valid coverage. Unknown area gives no depth observation and remains unknown. A positive depth means a modelled overlap for this scenario. These are regional screening indicators. Site elevation, drainage, catchment behaviour, local defences, compound events and resilience requirements need separate evidence.</p>
+        <details>
+          <summary>Spatial aggregation, bounds and missing data</summary>
+          <p>The workflow intersects native 30-arcsecond EPSG:4326 pixel footprints with metric cell geometry, subdividing each footprint edge eight times before projection. Within each native pixel the modelled depth is treated as constant. The float32 NoData sentinel <code>−9999</code> and GDAL validity masks are carried through.</p>
+          <p>Let <var>A</var> be total cell area, <var>Z</var> observed area with zero depth, <var>P</var> observed area with strictly positive depth and <var>U</var> unsupported area. Then <var>A</var> = <var>Z</var> + <var>P</var> + <var>U</var>. Coverage is (<var>Z</var> + <var>P</var>) ÷ <var>A</var>. Positive share of observed area is <var>P</var> ÷ (<var>Z</var> + <var>P</var>). Whole-cell positive share is bounded by <var>P</var> ÷ <var>A</var> and (<var>P</var> + <var>U</var>) ÷ <var>A</var>.</p>
+          <p>If <var>Q</var> is the area-weighted sum of valid depths, the mean over supported area is <var>Q</var> ÷ (<var>Z</var> + <var>P</var>). The mean over positive support uses denominator <var>P</var>. The area-weighted 90th percentile is the first ordered depth where cumulative supported area reaches 90%. With no required support, these statistics are unavailable. Under a nonnegative depth assumption, <var>Q</var> ÷ <var>A</var> is the whole-cell mean’s lower bound. Its upper bound is open if any area is unsupported.</p>
+          <p>The riverine historical baseline uses EUWATCH forcing for 1960–1999, and a filename with “1980” identifies the model baseline rather than a measurement date. The coastal historical baseline is based on GTSR 1979–2014 and the selected product excludes subsidence. No calibrated local flood risk or safety eligibility rule follows from these diagnostics.</p>
+        </details>
+      </section>
+
+      <section id="resources" aria-labelledby="resources-title">
+        <h2 id="resources-title">Power, water and connectivity</h2>
+        <h3>Show proximity</h3>
+        <p>The separate transmission layer retains complete mapped line or cable ways with parsed positive voltage tags of at least 132,000 V where they intersect the study region. It contains 721 source ways and 737 retained line parts. Distances are measured from the metric centroid to the nearest clipped segment. Confirm operational status, available capacity, connection route, redundancy and connection rights directly with the responsible parties. <a href="../evidence/transmission-lines-v1.geojson">Released transmission geometry</a>.</p>
+        <p>The major-road layer describes straight-line proximity under selected tags. Travel time, heavy-vehicle access, legal access, throughput, route diversity and fibre serviceability require separate evidence. Registry markers describe approximately located publisher records and may refer to towns, parks or a campus. Use precise verified information and appropriate rights when preparing a site-specific review.</p>
+        <h3>Estimate annual demand</h3>
+        <p>Operator Planner calculations are scenarios using the analyst’s own assumptions. IT load is the electrical load of computing equipment. PUE means annual total facility energy divided by annual IT energy. Here WUE is annual on-site water usage per kWh of IT energy. Capture the load, duty pattern, PUE and WUE assumptions, who supplied them and the period they represent.</p>
+        <div class="table-scroll" role="region" aria-label="Annual resource calculation table" tabindex="0">
+          <table>
+            <caption>Annual resource equations for a 365-day planning year</caption>
+            <thead><tr><th scope="col">Output</th><th scope="col">Calculation</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">IT energy (MWh/year)</th><td>IT load (MW) × 8,760 hours × utilisation fraction</td></tr>
+              <tr><th scope="row">Facility electricity (MWh/year)</th><td>IT energy (MWh/year) × annual PUE</td></tr>
+              <tr><th scope="row">On-site water (L/year)</th><td>IT energy (MWh/year) × 1,000 kWh/MWh × annual WUE (L/kWh IT)</td></tr>
+              <tr><th scope="row">Average on-site water (m³/day)</th><td>On-site water (L/year) ÷ 1,000 L/m³ ÷ 365 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Worked example.</strong> At 20 MW of IT load, 50% utilisation, PUE 1.30 and WUE 0.60 L/kWh IT, estimated annual IT energy is 87,600 MWh. Facility electricity is 113,880 MWh/year and on-site water is 52,560,000 L/year, or 144 m³/day on average.</p>
+        <p>Missing inputs suppress dependent results. Valid zero is kept, and invalid or nonfinite inputs are flagged. Where a separately entered average daily water demand is available, a difference of at least 20% of the larger amount prompts reconciliation. This is a consistency check for assumptions. Peak demand, contracted capacity, supply quality, tariffs, costs, annual profile, cooling strategy, off-site water use and whether the supplier can serve the project require their own records.</p>
+        <details>
+          <summary>Site comparison, input checks and open evidence</summary>
+          <p>The requirements and evidence view for selected areas A and B preserves the source measures, units, dates and missing-data indicators. A cell’s state can be compared with the project’s state preference. The facility registry summaries are state-wide context. Approximate registry markers are not assigned to a selected 5 km cell as evidence of local supply. Carry open questions on land, planning, environmental constraints, power, water, cooling and connectivity into the enquiry and evidence records.</p>
+          <p>Keep requested grid capacity, stated contracted capacity, facility peak, backup and renewable inputs distinct. Check conflicts such as peak demand below IT design load, peak water below average, or inconsistent phase counts and years. Reclaimed-water percentages, supply quality, power redundancy, carrier route diversity, latency, commissioning date and expansion requirements need purpose-specific records.</p>
+        </details>
+      </section>
+
+      <section id="eatif" aria-labelledby="eatif-title">
+        <h2 id="eatif-title">EATIF and evidence</h2>
+        <p>The local implementation of the EATIF v0.1 research framework uses <strong>requirements, claims, evidence and actions</strong>, or RCEA. A requirement is what a proposed step calls for. A claim is an exact proposition that can be examined. Evidence supports, contradicts or gives context for a claim. An action is the step someone proposes to take.</p>
+        <p>For example, an analyst might propose requesting written utility information. A claim that the request has a documented scope is different from a claim that the utility has allocated capacity. An e-mail defining the questions could support the first claim. A map showing a substation only gives geographic context for the second.</p>
+        <ul>
+          <li><strong>Make each proposition specific.</strong> Record its project, location, period and metric where applicable. Keep provenance, rights, source or custody, method, date, validity period and review information with the evidence.</li>
+          <li><strong>Review each evidence link.</strong> Check its relation to the exact proposition, eligibility or exclusions, adequacy, credibility, relevance, scope, currency and decision authority. Record contradictions and relevant gaps. Closing an inquiry is a workflow update and does not establish a claim.</li>
+          <li><strong>Resolve the requirements that gate the action.</strong> Claims may be supported, contradicted, conditional, unresolved, conflicting or stale. All claims in an applicable mandatory ALL group must be supported. An ANY group requires policy permission and an independently adequate route. Only competent review can determine when a requirement is inapplicable. Protected legal and safety duties remain mandatory.</li>
+          <li><strong>Record who can review or act.</strong> Match the person or role, delegation, competency or authority, scope, validity period and conflicts to the exact action and obligations. The software evaluates the recorded references and assertions. An authorised organisation verifies their authenticity and decides whether to act.</li>
+        </ul>
+        <details>
+          <summary>Action profiles and assessment outcomes</summary>
+          <p>The provisional profiles cover exploration (A1), information gathering (A2), due diligence (A3), engineering referral (A4), commercial or institutional referral (A5), formal management review or referral (A6) and external governance for commitment (A7). Work can be parallel. Requirements and permissions apply to the specific action rather than following a fixed sequence.</p>
+          <div class="table-scroll" role="region" aria-label="Action assessment outcomes" tabindex="0">
+            <table>
+              <caption>How to read an EATIF result</caption>
+              <thead><tr><th scope="col">Result</th><th scope="col">Meaning for the analyst</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Not assessable</th><td>An essential reference, applicable authority or assessment precondition is missing or invalid. Review the listed blocker before continuing.</td></tr>
+                <tr><th scope="row">Outside scope / refer</th><td>The current policy or applicable profile places the action outside this assessment route. Refer through the appropriate governance route.</td></tr>
+                <tr><th scope="row">Incompatibility identified</th><td>The record contradicts an applicable mandatory obligation. Retain the evidence and reasons in the decision record.</td></tr>
+                <tr><th scope="row">Evidence not sufficient</th><td>The evidential requirements for a favourable review basis are unmet. Identify the mandatory gaps and open inquiries.</td></tr>
+                <tr><th scope="row">Conditional review only</th><td>A bounded review is available if the applicable policy and authority allow it and every open condition is eligible and enforceable, with an owner, deadline, exposure and stop or review trigger.</td></tr>
+                <tr><th scope="row">Evidential basis supported for review</th><td>The recorded requirements support putting the specific action before its competent reviewer. The actual disposition is a separate, authorised record.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <p>The app and worksheet use fictional examples for practice and share the same decision implementation. The worksheet offers an independent browser entry point. <a href="../eatif/rcea-worksheet.html">Open the RCEA worksheet</a>.</p>
+      </section>
+
+      <section id="assessments" aria-labelledby="assessments-title">
+        <h2 id="assessments-title">Current and historical assessments</h2>
+        <p>Each dependency has a stable identity and a revision ID. An action refers to a particular revision of its authority, claims and policy. The current assessment validates those pins against applicable current records before producing an assessment. It preserves the original pin, the newer revision, the recorded reason and affected obligations. An analyst uses this information to review and, where authorised, revise the action explicitly.</p>
+        <div class="table-scroll" role="region" aria-label="Current and historical assessment comparison" tabindex="0">
+          <table>
+            <caption>Which assessment to read or reproduce</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">Basis</th><th scope="col">Analyst action</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Assess now, export a current report or finalise an assessment</th><td>Production current evaluation at the selected time, using validated pins, current applicability checks and provisional policy v2.</td><td>Check identified revision changes and obligations. An applicable blocker stays in the result until resolved through a permitted route. Finalisation captures this current result and its inputs.</td></tr>
+              <tr><th scope="row">Reopen or export a finalised historical assessment</th><td>The captured graph, exact revisions, inputs, output and matching original policy engine. Existing provisional policy v1 snapshots remain replayable.</td><td>Use this for the record of what was assessed then. Open a current assessment for today’s decision basis.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll" role="region" aria-label="Corrected cases" tabindex="0">
+          <table>
+            <caption>Predeclared correction cases using fictional action A-2</caption>
+            <thead><tr><th scope="col">Observed change</th><th scope="col">2.1.1-alpha.1 current result</th><th scope="col">2.1.2-alpha.1 current result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">F01. Sponsor authority withdrawn</th><td>Evidential basis supported for review</td><td>Not assessable</td></tr>
+              <tr><th scope="row">F02. Required claim proposition changed with no evidence for the new proposition</th><td>Evidential basis supported for review</td><td>Evidence not sufficient</td></tr>
+              <tr><th scope="row">F03. Current policy excludes the proposed action</th><td>Evidential basis supported for review</td><td>Outside scope / refer</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Earlier current assessment resolved valid individual revisions without checking whether the same record had been superseded in a way that mattered to the action. The correction checks current applicability before a favourable outcome. A captured historical assessment continues to reproduce the earlier recorded conclusion.</p>
+        <details>
+          <summary>Revision edge cases and authorised continuation</summary>
+          <ul>
+            <li>Use a new assessment of the current action revision when the proposed action itself has been superseded. An older action stays available in historical records.</li>
+            <li>Review a new authority revision for competence, delegation, restrictions and scope before explicitly referencing it. An immaterial-change review has no power to reinstate withdrawn authority.</li>
+            <li>Review changed claims against evidence applicable to the new proposition. An unresolved mandatory claim stays blocking.</li>
+            <li>Review policy eligibility, conditional-review permissions and newly applicable non-waivable obligations. Prohibited action remains outside scope.</li>
+            <li>A policy continuation is bounded by an explicit authorisation identifying the exact earlier policy and action revisions, current competent authority, reason, approval evidence, effective period and expiry. Both policies must permit the scoped action and retain the required protections. Invalid references stay blocking.</li>
+          </ul>
+        </details>
+        <p>Versioned behavioural evidence includes current views and reports, finalisation, exact historical export, portable workspace import and export, and explicit browser-profile backup and recovery. <a href="../docs/EATIF_VALIDATION_SUMMARY.md">Read the verification evidence</a>.</p>
+      </section>
+
+      <section id="validation" aria-labelledby="validation-title">
+        <h2 id="validation-title">Verification and limitations</h2>
+        <p>The versioned results below concern the frozen 2.1.2-alpha.1 implementation and local resources. They show conformance to test expectations, preservation of scientific outputs and repeatability of specified calculations. Field validation, professional evaluation, theoretical validation and release authorisation each require separate work.</p>
+        <div class="table-scroll" role="region" aria-label="Verification evidence table" tabindex="0">
+          <table>
+            <caption>Selected verification results for the corrective candidate</caption>
+            <thead><tr><th scope="col">Check</th><th scope="col">Recorded result</th><th scope="col">What was examined</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Automated tests</th><td>104 Node.js and 21 Python</td><td>Includes 25 corrective Node.js tests. Earlier results are preserved separately in the predecessor archive.</td></tr>
+              <tr><th scope="row">Predeclared framework comparisons</th><td>46 passed</td><td>Illustrative comparisons against the framework reference cases.</td></tr>
+              <tr><th scope="row">Schema checks</th><td>6 passed</td><td>Versioned record and transport checks.</td></tr>
+              <tr><th scope="row">Browser verification</th><td>49 corrective, 136 operational and 10 worksheet checks passed</td><td>Corrective and existing flows, including current and historical behaviour and portability.</td></tr>
+              <tr><th scope="row">Science reconstruction</th><td>214,230 native checks passed</td><td>Native-source and payload comparisons cover model score and rank, flood products and released line distances for all 1,144 cells.</td></tr>
+              <tr><th scope="row">Sensitivity and integrity</th><td>13 deterministic sensitivity scenarios and 300 original study integrity checks</td><td>Outputs preserve earlier assumptions and scientific bytes. Sensitivity scenarios compare selected assumptions and eligibility rules.</td></tr>
+              <tr><th scope="row">Frozen runtime</th><td>104 runtime artifact records</td><td>A clean build reproduced the frozen candidate artifact set and manifest. Documentation revisions have their own build manifest.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <details>
+          <summary>What independent numerical reconstruction checked</summary>
+          <p>The science oracle recomputed all four preset rankings, the metric grid, original WorldPop counts and mapped-infrastructure indicators. All 1,031 rankable cells retained their order for each preset. The maximum recomputed score difference was 2.85 × 10<sup>−14</sup> points. The oracle also reproduced area, support and depth statistics for 4,576 cell–flood product combinations. Separately versioned transmission checks cover the emitted line derivative and 1,144 centroid distances.</p>
+          <p>The oracle uses a separate implementation and shares standard spatial libraries with the original pipeline. Results are scoped to the archived source inputs, recorded tolerances and tested assumptions. Calibrated predictions and independent verification of source-provider feature accuracy require other evidence.</p>
+        </details>
+        <p>Technical gates 1–10 passed within their defined local scope. Research governance gate 11 remains blocked. Use verified parcel data, current authoritative hazard and planning information, site investigation, written utility responses and specialist review for any real proposal. Dataset completeness, temporal relevance and model support vary by cell and source. For some original files the analysis holds local SHA-256 values without original provider digests. Local hashes establish byte identity against those recorded values.</p>
+        <p><a href="../docs/EATIF_VALIDATION_SUMMARY.md">Versioned validation summary</a> · <a href="../docs/SCIENTIFIC_REPLAY.json">Scientific replay and preservation receipt</a> · <a href="../docs/EATIF_RELEASE_STATUS.json">Release status and unresolved gates</a></p>
+      </section>
+
+      <section id="reproduction" aria-labelledby="reproduction-title">
+        <h2 id="reproduction-title">Reproduction and preservation</h2>
+        <ol>
+          <li><strong>Identify the exact release.</strong> Record the application, policy, dataset, build and instrument identifiers. The frozen software candidate is 2.1.2-alpha.1 with current policy <code>site.eatif.policy.provisional.v2</code>. The screening dataset is <code>v1.1-7abe2c41fdddedb7</code>.</li>
+          <li><strong>Rebuild from the versioned source.</strong> In the repository run <code>python3 tools/build.py</code> and compare stage artifacts with the matching build manifest. Run <code>npm test</code> for the maintained suite. The archived research-freeze build manifest’s SHA-256 is <code>dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a</code>. For this documentation refresh, identify the build from the manifest shipped with it under <code>documentation_revision: 2.1.2-alpha.1-docs.1</code>.</li>
+          <li><strong>Verify scientific data at the supported level.</strong> Run <code>python3 tools/verify_screening.py --output /tmp/site-screening-payload-only.json</code> for the shipped payload. Native-source reconstruction additionally requires authorised access to the pinned inputs, applicable rights and the documented geospatial environment. Compare the scope and results with the versioned replay receipt.</li>
+          <li><strong>Record analysis settings.</strong> Save cell IDs, selected weighting and filters, exact flood products and support, input units and assumptions, action references, assessment date and whether the result is current or historical. Preserve the exported workspace with the result.</li>
+          <li><strong>Keep a recoverable copy.</strong> Use workspace export for portability, import preview and validation before restoring. Imports create a separate project instance and preserve origin and versioned history. Optional browser backup is scoped to the browser profile and app origin. Confirm a transfer using the resulting project and exact historical export. The RCEA graph uses schema <code>site.eatif.rcea-project.v1</code> and the combined workspace uses <code>site.eatif.workspace.v1</code>. Exact references carry both the record ID and revision ID.</li>
+        </ol>
+        <p>The complete authorised local research archive includes more material than the portable review package. The predecessor release and its evidence are preserved separately. Keep raw archives, portable workspaces, snapshots and derived outputs within their respective access and licence terms. <a href="../build-manifest.json">Manifest for this built copy</a> · <a href="../docs/SCIENTIFIC_REPLAY.json">Frozen scientific replay receipt</a> · <a href="../docs/DATA_AND_REPRODUCIBILITY.md">Repository data and reproducibility notes</a>.</p>
+      </section>
+
+      <section id="governance" aria-labelledby="governance-title">
+        <h2 id="governance-title">Use, privacy and outstanding approvals</h2>
+        <p>The current evidence supports local research and fictional practice within the documented scope. The remaining requirements are supervisor agreement on the research question and scope, action-policy interpretations and limits, the evaluated build and fictional cases, and approval for the worksheet, comparator, researcher and participant instruments, rubric and formative protocol. Recruitment and participant access require applicable ethics and institutional determinations, consent arrangements and approved access, retention, information handling and withdrawal procedures. Data redistribution, public or professional deployment and broader use require separate clearance. Professional formative evaluation and testing of EATIF’s theoretical propositions remain outstanding.</p>
+        <p>For training, use the fictional exercise. In an authorised project, enter the minimum necessary information and apply retention and access controls to downloads, snapshots, reports and backups. Browser backup is optional and tied to the same profile and app origin. A workspace file can be read by someone who receives it. Delete the dedicated browser backup via its own control when that copy is no longer required.</p>
+        <p>The recorded software test results do not confer professional competence, planning consent, land or utility rights, regulatory acceptance, ethics approval or investment approval. <a href="../docs/EATIF_RELEASE_STATUS.json">Review the release status and unresolved requirements</a>.</p>
+      </section>
+
+      <section id="references" aria-labelledby="references-title">
+        <h2 id="references-title">References and research records</h2>
+        <h3>Primary dataset and method references</h3>
+        <ul>
+          <li>Runfola, D., et al. (2020). <cite>geoBoundaries: A global database of political administrative boundaries</cite>. PLOS ONE, 15(4), e0231866. <a href="https://doi.org/10.1371/journal.pone.0231866">DOI 10.1371/journal.pone.0231866</a>.</li>
+          <li>WorldPop. (2020 dataset). <cite>Malaysia population counts, unconstrained, 30 arc-seconds</cite>. University of Southampton. <a href="https://hub.worldpop.org/geodata/summary?id=32359">Dataset record</a>.</li>
+          <li>OpenStreetMap contributors. <cite>OpenStreetMap data</cite>. The scoring extraction and separate transmission context use different October 2026 snapshots. <a href="https://www.openstreetmap.org/copyright">Data attribution and rights</a> · <a href="https://download.geofabrik.de/asia/malaysia-singapore-brunei/index.html">Geofabrik regional extract</a>.</li>
+          <li>Ward, P. J., et al. (2020). <cite>Aqueduct Floods methodology</cite>. World Resources Institute. <a href="https://www.wri.org/research/aqueduct-floods-methodology">Working paper</a> · <a href="https://datasets.wri.org/datasets/aqueduct-floods-hazard-maps">Hazard map products</a>.</li>
+          <li>Rummah. (2026 snapshot). <cite>Malaysia Data Centres Map</cite>. <a href="https://rummah.my/explore/data-centres">Publisher map</a>.</li>
+        </ul>
+        <h3>Versioned project records</h3>
+        <ul>
+          <li><a href="../docs/SOURCE_CATALOGUE.json">Released source catalogue</a> and <a href="../docs/DATA_AND_REPRODUCIBILITY.md">data and reproducibility notes</a>.</li>
+          <li><a href="../docs/EATIF_RELEASE_STATUS.json">2.1.2-alpha.1 release status</a>, <a href="../docs/EATIF_VALIDATION_SUMMARY.md">verification summary</a> and <a href="../docs/SCIENTIFIC_REPLAY.json">scientific preservation receipt</a>.</li>
+          <li>The authorised research archive contains the <cite>Complete Dataset Register</cite>, <cite>Data Quality and Licensing Review</cite>, <cite>Scientific Model Specification</cite>, <cite>Independent Scientific Verification</cite>, <cite>Research Freeze Correction</cite>, <cite>Verification and DSR Correction</cite> and the versioned <cite>Final Acceptance Report</cite>.</li>
+          <li><cite>Formal EATIF Framework Specification and Theoretical Development Report v0.1</cite>. The verified DOCX SHA-256 is <code>4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472</code>. This authorised local research reference is a provisional framework proposal. The versioned release status records the source, data, policies, build and instrument manifest identities. <a href="../docs/EATIF_RELEASE_STATUS.json">Read the recorded identities</a>.</li>
+        </ul>
+      </section>
+      <footer class="end"><a href="#main-content">Back to top</a> · <a href="../handbook/index.html">Go to the handbook</a></footer>
+    </main>
+  </div>
+</body>
+</html>

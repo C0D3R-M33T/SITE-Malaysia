@@ -1,0 +1,368 @@
+{
+  "configuration_id": "site.screening.exploratory.v1",
+  "configuration_sha256": "b36c2972aec0f10b46d803b6fe9dce2f10b07f73fb9e1da736b305773c4f940a",
+  "payload_sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+  "grid": {
+    "cell_count": 1144,
+    "crs": "EPSG:3375",
+    "sha256": "7abe2c41fdddedb792f43f87b85577675c59a3721612bb53a4a4096c84f825e5",
+    "version": "v1.1-7abe2c41fdddedb7"
+  },
+  "python_version": "3.12.15",
+  "matplotlib_version": "3.11.2",
+  "scope": "Deterministic exploratory diagnostics. These frequencies are not calibrated probabilities.",
+  "experiments": [
+    {
+      "id": "baseline",
+      "preset": "baseline",
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 1.0,
+      "reversed_pairs_common": 0,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 5,
+        "20": 20,
+        "50": 50
+      },
+      "top_k_overlap_common_domain": {
+        "5": 5,
+        "20": 20,
+        "50": 50
+      }
+    },
+    {
+      "id": "power_priority",
+      "preset": "power_priority",
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 0.8748240205032566,
+      "reversed_pairs_common": 79684,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 1,
+        "20": 10,
+        "50": 20
+      },
+      "top_k_overlap_common_domain": {
+        "5": 1,
+        "20": 10,
+        "50": 20
+      }
+    },
+    {
+      "id": "road_priority",
+      "preset": "road_priority",
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-00446",
+      "common_count": 1031,
+      "spearman_common": 0.8345053948504029,
+      "reversed_pairs_common": 92276,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 1,
+        "20": 10,
+        "50": 23
+      },
+      "top_k_overlap_common_domain": {
+        "5": 1,
+        "20": 10,
+        "50": 23
+      }
+    },
+    {
+      "id": "population_priority",
+      "preset": "population_priority",
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-00822",
+      "common_count": 1031,
+      "spearman_common": 0.5417592562379292,
+      "reversed_pairs_common": 163222,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 4,
+        "20": 13,
+        "50": 31
+      },
+      "top_k_overlap_common_domain": {
+        "5": 4,
+        "20": 13,
+        "50": 31
+      }
+    },
+    {
+      "id": "power_decay_12km",
+      "preset": "baseline",
+      "scale": {
+        "power": 12
+      },
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 0.9975542884949058,
+      "reversed_pairs_common": 10011,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 3,
+        "20": 18,
+        "50": 46
+      },
+      "top_k_overlap_common_domain": {
+        "5": 3,
+        "20": 18,
+        "50": 46
+      }
+    },
+    {
+      "id": "power_decay_18km",
+      "preset": "baseline",
+      "scale": {
+        "power": 18
+      },
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-00822",
+      "common_count": 1031,
+      "spearman_common": 0.9979673363483206,
+      "reversed_pairs_common": 9084,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 5,
+        "20": 19,
+        "50": 48
+      },
+      "top_k_overlap_common_domain": {
+        "5": 5,
+        "20": 19,
+        "50": 48
+      }
+    },
+    {
+      "id": "road_decay_4km",
+      "preset": "baseline",
+      "scale": {
+        "road": 4
+      },
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 0.9981036283432162,
+      "reversed_pairs_common": 9523,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 4,
+        "20": 17,
+        "50": 46
+      },
+      "top_k_overlap_common_domain": {
+        "5": 4,
+        "20": 17,
+        "50": 46
+      }
+    },
+    {
+      "id": "road_decay_6km",
+      "preset": "baseline",
+      "scale": {
+        "road": 6
+      },
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 0.9984705994942512,
+      "reversed_pairs_common": 8285,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 5,
+        "20": 20,
+        "50": 48
+      },
+      "top_k_overlap_common_domain": {
+        "5": 5,
+        "20": 20,
+        "50": 48
+      }
+    },
+    {
+      "id": "without_power",
+      "preset": "baseline",
+      "omit": "power",
+      "criteria": [
+        "road",
+        "population"
+      ],
+      "score_scale_max": 60.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-00913",
+      "common_count": 1031,
+      "spearman_common": 0.44452201881655146,
+      "reversed_pairs_common": 186247,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 0,
+        "20": 4,
+        "50": 13
+      },
+      "top_k_overlap_common_domain": {
+        "5": 0,
+        "20": 4,
+        "50": 13
+      }
+    },
+    {
+      "id": "without_road",
+      "preset": "baseline",
+      "omit": "road",
+      "criteria": [
+        "power",
+        "population"
+      ],
+      "score_scale_max": 75.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-00536",
+      "common_count": 1031,
+      "spearman_common": 0.6040509830827986,
+      "reversed_pairs_common": 151309,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 3,
+        "20": 8,
+        "50": 20
+      },
+      "top_k_overlap_common_domain": {
+        "5": 3,
+        "20": 8,
+        "50": 20
+      }
+    },
+    {
+      "id": "without_population",
+      "preset": "baseline",
+      "omit": "population",
+      "criteria": [
+        "power",
+        "road"
+      ],
+      "score_scale_max": 65.0,
+      "ranked_count": 1031,
+      "leading_cell": "JNS-01020",
+      "common_count": 1031,
+      "spearman_common": 0.7677993600506668,
+      "reversed_pairs_common": 110376,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 0,
+        "20": 2,
+        "50": 7
+      },
+      "top_k_overlap_common_domain": {
+        "5": 0,
+        "20": 2,
+        "50": 7
+      }
+    },
+    {
+      "id": "include_clipped_cells",
+      "preset": "baseline",
+      "include_clipped_cells": true,
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 1144,
+      "leading_cell": "JNS-01124",
+      "common_count": 1031,
+      "spearman_common": 1.0,
+      "reversed_pairs_common": 0,
+      "comparable_pairs_common": 530965,
+      "top_k_overlap_vs_baseline": {
+        "5": 5,
+        "20": 17,
+        "50": 44
+      },
+      "top_k_overlap_common_domain": {
+        "5": 5,
+        "20": 20,
+        "50": 50
+      }
+    },
+    {
+      "id": "require_full_riverine_rp50_support",
+      "preset": "baseline",
+      "require_full_flood_support": "riverine_rp50",
+      "criteria": [
+        "power",
+        "road",
+        "population"
+      ],
+      "score_scale_max": 100.0,
+      "ranked_count": 921,
+      "leading_cell": "JNS-01093",
+      "common_count": 921,
+      "spearman_common": 1.0,
+      "reversed_pairs_common": 0,
+      "comparable_pairs_common": 423660,
+      "top_k_overlap_vs_baseline": {
+        "5": 4,
+        "20": 14,
+        "50": 38
+      },
+      "top_k_overlap_common_domain": {
+        "5": 5,
+        "20": 20,
+        "50": 50
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+PASS Formal review without parcel scope remains unready
+PASS Parcel scope leaves source and verification gaps visible
+PASS A prepared enquiry retains scope and the reason for suggestion
+PASS A scoped qualifying shortfall appears in the formal review
+PASS Current HTML report keeps the shortfall and encodes the recorded source as text
+PASS Changing required electrical capacity reopens the evidence question
+PASS The previous finding remains available and marked for reassessment
+PASS Framework comparison fits mobile page width
+PASS Workspace download includes the target, recorded finding and enquiry association
+PASS Imported workspace has its own remapped enquiry identity
+PASS Imported action profile still requires fresh evidence
+PASS The imported evidence record links to the remapped enquiry
+PASS No uncaught browser exceptions

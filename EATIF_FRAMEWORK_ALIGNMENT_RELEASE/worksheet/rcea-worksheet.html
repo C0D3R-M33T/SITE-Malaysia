@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>EATIF Management Assessment Worksheet</title>
+<style>
+:root {color-scheme:light; color:#182c32; background:#edf3f2; font:16px/1.45 system-ui,sans-serif}
+body {margin:0}
+main, #print-sheet {width:min(940px,calc(100% - 2rem));margin:2rem auto 5rem}
+header {border-top:8px solid #164f4b; padding:1.25rem 0 .75rem}
+h1 {font-size:clamp(1.65rem,5vw,2.55rem);line-height:1.12;margin:0}
+h2 {margin:0;font-size:1.27rem}
+p {margin:.55rem 0 .9rem}
+.actions {display:flex; flex-wrap:wrap;align-items:center;gap:.6rem;margin:.8rem 0}
+button {appearance:none;border:1px solid #194f4a;border-radius:.4rem;padding:.56rem .82rem;background:white;color:#164f4b;font:inherit;cursor:pointer}
+button:hover {background:#e0eeea}
+button.primary {background:#164f4b;color:#fff}
+button:focus-visible,input:focus-visible,textarea:focus-visible {outline:3px solid #a54a00;outline-offset:2px}
+.section {border:1px solid #c7d8d3;border-radius:.6rem;background:white;margin:.8rem 0;padding:.85rem 1rem}
+.section summary {cursor:pointer;color:#164f4b;font-weight:650}
+.section summary h2 {display:inline}
+.rows {display:grid;gap:.7rem}
+fieldset {border:1px solid #bbcfc8;padding:.65rem;border-radius:.4rem;min-width:0;margin:0}
+legend {font-weight:650}
+.fields {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:.65rem}
+label {display:flex;flex-direction:column;gap:.27rem;font-size:.94rem}
+textarea {width:100%;box-sizing:border-box;resize:vertical;min-height:3.4em;border:1px solid #839c95;border-radius:.25rem;padding:.38rem;font:inherit}
+.row-actions {margin-top:.55rem}
+#file {max-width:100%;font:inherit}
+#message {min-height:1.5em;color:#294b48}
+#message[data-error=true] {color:#9a2b23}
+#print-sheet {display:none}
+@page {margin:17mm}
+@media print {
+ :root {background:#fff;color:#000;font:11pt/1.3 system-ui,sans-serif}
+ main {display:none}
+ #print-sheet {display:block;width:100%;margin:0}
+ #print-sheet header {padding:.5rem 0;border-top:3pt solid #164f4b}
+ #print-sheet h1 {font-size:20pt}
+ #print-sheet h2 {color:#164f4b;margin:.8em 0 .3em;border-bottom:1px solid #aaa;break-after:avoid}
+ #print-sheet h3 {margin:.3em 0;break-after:avoid}
+ #print-sheet dl {margin:.3em 0 .65em}
+ #print-sheet dt {font-weight:600;break-after:avoid}
+ #print-sheet dd {margin:0 0 .5em;border-bottom:1px dotted #aaa;min-height:1.32em;white-space:pre-wrap;overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>EATIF management assessment worksheet</h1>
+<p>Use this standalone worksheet to record the decision under consideration, its evidence and any actual authorised disposition. Keep the exported file in an authorised location.</p>
+</header>
+<div class="actions"><button class="primary" id="export" type="button">Save worksheet JSON</button><button id="print" type="button">Print or save PDF</button></div>
+<label for="file">Load a saved worksheet <input id="file" type="file" accept="application/json,.json"></label>
+<p id="message" role="status" aria-live="polite"></p>
+<div id="sections"></div>
+<noscript>Enable JavaScript to edit or print the worksheet offline.</noscript>
+</main>
+<article id="print-sheet" aria-label="Printable management assessment"></article>
+<script>
+'use strict';
+
+const VERSION = 'site.eatif.worksheet.v1';
+const ROW_LIMIT = 50;
+const MAX_LENGTH = 4000;
+const MAX_BYTES = 6 * 1024 * 1024;
+const definitions = {"header":{"title":"Assessment header","description":"Record the context of this worksheet.","fields":[{"key":"assessment_id","label":"Assessment reference"},{"key":"assessment_date","label":"Date"},{"key":"fictional_status","label":"Fictional exercise or local work"},{"key":"prepared_by","label":"Prepared by and role"},{"key":"reviewer","label":"Reviewer and expertise"}]},"project_alternatives":{"title":"Project and alternatives","description":"Use one row per alternative. Identify geographic precision and any assumptions.","fields":[{"key":"project_id","label":"Project reference"},{"key":"objective","label":"Objectives and scope"},{"key":"sponsor","label":"Sponsor or decision owner"},{"key":"time_horizon","label":"Time horizon"},{"key":"alternative_id","label":"Alternative reference"},{"key":"site_reference","label":"Geographic or site reference"},{"key":"spatial_precision","label":"Spatial precision"},{"key":"assumptions","label":"Assumptions"}]},"actions":{"title":"Contemplated actions","description":"Use one row per contemplated action and policy revision.","fields":[{"key":"action_id","label":"Action identity"},{"key":"revision","label":"Action revision"},{"key":"alternative","label":"Alternative or project-wide scope"},{"key":"policy_revision","label":"Policy identity and revision"},{"key":"purpose","label":"Purpose"},{"key":"commitment","label":"Commitment, cost and reversibility"},{"key":"deadline","label":"Deadline"},{"key":"required_authority","label":"Relevant delegation or authority"}]},"requirements":{"title":"Requirements","description":"Use the exact specification and any applicable threshold, unit or effective date.","fields":[{"key":"requirement_id","label":"Requirement identity"},{"key":"revision","label":"Requirement revision"},{"key":"specification","label":"Specification"},{"key":"condition","label":"Threshold or qualitative condition"},{"key":"unit","label":"Measurement unit"},{"key":"effective_date","label":"Effective date"},{"key":"owner","label":"Requirement owner"},{"key":"alternatives","label":"Applicable alternatives"},{"key":"change_rationale","label":"Change rationale"}]},"claims":{"title":"Testable claims","description":"State the proposition precisely. Identify which part of each requirement is being assessed.","fields":[{"key":"claim_id","label":"Claim identity"},{"key":"revision","label":"Claim revision"},{"key":"alternative","label":"Alternative reference"},{"key":"requirement_parts","label":"Requirement revisions and specific parts assessed"},{"key":"proposition","label":"Testable proposition"},{"key":"metric_condition","label":"Metric or condition"},{"key":"spatial_scope","label":"Spatial scope"},{"key":"temporal_scope","label":"Temporal scope"},{"key":"assumptions","label":"Assumptions"},{"key":"status","label":"Claim status"},{"key":"rationale","label":"Status rationale"}]},"evidence":{"title":"Evidence register","description":"Use references or permitted hashes. Record restrictions before including source material.","fields":[{"key":"evidence_id","label":"Evidence identity"},{"key":"revision","label":"Evidence revision"},{"key":"source","label":"Title and publisher"},{"key":"source_date","label":"Date and observation period"},{"key":"retrieval","label":"Retrieval or permitted reference"},{"key":"scope","label":"Geographic and project scope"},{"key":"evidence_type","label":"Evidence type"},{"key":"units","label":"Metric and units"},{"key":"method","label":"Method and resolution"},{"key":"limitations","label":"Limitations"},{"key":"rights","label":"Access and redistribution"},{"key":"supersession","label":"Supersession scope, reason and date"}]},"arguments":{"title":"Claim evidence arguments","description":"Record one row per claim and evidence pair. Keep material contrary evidence and context visible.","fields":[{"key":"claim_revision","label":"Claim identity and revision"},{"key":"evidence_revision","label":"Evidence identity and revision"},{"key":"relationship","label":"Supports, contradicts or contextualises"},{"key":"argument","label":"Inferential rationale"},{"key":"compatibility","label":"Spatial, temporal, project and metric compatibility"},{"key":"reviewer","label":"Reviewer and date"},{"key":"qualifications","label":"Qualification checks with pass, fail or unknown and reasons"},{"key":"eligibility","label":"Policy eligibility with reason"},{"key":"adequacy","label":"Adequacy judgement with reason"},{"key":"conditions","label":"Unmet conditions or applicability limits"}]},"obligations":{"title":"Action obligations and verification plan","description":"Keep mandatory, conditional and preference obligations distinct. Record remaining verification independently of task progress.","fields":[{"key":"action_revision","label":"Action identity and revision"},{"key":"requirement_revision","label":"Requirement identity and revision"},{"key":"claims","label":"Required claim revisions and ALL or justified ANY"},{"key":"obligation","label":"Obligation identity and criticality"},{"key":"eligibility_rule","label":"Required scope and rules"},{"key":"status","label":"Obligation status with rationale"},{"key":"conditions","label":"Dependencies and conditions"},{"key":"verification","label":"Requested verification"},{"key":"roles","label":"Investigation owner and evidence holder or verifier"},{"key":"priority","label":"Priority with materiality, cost, time and reversibility rationale"},{"key":"deadline","label":"Due date or review trigger"},{"key":"progress","label":"Task progress and review result"}]},"deliberation":{"title":"Assessment and recommendation","description":"Keep the evidence assessment and the analyst recommendation distinct.","fields":[{"key":"assessment","label":"Assessment outcome and parallel blockers"},{"key":"rationale","label":"Assessment rationale"},{"key":"recommendation","label":"Analyst recommendation"},{"key":"conditions","label":"Conditions, owner, deadline and exposure"},{"key":"stop_trigger","label":"Stop or review trigger"}]},"decisions":{"title":"Actual authorised disposition","description":"Leave the disposition blank until an actual decision has been recorded. Identify authority and evidence of delegation.","fields":[{"key":"assessment_reference","label":"Assessment reference"},{"key":"disposition","label":"Actual authorised disposition"},{"key":"authority","label":"Authority and date"},{"key":"delegation_reference","label":"Delegation or external decision reference"},{"key":"conditions","label":"Conditions"},{"key":"reason","label":"Decision rationale and dissent"},{"key":"review_trigger","label":"Review trigger"}]},"reassessment":{"title":"Reassessment and change record","description":"Preserve prior reasoning. Record changes, affected dependencies and review findings.","fields":[{"key":"predecessor","label":"Prior assessment reference"},{"key":"change","label":"Material change and detection date"},{"key":"previous","label":"Previous value or revision"},{"key":"current","label":"Current value or revision"},{"key":"affected","label":"Affected claims, actions, obligations, tasks or assessments"},{"key":"reviewer","label":"Reviewer"},{"key":"review","label":"Reassessment reason or immateriality judgement"},{"key":"successor","label":"Successor assessment reference"}]}};
+const sections = Object.entries(definitions);
+const body = document.getElementById('sections');
+const fileInput = document.getElementById('file');
+const message = document.getElementById('message');
+let importVersion = 0;
+
+function element(tag, text) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function recordShape(value, expected) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value) &&
+    Object.keys(value).length === expected.length && expected.every(key => Object.hasOwn(value, key));
+}
+
+function validatedWorksheet(input) {
+  if (!recordShape(input, ['schema_version', 'sections']) || input.schema_version !== VERSION ||
+      !recordShape(input.sections, Object.keys(definitions))) {
+    throw new Error('Choose a standalone worksheet file of the supported version.');
+  }
+  for (const [key, section] of sections) {
+    const rows = input.sections[key];
+    const fieldKeys = section.fields.map(field => field.key);
+    if (!Array.isArray(rows) || rows.length < 1 || rows.length > ROW_LIMIT ||
+        !rows.every(row => recordShape(row, fieldKeys) &&
+          fieldKeys.every(field => typeof row[field] === 'string' && row[field].length <= MAX_LENGTH))) {
+      throw new Error(section.title + ' contains invalid entries.');
+    }
+  }
+  return input;
+}
+
+function sectionValues(section) {
+  return [...section.querySelectorAll('fieldset')].map(group =>
+    Object.fromEntries([...group.querySelectorAll('textarea')].map(input => [input.name, input.value]))
+  );
+}
+
+function readWorksheet() {
+  return validatedWorksheet({
+    schema_version: VERSION,
+    sections: Object.fromEntries([...body.children].map(section => [section.dataset.section, sectionValues(section)])),
+  });
+}
+
+function announce(text, error = false) {
+  message.textContent = text;
+  message.dataset.error = String(error);
+}
+
+function addRow(section, definition, values = {}) {
+  const rows = section.querySelector('.rows');
+  if (rows.children.length >= ROW_LIMIT) {
+    announce('This section can hold up to ' + ROW_LIMIT + ' entries.', true);
+    return null;
+  }
+  const entry = element('fieldset');
+  entry.append(element('legend', 'Entry'));
+  const grid = element('div');
+  grid.className = 'fields';
+  for (const field of definition.fields) {
+    const label = element('label', field.label);
+    const input = element('textarea');
+    input.name = field.key;
+    input.maxLength = MAX_LENGTH;
+    input.value = Object.hasOwn(values, field.key) ? values[field.key] : '';
+    label.append(input);
+    grid.append(label);
+  }
+  entry.append(grid);
+  const remove = element('button', 'Remove entry');
+  remove.type = 'button';
+  remove.className = 'row-actions';
+  remove.addEventListener('click', () => {
+    if (rows.children.length === 1) {
+      announce('Keep at least one ' + definition.title.toLowerCase() + ' entry.', true);
+      return;
+    }
+    if ([...entry.querySelectorAll('textarea')].some(input => input.value.trim()) &&
+      !window.confirm('Remove this completed worksheet entry?')) return;
+    entry.remove();
+    section.querySelector('.add-row').focus();
+    announce('Worksheet entry removed.');
+  });
+  entry.append(remove);
+  rows.append(entry);
+  return entry;
+}
+
+function display(worksheet = null) {
+  body.replaceChildren();
+  for (const [key, definition] of sections) {
+    const section = element('details');
+    section.className = 'section';
+    section.dataset.section = key;
+    section.open = key === 'header';
+    const summary = element('summary');
+    summary.append(element('h2', definition.title));
+    const rows = element('div');
+    rows.className = 'rows';
+    const add = element('button', 'Add entry');
+    add.className = 'add-row row-actions';
+    add.type = 'button';
+    add.addEventListener('click', () => addRow(section, definition)?.querySelector('textarea').focus());
+    section.append(summary, element('p', definition.description), rows, add);
+    body.append(section);
+    for (const values of worksheet?.sections[key] ?? [{}]) addRow(section, definition, values);
+  }
+}
+
+function renderPrint() {
+  const values = readWorksheet();
+  const sheet = document.getElementById('print-sheet');
+  const header = element('header');
+  header.append(element('h1', 'EATIF management assessment worksheet'),
+    element('p', 'Working record for the contemplated action, evidence and actual authorised disposition.'));
+  sheet.replaceChildren(header);
+  for (const [key, section] of sections) {
+    sheet.append(element('h2', section.title));
+    values.sections[key].forEach((row, index) => {
+      if (values.sections[key].length > 1) sheet.append(element('h3', 'Entry ' + (index + 1)));
+      const list = element('dl');
+      for (const field of section.fields) {
+        list.append(element('dt', field.label), element('dd', row[field.key]));
+      }
+      sheet.append(list);
+    });
+  }
+}
+
+document.getElementById('export').addEventListener('click', () => {
+  try {
+    const blob = new Blob([JSON.stringify(readWorksheet(), null, 2) + '\n'], {type: 'application/json'});
+    if (blob.size > MAX_BYTES) throw new Error('The worksheet exceeds the six MiB exchange limit.');
+    const url = URL.createObjectURL(blob);
+    const link = element('a');
+    link.href = url;
+    link.download = 'eatif-rcea-worksheet.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    announce('Worksheet JSON downloaded.');
+  } catch (error) {
+    announce(error.message, true);
+  }
+});
+fileInput.addEventListener('change', async () => {
+  const file = fileInput.files[0];
+  fileInput.value = '';
+  if (!file) return;
+  const request = ++importVersion;
+  try {
+    if (file.size > MAX_BYTES) throw new Error('The file exceeds the six MiB exchange limit.');
+    const text = await file.text();
+    if (request !== importVersion) return;
+    const input = validatedWorksheet(JSON.parse(text));
+    const hasEntries = Object.values(readWorksheet().sections).some(rows =>
+      rows.some(row => Object.values(row).some(value => value.trim())));
+    if (hasEntries && !window.confirm('Replace the current entries with the loaded worksheet?')) return;
+    display(input);
+    announce('Worksheet loaded.');
+  } catch (error) {
+    if (request === importVersion) announce('Worksheet left unchanged. ' + error.message, true);
+  }
+});
+document.getElementById('print').addEventListener('click', () => {
+  renderPrint();
+  window.print();
+});
+window.addEventListener('beforeprint', renderPrint);
+display();
+</script>
+</body>
+</html>

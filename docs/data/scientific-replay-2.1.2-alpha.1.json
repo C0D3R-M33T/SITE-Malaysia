@@ -1,0 +1,76 @@
+{
+  "schema_version": "site.eatif.correction-reproduction.v1",
+  "release": "2.1.2-alpha.1",
+  "recorded_date_malaysia": "2026-11-26",
+  "baseline": {
+    "release": "2.1.1-alpha.1",
+    "source_manifest_sha256": "a4bcffcd5c5fed01ee9873a7d6b69d95acf89669fe6b2f87c656005a9e88b37f",
+    "source_entries_verified_before_edit": 348,
+    "build_manifest_sha256": "80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f",
+    "runtime_artifacts_verified_before_edit": 103,
+    "exact_build_reproduced_from_archived_source": true,
+    "local_archive_entries": 577,
+    "local_archive_sha256": "806a56c9e576ed77a6b72aeaeab3291aa8fddc74a451a99228313e12ddc4c6a6",
+    "portable_review_entries": 124,
+    "portable_review_sha256": "d035a4c901d655ac108e21018a5d5ef740acdba47021a428b7256adb0c126de2",
+    "specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "archive_extracted_tests": {
+      "node_pass": 79,
+      "python_pass": 21,
+      "reference_cases_pass": 46
+    }
+  },
+  "scientific_rerun": {
+    "numerical_checks_passed": 214230,
+    "numerical_check_failures": 0,
+    "qualifying_transmission_ways": 721,
+    "transmission_line_parts": 737,
+    "transmission_distances_checked": 1144,
+    "sensitivity_scenarios": 13,
+    "original_study_integrity_checks_passed": 300,
+    "original_study_archive_sha256": "950e4d1883695fa46a10b4ce07cc8d860ef29c89b415596fa950bf7281bf37f7",
+    "focused_tests_passed": {
+      "flood_discovery": 4,
+      "resource_arithmetic": 6,
+      "sensitivity": 4
+    },
+    "outputs": [
+      {
+        "preserved_output": "science-regression/native-screening.json",
+        "sha256": "053aaf74fc33e1c5606e5fa86edfe46ba37e6a624d3ab2cb9d9df659c01080fd",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/transmission.json",
+        "sha256": "799b672bf59f480d668abff503e55e268231304671d6614adb134a4e7a93aa2c",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/original-study-freeze.json",
+        "sha256": "c4b1d4fd91f59b040fb725309bb7cfdfe6e699e0183ccc8077ba6231a7fac3b9",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/sensitivity/missing_criterion_bounds.csv",
+        "sha256": "ed5970b162eae693d829567810d9f5f48d270d428347de312cf2c4b9ddbf4adf",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/sensitivity/scenario_rankings.csv",
+        "sha256": "a6b2aecb3f791f6c25c2c4539f38b780b8ad3250e65013c947deeea0a63fa9e7",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/sensitivity/summary.json",
+        "sha256": "3815477d4236e3a39eb1aa91bf108b9ce905b3e8d151d5d89e6509528bb9d7cc",
+        "byte_identical": true
+      },
+      {
+        "preserved_output": "science-regression/sensitivity/top5_overlap.png",
+        "sha256": "28ade49b3caad05ec08964f6d567256bc3f01456bcc60728238d3936ff814d3f",
+        "byte_identical": true
+      }
+    ]
+  },
+  "scope": "Scientific replay used authorised original inputs in read-only mode and the same scientific algorithms. Earlier outputs are retained byte-for-byte. Decision-integrity verification is recorded separately."
+}

@@ -1,0 +1,39 @@
+....................................<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+..<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:67: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(ds.transform * (start[0] + (end[0]-start[0])*t,
+.<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:89: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  native_geometry = transform_geometry(inverse.transform, geometry)
+<isolated-research-copy>/DC_MAP_Pilot_Project/scientific_audit_v1/population.py:53: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  native.append(affine * (start[0] + (end[0] - start[0]) * t,
+..
+----------------------------------------------------------------------
+Ran 46 tests in 2.128s
+
+OK

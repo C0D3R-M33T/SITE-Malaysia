@@ -1,5 +1,9 @@
 # S.I.T.E. Malaysia
 
+This worktree previews the **2.1.2-alpha.1** EATIF research candidate with documentation revision **2.1.2-alpha.1-docs.1**. Start with the [Beginner Handbook](public/handbook/index.html), follow the [65-screen walkthrough](public/handbook/walkthrough/index.html#01-welcome), or consult [Data & Methods](public/data-and-methods/index.html). See [EATIF framework alignment](#eatif-framework-alignment) for the current research status.
+
+## Product Experience 2.0A baseline
+
 **Product Experience 2.0A** is a browser-based workspace for preliminary data-centre infrastructure investigation in Johor and Negeri Sembilan. Analysts define requirements, inspect existing geographical evidence, compare two screening areas, organise enquiries, record an assessment and communicate its saved reasoning.
 
 This directory is the standalone publication repository. Its build uses only the files here. The older `DC_MAP_Pilot_Project` directory is the separately retained research archive; its raw datasets, private workbook, former releases and Git history are not build dependencies.
@@ -50,7 +54,7 @@ Browser QA and its executed scope are recorded separately in `qa/` and the produ
 
 An optional local archive comparison is available with `npm run check:preservation`. It uses the original research directory and the inventory saved locally in `qa/preservation/before.json`.
 
-## Publish
+## Publish Product Experience 2.0A
 
 Use **`SITE_Malaysia`** as the Git repository root for the standalone Product Experience 2.0A app. The deployment source is the `main` branch of [S.I.T.E. Malaysia on GitHub](https://github.com/C0D3R-M33T/SITE-Malaysia).
 
@@ -74,3 +78,15 @@ Projects, enquiries and assessments remain in browser memory. Export the full as
 This is preliminary investigation software. Preserved indicators, historical flood models, proximity and directory context do not establish utility capacity, parcel availability, flood safety, statutory approval or investment suitability. Analyst dispositions remain analyst-entered. The redesign adds no new scientific score or recommendation algorithm.
 
 The repository has no accounts, cloud database, collaborative persistence or authenticated audit service. Its publication checks and local tests do not constitute production security certification. Source and third-party data rights are described in [third-party notices](THIRD_PARTY_NOTICES.md); no new blanket project licence is asserted.
+
+## Evidence-aware reconstruction preview
+
+The 2.1.0-alpha.1 [engineering walkthrough](docs/engineering/ENGINEERING_WALKTHROUGH.md) covers the action-specific evidence review, mapped power-line context, investigation brief and opt-in browser recovery. This release introduced the embedded vector map and made the online basemap optional.
+
+The [engineering review](engineering_reconstruction_release/00_EXECUTIVE_SUMMARY.md) identifies the completed work, verification results and remaining release gates. It describes a local research prototype.
+
+## EATIF framework alignment
+
+Version 2.1.2-alpha.1 is the local corrective research freeze candidate. See the [correction report](EATIF_FRAMEWORK_ALIGNMENT_RELEASE/20_RESEARCH_FREEZE_CORRECTION.md) and [version-specific status](EATIF_FRAMEWORK_ALIGNMENT_RELEASE/project_status-2.1.2-alpha.1.json). Version 2.1.1-alpha.1 remains preserved in its original local research archive. The source baseline and exact EATIF v0.1 specification identities appear in the [alignment release](EATIF_FRAMEWORK_ALIGNMENT_RELEASE/00_EXECUTIVE_SUMMARY.md). Use **Investigate → RCEA records** to work with versioned requirements, claims and evidence arguments. **Compare → EATIF assessment** shows action-specific evidence sufficiency. **Reports** includes prospective finalisation and historical export. The standalone worksheet opens from Investigate and runs offline.
+
+Run `python3 tools/build.py` and `python3 tools/serve.py --port 8016` from this worktree. In the preview, the **Handbook** button opens the beginner guides and **Data & Methods** in the sidebar opens the methodology. The build manifest records the documentation revision. Formal evaluation of this EATIF candidate requires the necessary research approvals.

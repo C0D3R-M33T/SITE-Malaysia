@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S.I.T.E. Malaysia screenshot walkthrough</title>
+<style>
+:root{color-scheme:light;--ink:#102838;--muted:#435966;--line:#d5e2e7;--accent:#006767;--mint:#eaf5f3;--paper:#f3f8f9;--white:#fff}
+*{box-sizing:border-box}html{scroll-margin-top:24px}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.6 system-ui,-apple-system,sans-serif}
+a{color:var(--accent);text-underline-offset:.2em}a:hover{color:#154448}a:focus-visible,summary:focus-visible{outline:3px solid #3176c3;outline-offset:4px}
+.skip{position:absolute;top:-80px;left:12px;z-index:5;background:var(--white);padding:12px}.skip:focus{top:12px}
+.top{background:#112b3a;border-bottom:4px solid #167e77;color:#fff;padding:15px 24px}.top nav{max-width:1320px;margin:auto;display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center}.top a{color:#fff}
+.intro{max-width:1320px;margin:0 auto;padding:45px 24px 30px;display:grid;grid-template-columns:1.6fr 1fr;gap:32px;align-items:center}
+.intro h1{font-size:clamp(2.1rem,5.2vw,4rem);letter-spacing:-.055em;line-height:1.06;margin:0 0 15px}.intro p{max-width:70ch}.lede{font-size:1.19rem;color:var(--muted);margin:0 0 14px}
+.start{display:inline-block;background:var(--accent);color:var(--white);border-radius:7px;padding:.6rem .9rem;font-weight:700;text-decoration:none}.start:hover{background:#154448;color:var(--white)}
+.materials{border:1px solid var(--line);border-radius:15px;padding:22px;background:var(--white);box-shadow:0 12px 30px #10283808}.materials h2{font-size:1.13rem;margin:0}.materials ul{margin:.55rem 0;padding-left:1.4rem}
+.layout{max-width:1320px;margin:auto;display:grid;gap:32px;grid-template-columns:minmax(198px,275px) minmax(0,1fr);padding:0 24px 45px}
+aside nav{position:sticky;top:14px;max-height:calc(100dvh - 28px);overflow:auto;padding:16px;border-radius:12px;border:1px solid var(--line);background:var(--white)}
+aside h2{font-size:1.14rem;margin:0 0 .45rem}details{border-bottom:1px solid var(--line);padding:.48rem 0}details:last-child{border-bottom:0}summary{cursor:pointer}
+aside summary a{font-weight:700}aside ol{font-size:.875rem;margin:.38rem 0;padding-left:1.85rem;color:var(--muted)}aside li{margin:.3rem 0}
+main{min-width:0}.stage{margin-bottom:34px}.stage h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.03em;line-height:1.18;scroll-margin-top:18px;margin:2px 0 18px}
+.step{padding:clamp(16px,3vw,27px);margin-bottom:20px;border-radius:16px;border:1px solid var(--line);background:var(--white);scroll-margin-top:20px}
+.ordinal{font-weight:700;color:var(--accent);margin:0;font-size:.87rem}.step h3{font-size:clamp(1.22rem,2.5vw,1.62rem);line-height:1.27;margin:.12rem 0 .65rem;letter-spacing:-.02em}.step ol{margin:0 0 .9rem;padding-left:1.5rem;max-width:77ch}.step li+li{margin-top:.32rem}
+.note{background:var(--mint);border-left:4px solid #218578;padding:.65rem .85rem;margin:0 0 1.1rem;color:#244b50}
+figure{margin:0}figure a{display:block;line-height:0;border:1px solid #c3d5db;border-radius:8px;overflow:hidden;background:#e6eff2}
+figure img{width:100%;height:auto;display:block}figure img[width="390"]{width:min(100%,390px);margin:0 auto}
+figcaption{font-size:.84rem;color:var(--muted);margin-top:.55rem}.help{border-top:1px solid var(--line);padding-top:22px}.help h2{margin-top:0}.help dl{margin:0}.help dt{font-weight:700;margin-top:12px}.help dd{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);background:var(--white);padding:20px 24px}footer p{max-width:1260px;margin:.3rem auto}
+@media(max-width:810px){.intro,.layout{grid-template-columns:minmax(0,1fr);gap:18px}.intro{padding-top:30px}.layout,.intro,.top,footer{padding-left:15px;padding-right:15px}aside nav{position:static;max-height:310px}}
+@media print{body{background:white}.top,aside,figcaption,.materials,.skip{display:none}.intro,.layout{display:block;padding:0}.intro h1{font-size:24pt}.stage h2{font-size:18pt}.step{break-inside:avoid-page;border:0;padding:0 0 14px;margin:0 0 14px}.step h3{font-size:15pt}figure img{max-height:55vh;object-fit:contain}.note{background:#fff}.help{break-before:page}}
+</style>
+</head>
+<body>
+<a class="skip" href="#steps">Skip to the walkthrough steps</a>
+<div class="top"><nav aria-label="Guide links">
+  <a href="../../index.html"><strong>S.I.T.E. Malaysia workspace</strong></a><a href="../index.html">Beginner handbook</a><a href="../../data-and-methods/index.html">Data &amp; Methods</a>
+</nav></div>
+<header class="intro">
+  <div><h1>Learn S.I.T.E. Malaysia, one screen at a time</h1><p class="lede">A practical screenshot walkthrough for your first data centre investigation. Open the app in another tab and follow the steps with fictional data.</p>
+  <p>Finding an interesting area is the start. Your job is to record what you need, what the evidence actually says, and what still needs a person to check.</p>
+  <a class="start" href="#01-welcome">Start at Step 1</a></div>
+  <div class="materials"><h2>Practice files</h2>
+    <ul><li><a href="../../examples/fictional-rcea-cases.json" download>Download the Willow practice RCEA project (JSON)</a></li>
+    <li><a href="../../eatif/rcea-worksheet.html">Open the printable RCEA worksheet</a></li></ul>
+    <p>Use the app’s fictional examples for exploration. The Willow file is a separate training activity for the RCEA records view.</p>
+  </div>
+</header>
+<div class="layout"><aside><nav aria-label="Walkthrough contents"><h2>Find a step</h2><details open><summary><a href="#stage-1">Start with practice</a></summary><ol start="1"><li><a href="#01-welcome">Find your starting point</a></li><li><a href="#02-fictional-projects">Switch between practice projects</a></li><li><a href="#03-blank">Start a blank project</a></li></ol></details><details open><summary><a href="#stage-2">Describe a project</a></summary><ol start="4"><li><a href="#04-project-identity">Name the project and choose a region</a></li><li><a href="#05-power-inputs">Enter a power scenario</a></li><li><a href="#06-water-inputs">Enter a water assumption</a></li><li><a href="#07-other-inputs">Check cooling, connections and land</a></li><li><a href="#08-expansion-phase">Describe an expansion phase</a></li><li><a href="#09-estimates">Read the estimates and their units</a></li><li><a href="#10-project-framing">Record the purpose before researching</a></li><li><a href="#11-fictional-brief">Follow a prepared investigation</a></li></ol></details><details open><summary><a href="#stage-3">Explore the map and compare</a></summary><ol start="12"><li><a href="#12-map">Get your bearings on the map</a></li><li><a href="#13-layers">Turn map layers on and off</a></li><li><a href="#14-locate-cell">Look up a known area ID</a></li><li><a href="#15-shortlist-controls">Set a shortlist search</a></li><li><a href="#16-shortlist-results">Read ranking, filter and source notes</a></li><li><a href="#17-flood-filter">Try one flood evidence filter</a></li><li><a href="#18-assign-areas">Assign two different cells</a></li><li><a href="#19-area-comparison">Read the side-by-side area summary</a></li><li><a href="#20-flood-support">Keep the flood products separate</a></li><li><a href="#21-flood-bounds">Read exposure and bounds when needed</a></li><li><a href="#22-requirements-evidence">Turn each requirement into a question</a></li><li><a href="#23-scenario-comparison">Compare assumptions between projects</a></li><li><a href="#24-facility-search">Look up facility context</a></li><li><a href="#25-facility-source">Open the original facility reference</a></li></ol></details><details open><summary><a href="#stage-4">Record enquiries and evidence</a></summary><ol start="26"><li><a href="#26-suggested-enquiries">Choose which suggested questions matter</a></li><li><a href="#27-create-enquiry">Create a clearly scoped enquiry</a></li><li><a href="#28-edit-enquiry">Separate task progress from review</a></li><li><a href="#29-filter-enquiries">Find and revisit your tasks</a></li><li><a href="#30-rcea-import">Bring in the separate Willow practice file</a></li><li><a href="#31-record-order">Follow dependency order</a></li><li><a href="#32-rcea-alternative">Name the alternative</a></li><li><a href="#33-rcea-role">Record the responsible role</a></li><li><a href="#34-rcea-policy">Read the applicable policy</a></li><li><a href="#35-rcea-requirement">Define what is required</a></li><li><a href="#36-rcea-claim">State one testable proposition</a></li><li><a href="#37-rcea-evidence">Record what the source actually says</a></li><li><a href="#38-rcea-link">Connect the source to one claim</a></li><li><a href="#39-rcea-action">Name the next action</a></li><li><a href="#40-rcea-obligation">Link the duty to exact records</a></li><li><a href="#41-rcea-task">Add a verification task</a></li><li><a href="#42-record-saved">Save an intentional new record</a></li></ol></details><details open><summary><a href="#stage-5">Assess and explain the decision basis</a></summary><ol start="43"><li><a href="#43-eatif-compare">Review one contemplated action</a></li><li><a href="#44-finalise-form">Enter an EATIF recommendation</a></li><li><a href="#45-first-assessment">Read the saved assessment</a></li><li><a href="#46-revise-authority">Practise a material change</a></li><li><a href="#47-live-blocker">Read the live blocker and the two revisions</a></li><li><a href="#48-reassessment">Read earlier reasoning alongside new changes</a></li><li><a href="#49-successor">Save a successor with the current blocker</a></li><li><a href="#50-source-supersession">Record when a source is no longer current</a></li><li><a href="#51-external-decision">Record a decision someone else made</a></li><li><a href="#52-change-review">Document a reviewed change</a></li></ol></details><details open><summary><a href="#stage-6">Report and protect your work</a></summary><ol start="53"><li><a href="#53-report-choices">Choose the right report output</a></li><li><a href="#54-earlier-assessment">Recognise the earlier assessment view</a></li><li><a href="#55-earlier-finalised">Read the frozen earlier assessment</a></li><li><a href="#56-current-brief">Find the earlier brief and memorandum tools</a></li><li><a href="#57-memorandum-preview">Preview the earlier screening memorandum</a></li><li><a href="#58-workspace-files">Export a complete editable workspace</a></li><li><a href="#59-import-preview">Preview an import before adding it</a></li><li><a href="#60-backup-enabled">Opt in to browser backup</a></li><li><a href="#61-backup-restore">Restore after reopening the app</a></li><li><a href="#62-restore-done">Check that recovery completed</a></li><li><a href="#63-methods">Find the data and methods reader</a></li><li><a href="#64-mobile">Use the same workflow on a small screen</a></li><li><a href="#65-manual-worksheet">Use the printable RCEA worksheet</a></li></ol></details></nav></aside>
+<main id="steps"><section class="stage" aria-labelledby="stage-1"><h2 id="stage-1">Start with practice</h2><article class="step" id="01-welcome" aria-labelledby="title-01-welcome">
+        <header><p class="ordinal">Step 1</p><h3 id="title-01-welcome">Find your starting point</h3></header>
+        <ol><li>Use Create project to start empty.</li><li>Use Open fictional examples to practice with editable made-up projects.</li><li>Use Run fictional screening to watch a prepared comparison. Use Import workspace when you already have a saved file.</li></ol>
+        <p class="note">The menu on the left is your map of the app. Handbook opens a guide in another tab.</p>
+        <figure><a href="screens/01-welcome.png" aria-label="Open full-size screenshot for step 1"><img loading="eager" decoding="async" src="screens/01-welcome.png" width="1440" height="1000" alt="Find your starting point. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="02-fictional-projects" aria-labelledby="title-02-fictional-projects">
+        <header><p class="ordinal">Step 2</p><h3 id="title-02-fictional-projects">Switch between practice projects</h3></header>
+        <ol><li>Open Active project at the top and choose one of the three examples.</li><li>Check the Fictional demonstration label before practising.</li></ol>
+        <p class="note">Each project keeps its own inputs, areas and records.</p>
+        <figure><a href="screens/02-fictional-projects.png" aria-label="Open full-size screenshot for step 2"><img loading="eager" decoding="async" src="screens/02-fictional-projects.png" width="1440" height="1000" alt="Switch between practice projects. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="03-blank" aria-labelledby="title-03-blank">
+        <header><p class="ordinal">Step 3</p><h3 id="title-03-blank">Start a blank project</h3></header>
+        <ol><li>Choose Create project from the welcome screen.</li><li>Read the empty summary in Overview. Open Project brief to add known needs.</li><li>Leave a field empty if you do not know its answer.</li></ol>
+        <p class="note">Unknown answers should stay blank. A zero is a number you must choose deliberately.</p>
+        <figure><a href="screens/03-blank.png" aria-label="Open full-size screenshot for step 3"><img loading="lazy" decoding="async" src="screens/03-blank.png" width="1440" height="1000" alt="Start a blank project. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section><section class="stage" aria-labelledby="stage-2"><h2 id="stage-2">Describe a project</h2><article class="step" id="04-project-identity" aria-labelledby="title-04-project-identity">
+        <header><p class="ordinal">Step 4</p><h3 id="title-04-project-identity">Name the project and choose a region</h3></header>
+        <ol><li>In Overview → Project brief, expand Project identity.</li><li>Enter Practice intake · fictional example, then set Preferred state to Johor.</li></ol>
+        <p class="note">The map screens cover Johor and Negeri Sembilan. A state preference is a filter or description, not an approval.</p>
+        <figure><a href="screens/04-project-identity.png" aria-label="Open full-size screenshot for step 4"><img loading="lazy" decoding="async" src="screens/04-project-identity.png" width="1440" height="1000" alt="Name the project and choose a region. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="05-power-inputs" aria-labelledby="title-05-power-inputs">
+        <header><p class="ordinal">Step 5</p><h3 id="title-05-power-inputs">Enter a power scenario</h3></header>
+        <ol><li>Open Electrical requirements.</li><li>For this exercise use 40 MW IT design load, 80 MW requested grid connection, 50% annual-average utilisation, and PUE of 1.2.</li><li>Leave peak facility power and contracted capacity blank unless separately documented.</li></ol>
+        <p class="note">IT load belongs to computing equipment. A requested connection is the size the project is asking for.</p>
+        <figure><a href="screens/05-power-inputs.png" aria-label="Open full-size screenshot for step 5"><img loading="lazy" decoding="async" src="screens/05-power-inputs.png" width="1440" height="1000" alt="Enter a power scenario. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="06-water-inputs" aria-labelledby="title-06-water-inputs">
+        <header><p class="ordinal">Step 6</p><h3 id="title-06-water-inputs">Enter a water assumption</h3></header>
+        <ol><li>Open Water requirements and put 1.5 into Annual WUE.</li><li>Record average and peak water requirements separately when you have them.</li></ol>
+        <p class="note">Water usage effectiveness (WUE) says how much on-site water is used per unit of IT electricity.</p>
+        <figure><a href="screens/06-water-inputs.png" aria-label="Open full-size screenshot for step 6"><img loading="lazy" decoding="async" src="screens/06-water-inputs.png" width="1440" height="1000" alt="Enter a water assumption. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="07-other-inputs" aria-labelledby="title-07-other-inputs">
+        <header><p class="ordinal">Step 7</p><h3 id="title-07-other-inputs">Check cooling, connections and land</h3></header>
+        <ol><li>Read Cooling requirements, Connectivity requirements and Land &amp; expansion.</li><li>Enter the known equipment, routes, site area or phases. Leave the unknown ones open.</li></ol>
+        <p class="note">A cooling choice alone cannot tell you how much water is available. Map cells cannot show available land.</p>
+        <figure><a href="screens/07-other-inputs.png" aria-label="Open full-size screenshot for step 7"><img loading="lazy" decoding="async" src="screens/07-other-inputs.png" width="1440" height="1000" alt="Check cooling, connections and land. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="08-expansion-phase" aria-labelledby="title-08-expansion-phase">
+        <header><p class="ordinal">Step 8</p><h3 id="title-08-expansion-phase">Describe an expansion phase</h3></header>
+        <ol><li>In Land &amp; expansion, choose Add development phase.</li><li>Enter a phase label and any verified date, power or space assumptions. Keep missing values blank.</li></ol>
+        <p class="note">This is a planning entry. It records a possible later stage.</p>
+        <figure><a href="screens/08-expansion-phase.png" aria-label="Open full-size screenshot for step 8"><img loading="lazy" decoding="async" src="screens/08-expansion-phase.png" width="1440" height="1000" alt="Describe an expansion phase. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="09-estimates" aria-labelledby="title-09-estimates">
+        <header><p class="ordinal">Step 9</p><h3 id="title-09-estimates">Read the estimates and their units</h3></header>
+        <ol><li>Choose Resource estimates in Overview.</li><li>Compare the example with about 175,200 MWh of IT electricity per year, 210,240 MWh facility electricity per year, and 720 m³ of average daily on-site water.</li></ol>
+        <p class="note">These are simple average calculations for the entered values. Peak demand and provider availability require separate evidence.</p>
+        <figure><a href="screens/09-estimates.png" aria-label="Open full-size screenshot for step 9"><img loading="lazy" decoding="async" src="screens/09-estimates.png" width="1440" height="1000" alt="Read the estimates and their units. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="10-project-framing" aria-labelledby="title-10-project-framing">
+        <header><p class="ordinal">Step 10</p><h3 id="title-10-project-framing">Record the purpose before researching</h3></header>
+        <ol><li>Expand Define the project objective and scope.</li><li>Write the purpose, named sponsor or owner, boundaries and time horizon. Press Save project framing.</li></ol>
+        <p class="note">Use a separate fresh fictional project for the standalone Willow import later. A saved framing record counts as RCEA content.</p>
+        <figure><a href="screens/10-project-framing.png" aria-label="Open full-size screenshot for step 10"><img loading="lazy" decoding="async" src="screens/10-project-framing.png" width="1440" height="1000" alt="Record the purpose before researching. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="11-fictional-brief" aria-labelledby="title-11-fictional-brief">
+        <header><p class="ordinal">Step 11</p><h3 id="title-11-fictional-brief">Follow a prepared investigation</h3></header>
+        <ol><li>Choose Run fictional screening. The tool opens a separate fictional Harbour Learning DC project and its brief.</li><li>Read the two area summaries and the caution about what still needs evidence. Use the links under Review the investigation to inspect its steps.</li></ol>
+        <p class="note">The prepared brief is a training demonstration. Its recommendation concerns an investigation step.</p>
+        <figure><a href="screens/11-fictional-brief.png" aria-label="Open full-size screenshot for step 11"><img loading="lazy" decoding="async" src="screens/11-fictional-brief.png" width="1440" height="1000" alt="Follow a prepared investigation. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section><section class="stage" aria-labelledby="stage-3"><h2 id="stage-3">Explore the map and compare</h2><article class="step" id="12-map" aria-labelledby="title-12-map">
+        <header><p class="ordinal">Step 12</p><h3 id="title-12-map">Get your bearings on the map</h3></header>
+        <ol><li>Choose Explore → Areas. Use plus and minus to zoom, and drag to move around.</li><li>Notice the study boundary and the A and B outlines.</li></ol>
+        <p class="note">The starting map works without online tiles. Screening cells are boxes for regional analysis, not land lots.</p>
+        <figure><a href="screens/12-map.png" aria-label="Open full-size screenshot for step 12"><img loading="lazy" decoding="async" src="screens/12-map.png" width="1440" height="1000" alt="Get your bearings on the map. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="13-layers" aria-labelledby="title-13-layers">
+        <header><p class="ordinal">Step 13</p><h3 id="title-13-layers">Turn map layers on and off</h3></header>
+        <ol><li>Open Map layers and tick only the layers you need. Try the screening colours, major roads, mapped substations and mapped high-voltage lines.</li><li>Use the map legend to interpret the colour classes and the A and B outlines.</li></ol>
+        <p class="note">Colours describe relative scores. Nearby infrastructure does not show spare capacity or a connection offer.</p>
+        <figure><a href="screens/13-layers.png" aria-label="Open full-size screenshot for step 13"><img loading="lazy" decoding="async" src="screens/13-layers.png" width="1440" height="1000" alt="Turn map layers on and off. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="14-locate-cell" aria-labelledby="title-14-locate-cell">
+        <header><p class="ordinal">Step 14</p><h3 id="title-14-locate-cell">Look up a known area ID</h3></header>
+        <ol><li>Type JNS-00614 in Locate a screening area by ID.</li><li>Choose Locate on map. To use that area, assign it to A or B separately.</li></ol>
+        <p class="note">Locating an area only moves the map. It does not change the selected pair.</p>
+        <figure><a href="screens/14-locate-cell.png" aria-label="Open full-size screenshot for step 14"><img loading="lazy" decoding="async" src="screens/14-locate-cell.png" width="1440" height="1000" alt="Look up a known area ID. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="15-shortlist-controls" aria-labelledby="title-15-shortlist-controls">
+        <header><p class="ordinal">Step 15</p><h3 id="title-15-shortlist-controls">Set a shortlist search</h3></header>
+        <ol><li>Choose Find candidates. Use the project region or select a covered region.</li><li>Try the road-priority score preset and example limits of 2.5 km to a qualifying substation and 1.5 km to a major road.</li><li>Read the separate historical flood product and evidence filter before pressing Find candidates.</li></ol>
+        <p class="note">Try without a flood filter first. An unknown or incomplete source can change the shortlist without changing the index.</p>
+        <figure><a href="screens/15-shortlist-controls.png" aria-label="Open full-size screenshot for step 15"><img loading="lazy" decoding="async" src="screens/15-shortlist-controls.png" width="1440" height="1000" alt="Set a shortlist search. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="16-shortlist-results" aria-labelledby="title-16-shortlist-results">
+        <header><p class="ordinal">Step 16</p><h3 id="title-16-shortlist-results">Read ranking, filter and source notes</h3></header>
+        <ol><li>Read Candidate shortlist, the count, the selected weights and the overlap with other presets.</li><li>Open a result’s Score breakdown and flood evidence. Review conditions and the underlying support before assigning a cell.</li></ol>
+        <p class="note">Scores help choose questions worth asking. A high score does not answer those questions.</p>
+        <figure><a href="screens/16-shortlist-results.png" aria-label="Open full-size screenshot for step 16"><img loading="lazy" decoding="async" src="screens/16-shortlist-results.png" width="1440" height="1000" alt="Read ranking, filter and source notes. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="17-flood-filter" aria-labelledby="title-17-flood-filter">
+        <header><p class="ordinal">Step 17</p><h3 id="title-17-flood-filter">Try one flood evidence filter</h3></header>
+        <ol><li>Select one Historical flood model and choose a flood evidence filter, then rerun Find candidates.</li><li>Read how many areas lack enough evidence for the filter. Reset to Any source support or modelled exposure to include them in review.</li></ol>
+        <p class="note">The filter is exploratory. Model support is different from flood depth, hazard or safety.</p>
+        <figure><a href="screens/17-flood-filter.png" aria-label="Open full-size screenshot for step 17"><img loading="lazy" decoding="async" src="screens/17-flood-filter.png" width="1440" height="1000" alt="Try one flood evidence filter. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="18-assign-areas" aria-labelledby="title-18-assign-areas">
+        <header><p class="ordinal">Step 18</p><h3 id="title-18-assign-areas">Assign two different cells</h3></header>
+        <ol><li>Press Use as A on one shortlisted result, then Use as B on another.</li><li>Use Compare A and B. You can instead assign specific cell IDs under Areas.</li></ol>
+        <p class="note">Keep track of the exact ID, not just the rank number. The pair belongs to the active project.</p>
+        <figure><a href="screens/18-assign-areas.png" aria-label="Open full-size screenshot for step 18"><img loading="lazy" decoding="async" src="screens/18-assign-areas.png" width="1440" height="1000" alt="Assign two different cells. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="19-area-comparison" aria-labelledby="title-19-area-comparison">
+        <header><p class="ordinal">Step 19</p><h3 id="title-19-area-comparison">Read the side-by-side area summary</h3></header>
+        <ol><li>In Compare → Area comparison, confirm the two cell IDs.</li><li>Read the summary and the differences. Open Recorded indicators &amp; score scenarios if you need exact values.</li></ol>
+        <p class="note">A smaller distance has its own meaning. Check what was measured and what remains unverified.</p>
+        <figure><a href="screens/19-area-comparison.png" aria-label="Open full-size screenshot for step 19"><img loading="lazy" decoding="async" src="screens/19-area-comparison.png" width="1440" height="1000" alt="Read the side-by-side area summary. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="20-flood-support" aria-labelledby="title-20-flood-support">
+        <header><p class="ordinal">Step 20</p><h3 id="title-20-flood-support">Keep the flood products separate</h3></header>
+        <ol><li>In Area comparison, scroll to Flood evidence at a glance.</li><li>Read product, return period, support and exposure separately. Open the detailed flood results and bounds when needed.</li></ol>
+        <p class="note">A modelled zero is a measured result from the model. Missing support is an unknown.</p>
+        <figure><a href="screens/20-flood-support.png" aria-label="Open full-size screenshot for step 20"><img loading="lazy" decoding="async" src="screens/20-flood-support.png" width="1440" height="1000" alt="Keep the flood products separate. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="21-flood-bounds" aria-labelledby="title-21-flood-bounds">
+        <header><p class="ordinal">Step 21</p><h3 id="title-21-flood-bounds">Read exposure and bounds when needed</h3></header>
+        <ol><li>Expand Modelled flood exposure &amp; bounds. Read the valid-support and positive-only measures separately.</li><li>Scroll wide tables sideways to keep A and B in context.</li></ol>
+        <p class="note">Bounds display what follows from stated assumptions about missing coverage. They are not safety thresholds.</p>
+        <figure><a href="screens/21-flood-bounds.png" aria-label="Open full-size screenshot for step 21"><img loading="lazy" decoding="async" src="screens/21-flood-bounds.png" width="1440" height="1000" alt="Read exposure and bounds when needed. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="22-requirements-evidence" aria-labelledby="title-22-requirements-evidence">
+        <header><p class="ordinal">Step 22</p><h3 id="title-22-requirements-evidence">Turn each requirement into a question</h3></header>
+        <ol><li>Choose Requirements &amp; evidence. Expand the technical evidence matrix.</li><li>Compare the recorded requirement with the type and limits of the evidence available.</li></ol>
+        <p class="note">One example question is whether the utility can offer the exact requested connection at a defined location and time.</p>
+        <figure><a href="screens/22-requirements-evidence.png" aria-label="Open full-size screenshot for step 22"><img loading="lazy" decoding="async" src="screens/22-requirements-evidence.png" width="1440" height="1000" alt="Turn each requirement into a question. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="23-scenario-comparison" aria-labelledby="title-23-scenario-comparison">
+        <header><p class="ordinal">Step 23</p><h3 id="title-23-scenario-comparison">Compare assumptions between projects</h3></header>
+        <ol><li>Choose Project scenarios and expand the comparison.</li><li>Check the displayed projects, assumptions and resource estimates before discussing differences.</li></ol>
+        <p class="note">The comparison shows inputs and results side by side. It does not pick a winner.</p>
+        <figure><a href="screens/23-scenario-comparison.png" aria-label="Open full-size screenshot for step 23"><img loading="lazy" decoding="async" src="screens/23-scenario-comparison.png" width="1440" height="1000" alt="Compare assumptions between projects. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="24-facility-search" aria-labelledby="title-24-facility-search">
+        <header><p class="ordinal">Step 24</p><h3 id="title-24-facility-search">Look up facility context</h3></header>
+        <ol><li>Choose Explore → Facility context. Try typing AirTrunk into the search.</li><li>Check which locations and sources the registry reports.</li></ol>
+        <p class="note">A registry record helps you research an existing industry location. Its status or coordinates can be approximate.</p>
+        <figure><a href="screens/24-facility-search.png" aria-label="Open full-size screenshot for step 24"><img loading="lazy" decoding="async" src="screens/24-facility-search.png" width="1440" height="1000" alt="Look up facility context. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="25-facility-source" aria-labelledby="title-25-facility-source">
+        <header><p class="ordinal">Step 25</p><h3 id="title-25-facility-source">Open the original facility reference</h3></header>
+        <ol><li>Select a facility and read the source and evidence limits in its details.</li><li>Use Show reference on map only when it is available.</li></ol>
+        <p class="note">A regional dot or approximate locality does not establish an exact site or prove service availability.</p>
+        <figure><a href="screens/25-facility-source.png" aria-label="Open full-size screenshot for step 25"><img loading="lazy" decoding="async" src="screens/25-facility-source.png" width="1440" height="1000" alt="Open the original facility reference. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section><section class="stage" aria-labelledby="stage-4"><h2 id="stage-4">Record enquiries and evidence</h2><article class="step" id="26-suggested-enquiries" aria-labelledby="title-26-suggested-enquiries">
+        <header><p class="ordinal">Step 26</p><h3 id="title-26-suggested-enquiries">Choose which suggested questions matter</h3></header>
+        <ol><li>Choose Investigate → Enquiries and open Review suggested enquiries.</li><li>Read a question, check its scope and add it only if your investigation needs it.</li></ol>
+        <p class="note">A suggested question is a starting point. It is not a request sent to a provider.</p>
+        <figure><a href="screens/26-suggested-enquiries.png" aria-label="Open full-size screenshot for step 26"><img loading="lazy" decoding="async" src="screens/26-suggested-enquiries.png" width="1440" height="1000" alt="Choose which suggested questions matter. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="27-create-enquiry" aria-labelledby="title-27-create-enquiry">
+        <header><p class="ordinal">Step 27</p><h3 id="title-27-create-enquiry">Create a clearly scoped enquiry</h3></header>
+        <ol><li>Open Create a manual enquiry. Choose Location A and Electricity.</li><li>Give the task a clear title and say exactly what evidence you need.</li><li>Press Add manual enquiry.</li></ol>
+        <p class="note">A task asks for evidence. Creating it does not verify the answer.</p>
+        <figure><a href="screens/27-create-enquiry.png" aria-label="Open full-size screenshot for step 27"><img loading="lazy" decoding="async" src="screens/27-create-enquiry.png" width="1440" height="1000" alt="Create a clearly scoped enquiry. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="28-edit-enquiry" aria-labelledby="title-28-edit-enquiry">
+        <header><p class="ordinal">Step 28</p><h3 id="title-28-edit-enquiry">Separate task progress from review</h3></header>
+        <ol><li>Open the saved enquiry to edit it. Example: mark progress Requested and evidence Not received.</li><li>Save your enquiry changes.</li></ol>
+        <p class="note">Requested, closed or archived describes work progress. It does not say whether a claim has been established.</p>
+        <figure><a href="screens/28-edit-enquiry.png" aria-label="Open full-size screenshot for step 28"><img loading="lazy" decoding="async" src="screens/28-edit-enquiry.png" width="1440" height="1000" alt="Separate task progress from review. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="29-filter-enquiries" aria-labelledby="title-29-filter-enquiries">
+        <header><p class="ordinal">Step 29</p><h3 id="title-29-filter-enquiries">Find and revisit your tasks</h3></header>
+        <ol><li>Use the enquiry filters or Search visible enquiries to find the task.</li><li>Open it to review status, owners, notes and evidence references. Use archive and restore for records you need to keep out of the main list.</li></ol>
+        <p class="note">A filter only changes the visible records. It does not delete work.</p>
+        <figure><a href="screens/29-filter-enquiries.png" aria-label="Open full-size screenshot for step 29"><img loading="lazy" decoding="async" src="screens/29-filter-enquiries.png" width="1440" height="1000" alt="Find and revisit your tasks. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="30-rcea-import" aria-labelledby="title-30-rcea-import">
+        <header><p class="ordinal">Step 30</p><h3 id="title-30-rcea-import">Bring in the separate Willow practice file</h3></header>
+        <ol><li>Use a fictional project with no saved RCEA records or EATIF framing. This walkthrough uses Harbour Learning DC.</li><li>Open Investigate → RCEA records → RCEA project file and manual worksheet.</li><li>Choose the Willow practice JSON linked at the top of this guide.</li></ol>
+        <p class="note">The imported file contains invented questions and sources. It is separate from the formal research cases.</p>
+        <figure><a href="screens/30-rcea-import.png" aria-label="Open full-size screenshot for step 30"><img loading="lazy" decoding="async" src="screens/30-rcea-import.png" width="1440" height="1000" alt="Bring in the separate Willow practice file. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="31-record-order" aria-labelledby="title-31-record-order">
+        <header><p class="ordinal">Step 31</p><h3 id="title-31-record-order">Follow dependency order</h3></header>
+        <ol><li>Review Record entry order and authority. Start with alternatives, occupants of governance roles, and a policy.</li><li>Then record requirements and claims, evidence and its links, followed by an action, obligations and tasks.</li><li>Use save only when linked IDs and revisions are correct.</li></ol>
+        <p class="note">In a fresh project, New record template creates the next record structure. The imported example already has linked records.</p>
+        <figure><a href="screens/31-record-order.png" aria-label="Open full-size screenshot for step 31"><img loading="lazy" decoding="async" src="screens/31-record-order.png" width="1440" height="1000" alt="Follow dependency order. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="32-rcea-alternative" aria-labelledby="title-32-rcea-alternative">
+        <header><p class="ordinal">Step 32</p><h3 id="title-32-rcea-alternative">Name the alternative</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-site/r1 under Existing identity to revise.</li><li>Check a precise site reference and record its spatial precision. Willow is an invented indicative site.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/32-rcea-alternative.png" aria-label="Open full-size screenshot for step 32"><img loading="lazy" decoding="async" src="screens/32-rcea-alternative.png" width="1440" height="1000" alt="Name the alternative. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="33-rcea-role" aria-labelledby="title-33-rcea-role">
+        <header><p class="ordinal">Step 33</p><h3 id="title-33-rcea-role">Record the responsible role</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-sponsor/r1 under Existing identity to revise.</li><li>Read the role, scope and stated authority reference. A name alone gives nobody decision authority.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/33-rcea-role.png" aria-label="Open full-size screenshot for step 33"><img loading="lazy" decoding="async" src="screens/33-rcea-role.png" width="1440" height="1000" alt="Record the responsible role. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="34-rcea-policy" aria-labelledby="title-34-rcea-policy">
+        <header><p class="ordinal">Step 34</p><h3 id="title-34-rcea-policy">Read the applicable policy</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-policy/r1 under Existing identity to revise.</li><li>Confirm what kind of action is allowed and whether alternative routes or conditional review are permitted.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/34-rcea-policy.png" aria-label="Open full-size screenshot for step 34"><img loading="lazy" decoding="async" src="screens/34-rcea-policy.png" width="1440" height="1000" alt="Read the applicable policy. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="35-rcea-requirement" aria-labelledby="title-35-rcea-requirement">
+        <header><p class="ordinal">Step 35</p><h3 id="title-35-rcea-requirement">Define what is required</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-questions/r1 under Existing identity to revise.</li><li>Check the scope, requirement text and the version of the alternative it refers to.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/35-rcea-requirement.png" aria-label="Open full-size screenshot for step 35"><img loading="lazy" decoding="async" src="screens/35-rcea-requirement.png" width="1440" height="1000" alt="Define what is required. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="36-rcea-claim" aria-labelledby="title-36-rcea-claim">
+        <header><p class="ordinal">Step 36</p><h3 id="title-36-rcea-claim">State one testable proposition</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-plan/r1 under Existing identity to revise.</li><li>A claim says exactly what someone proposes is true. Here it is that an enquiry plan exists and names its responders.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/36-rcea-claim.png" aria-label="Open full-size screenshot for step 36"><img loading="lazy" decoding="async" src="screens/36-rcea-claim.png" width="1440" height="1000" alt="State one testable proposition. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="37-rcea-evidence" aria-labelledby="title-37-rcea-evidence">
+        <header><p class="ordinal">Step 37</p><h3 id="title-37-rcea-evidence">Record what the source actually says</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-note/r1 under Existing identity to revise.</li><li>Check its publisher, date, site scope, method, limits and rights. This note assigns respondents. It does not state supply is available.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/37-rcea-evidence.png" aria-label="Open full-size screenshot for step 37"><img loading="lazy" decoding="async" src="screens/37-rcea-evidence.png" width="1440" height="1000" alt="Record what the source actually says. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="38-rcea-link" aria-labelledby="title-38-rcea-link">
+        <header><p class="ordinal">Step 38</p><h3 id="title-38-rcea-link">Connect the source to one claim</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-link/r1 under Existing identity to revise.</li><li>Read the relationship, exact claim and evidence revisions, and the reviewer’s reasons and qualifications.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/38-rcea-link.png" aria-label="Open full-size screenshot for step 38"><img loading="lazy" decoding="async" src="screens/38-rcea-link.png" width="1440" height="1000" alt="Connect the source to one claim. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="39-rcea-action" aria-labelledby="title-39-rcea-action">
+        <header><p class="ordinal">Step 39</p><h3 id="title-39-rcea-action">Name the next action</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-enquiries/r1 under Existing identity to revise.</li><li>The Willow action is to prepare training enquiries. It references the scoped alternative, authority and policy.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/39-rcea-action.png" aria-label="Open full-size screenshot for step 39"><img loading="lazy" decoding="async" src="screens/39-rcea-action.png" width="1440" height="1000" alt="Name the next action. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="40-rcea-obligation" aria-labelledby="title-40-rcea-obligation">
+        <header><p class="ordinal">Step 40</p><h3 id="title-40-rcea-obligation">Link the duty to exact records</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-duty/r1 under Existing identity to revise.</li><li>The obligation connects an exact action, requirement and claim. It names the evidence types and the scope that count.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/40-rcea-obligation.png" aria-label="Open full-size screenshot for step 40"><img loading="lazy" decoding="async" src="screens/40-rcea-obligation.png" width="1440" height="1000" alt="Link the duty to exact records. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="41-rcea-task" aria-labelledby="title-41-rcea-task">
+        <header><p class="ordinal">Step 41</p><h3 id="title-41-rcea-task">Add a verification task</h3></header>
+        <ol><li>In RCEA records, change Record type and select willow-task/r1 under Existing identity to revise.</li><li>Record who will collect and review evidence, what is needed, why it matters and when.</li></ol>
+        <p class="note">The editor prepares a successor draft when you select an existing record. Read it, and save only an intentional change.</p>
+        <figure><a href="screens/41-rcea-task.png" aria-label="Open full-size screenshot for step 41"><img loading="lazy" decoding="async" src="screens/41-rcea-task.png" width="1440" height="1000" alt="Add a verification task. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="42-record-saved" aria-labelledby="title-42-record-saved">
+        <header><p class="ordinal">Step 42</p><h3 id="title-42-record-saved">Save an intentional new record</h3></header>
+        <ol><li>For Tasks, use New record template. Fill a separate example ID, purpose, owner, due date, and matching claim and obligation references.</li><li>Press Save exact revision and read the saved confirmation.</li></ol>
+        <p class="note">To avoid a dangling reference, use a real ID and revision from this practice graph.</p>
+        <figure><a href="screens/42-record-saved.png" aria-label="Open full-size screenshot for step 42"><img loading="lazy" decoding="async" src="screens/42-record-saved.png" width="1440" height="1000" alt="Save an intentional new record. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section><section class="stage" aria-labelledby="stage-5"><h2 id="stage-5">Assess and explain the decision basis</h2><article class="step" id="43-eatif-compare" aria-labelledby="title-43-eatif-compare">
+        <header><p class="ordinal">Step 43</p><h3 id="title-43-eatif-compare">Review one contemplated action</h3></header>
+        <ol><li>Choose Compare → EATIF assessment. Select willow-enquiries/r1.</li><li>Read the status and scroll through each obligation. Confirm the exact evidence arguments supporting the claim.</li></ol>
+        <p class="note">Supported for review applies only to preparing questions for Willow. It does not show utility supply or give permission to build.</p>
+        <figure><a href="screens/43-eatif-compare.png" aria-label="Open full-size screenshot for step 43"><img loading="lazy" decoding="async" src="screens/43-eatif-compare.png" width="1440" height="1000" alt="Review one contemplated action. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="44-finalise-form" aria-labelledby="title-44-finalise-form">
+        <header><p class="ordinal">Step 44</p><h3 id="title-44-finalise-form">Enter an EATIF recommendation</h3></header>
+        <ol><li>In Reports, pick Fictional training reviewer.</li><li>Write the next action and the reason in the two separate boxes.</li><li>Check the selected action in Compare before pressing Finalise selected action assessment.</li></ol>
+        <p class="note">Use small, specific words. Here the judgement is about preparing questions.</p>
+        <figure><a href="screens/44-finalise-form.png" aria-label="Open full-size screenshot for step 44"><img loading="lazy" decoding="async" src="screens/44-finalise-form.png" width="1440" height="1000" alt="Enter an EATIF recommendation. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="45-first-assessment" aria-labelledby="title-45-first-assessment">
+        <header><p class="ordinal">Step 45</p><h3 id="title-45-first-assessment">Read the saved assessment</h3></header>
+        <ol><li>Select the new saved assessment in Reports.</li><li>Check the recorded status, recommendation and rationale. Use Download historical EATIF report (HTML) to save that snapshot.</li></ol>
+        <p class="note">Finalisation records the exact version of the assessment. A person retains decision authority.</p>
+        <figure><a href="screens/45-first-assessment.png" aria-label="Open full-size screenshot for step 45"><img loading="lazy" decoding="async" src="screens/45-first-assessment.png" width="1440" height="1000" alt="Read the saved assessment. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="46-revise-authority" aria-labelledby="title-46-revise-authority">
+        <header><p class="ordinal">Step 46</p><h3 id="title-46-revise-authority">Practise a material change</h3></header>
+        <ol><li>In RCEA records, select Governance roles and willow-sponsor/r1.</li><li>Keep the ID and predecessor. In the prepared r2, change roles to [&quot;sponsor&quot;], set authority to null, and record why the fictional delegation ended.</li><li>Press Save exact revision.</li></ol>
+        <p class="note">Use only the fictional practice graph for this example. An earlier report retains its own evidence.</p>
+        <figure><a href="screens/46-revise-authority.png" aria-label="Open full-size screenshot for step 46"><img loading="lazy" decoding="async" src="screens/46-revise-authority.png" width="1440" height="1000" alt="Practise a material change. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="47-live-blocker" aria-labelledby="title-47-live-blocker">
+        <header><p class="ordinal">Step 47</p><h3 id="title-47-live-blocker">Read the live blocker and the two revisions</h3></header>
+        <ol><li>Return to Compare → EATIF assessment and choose the same action.</li><li>Read Not assessable and Current applicability. Identify the pinned record, new revision, reason and affected obligation.</li></ol>
+        <p class="note">The prior pinned role remains in history. It cannot clear a withdrawn live delegation.</p>
+        <figure><a href="screens/47-live-blocker.png" aria-label="Open full-size screenshot for step 47"><img loading="lazy" decoding="async" src="screens/47-live-blocker.png" width="1440" height="1000" alt="Read the live blocker and the two revisions. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="48-reassessment" aria-labelledby="title-48-reassessment">
+        <header><p class="ordinal">Step 48</p><h3 id="title-48-reassessment">Read earlier reasoning alongside new changes</h3></header>
+        <ol><li>In Reports, select the earlier saved assessment.</li><li>Read the saved recommendation and the new reassessment marker. Expand Previous value and Current value in the changes table.</li></ol>
+        <p class="note">Earlier historical report text stays the same. Current applicability updates beside it.</p>
+        <figure><a href="screens/48-reassessment.png" aria-label="Open full-size screenshot for step 48"><img loading="lazy" decoding="async" src="screens/48-reassessment.png" width="1440" height="1000" alt="Read earlier reasoning alongside new changes. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="49-successor" aria-labelledby="title-49-successor">
+        <header><p class="ordinal">Step 49</p><h3 id="title-49-successor">Save a successor with the current blocker</h3></header>
+        <ol><li>Select the earlier assessment as the predecessor in Reports.</li><li>Write the new reason, name the reviewer, and finalise the same selected action.</li><li>The new saved status shows Not assessable.</li></ol>
+        <p class="note">The new record preserves the blocker. The earlier report remains available.</p>
+        <figure><a href="screens/49-successor.png" aria-label="Open full-size screenshot for step 49"><img loading="lazy" decoding="async" src="screens/49-successor.png" width="1440" height="1000" alt="Save a successor with the current blocker. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="50-source-supersession" aria-labelledby="title-50-source-supersession">
+        <header><p class="ordinal">Step 50</p><h3 id="title-50-source-supersession">Record when a source is no longer current</h3></header>
+        <ol><li>Choose Source supersession and New record template.</li><li>Specify the exact source, the replacement if there is one, the affected claims, the date and why the earlier source changed.</li></ol>
+        <p class="note">Treat this as an example form. Saving a supersession can change the evidence basis for a live action.</p>
+        <figure><a href="screens/50-source-supersession.png" aria-label="Open full-size screenshot for step 50"><img loading="lazy" decoding="async" src="screens/50-source-supersession.png" width="1440" height="1000" alt="Record when a source is no longer current. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="51-external-decision" aria-labelledby="title-51-external-decision">
+        <header><p class="ordinal">Step 51</p><h3 id="title-51-external-decision">Record a decision someone else made</h3></header>
+        <ol><li>Choose External decision records and New record template.</li><li>Use the exact saved assessment and the authority identified in the external record. Copy its reference, date, decision, conditions and any dissent.</li></ol>
+        <p class="note">This form records a real decision made outside the tool. Leave it unsaved in the exercise.</p>
+        <figure><a href="screens/51-external-decision.png" aria-label="Open full-size screenshot for step 51"><img loading="lazy" decoding="async" src="screens/51-external-decision.png" width="1440" height="1000" alt="Record a decision someone else made. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="52-change-review" aria-labelledby="title-52-change-review">
+        <header><p class="ordinal">Step 52</p><h3 id="title-52-change-review">Document a reviewed change</h3></header>
+        <ol><li>Choose Change reviews and New record template.</li><li>Use the exact saved assessment, reviewer and changed dependency. Record what changed and why it matters.</li></ol>
+        <p class="note">A review explains the effect of a change. It cannot make a revoked authority or unsupported mandatory claim favourable.</p>
+        <figure><a href="screens/52-change-review.png" aria-label="Open full-size screenshot for step 52"><img loading="lazy" decoding="async" src="screens/52-change-review.png" width="1440" height="1000" alt="Document a reviewed change. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section><section class="stage" aria-labelledby="stage-6"><h2 id="stage-6">Report and protect your work</h2><article class="step" id="53-report-choices" aria-labelledby="title-53-report-choices">
+        <header><p class="ordinal">Step 53</p><h3 id="title-53-report-choices">Choose the right report output</h3></header>
+        <ol><li>Use Download current EATIF report for the selected action today.</li><li>Use Download historical EATIF report for the selected saved assessment.</li><li>Keep the workspace JSON as the editable record.</li></ol>
+        <p class="note">HTML reports are read-only output. The earlier screening memorandum uses its own earlier assessment format.</p>
+        <figure><a href="screens/53-report-choices.png" aria-label="Open full-size screenshot for step 53"><img loading="lazy" decoding="async" src="screens/53-report-choices.png" width="1440" height="1000" alt="Choose the right report output. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="54-earlier-assessment" aria-labelledby="title-54-earlier-assessment">
+        <header><p class="ordinal">Step 54</p><h3 id="title-54-earlier-assessment">Recognise the earlier assessment view</h3></header>
+        <ol><li>Choose Investigate → Assessments to see earlier analyst drafts and snapshots. Pick a scope and use Create blank assessment draft.</li><li>Enter your role, evidence date and proposed next step. Record why, what is unresolved and when to reconsider. Review the links before using Save draft.</li></ol>
+        <p class="note">This is the earlier screening record format. It does not include a full EATIF action history.</p>
+        <figure><a href="screens/54-earlier-assessment.png" aria-label="Open full-size screenshot for step 54"><img loading="lazy" decoding="async" src="screens/54-earlier-assessment.png" width="1440" height="1000" alt="Recognise the earlier assessment view. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="55-earlier-finalised" aria-labelledby="title-55-earlier-finalised">
+        <header><p class="ordinal">Step 55</p><h3 id="title-55-earlier-finalised">Read the frozen earlier assessment</h3></header>
+        <ol><li>When the draft is ready, use its finalisation button. Check the scope, dates, disposition and saved wording.</li><li>Go to Reports to prepare the memorandum from this snapshot.</li></ol>
+        <p class="note">The memorandum follows the earlier assessment format. The separate Willow EATIF record is still available.</p>
+        <figure><a href="screens/55-earlier-finalised.png" aria-label="Open full-size screenshot for step 55"><img loading="lazy" decoding="async" src="screens/55-earlier-finalised.png" width="1440" height="1000" alt="Read the frozen earlier assessment. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="56-current-brief" aria-labelledby="title-56-current-brief">
+        <header><p class="ordinal">Step 56</p><h3 id="title-56-current-brief">Find the earlier brief and memorandum tools</h3></header>
+        <ol><li>Open the Current investigation brief section to download a snapshot of current inputs and open gaps.</li><li>Use the separate screening memorandum controls with a finalised earlier assessment.</li><li>Use the correct EATIF download controls if you need the full action and record history.</li></ol>
+        <p class="note">Report names are meaningful. A current brief, a historical EATIF report, and a screening memorandum describe different records.</p>
+        <figure><a href="screens/56-current-brief.png" aria-label="Open full-size screenshot for step 56"><img loading="lazy" decoding="async" src="screens/56-current-brief.png" width="1440" height="1000" alt="Find the earlier brief and memorandum tools. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="57-memorandum-preview" aria-labelledby="title-57-memorandum-preview">
+        <header><p class="ordinal">Step 57</p><h3 id="title-57-memorandum-preview">Preview the earlier screening memorandum</h3></header>
+        <ol><li>Choose the finalised earlier assessment. Select Prepare memorandum from selected snapshot and Preview memorandum.</li><li>Read the source assessment and its reasoning. Use the HTML, JSON or browser print options when you need a copy.</li></ol>
+        <p class="note">A report is a readable output. Save an editable workspace separately.</p>
+        <figure><a href="screens/57-memorandum-preview.png" aria-label="Open full-size screenshot for step 57"><img loading="lazy" decoding="async" src="screens/57-memorandum-preview.png" width="1440" height="1000" alt="Preview the earlier screening memorandum. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="58-workspace-files" aria-labelledby="title-58-workspace-files">
+        <header><p class="ordinal">Step 58</p><h3 id="title-58-workspace-files">Export a complete editable workspace</h3></header>
+        <ol><li>Choose Workspace files and find the full workspace controls.</li><li>Use Export workspace in the top bar for all projects, or choose the active project export.</li><li>Keep the JSON file in a place you control.</li></ol>
+        <p class="note">A full workspace includes project records and their histories. Earlier file formats retain less information.</p>
+        <figure><a href="screens/58-workspace-files.png" aria-label="Open full-size screenshot for step 58"><img loading="lazy" decoding="async" src="screens/58-workspace-files.png" width="1440" height="1000" alt="Export a complete editable workspace. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="59-import-preview" aria-labelledby="title-59-import-preview">
+        <header><p class="ordinal">Step 59</p><h3 id="title-59-import-preview">Preview an import before adding it</h3></header>
+        <ol><li>Choose the full workspace file in Workspace files.</li><li>Read the count and types of projects in the preview. Press Add projects from file when the preview matches what you expect.</li></ol>
+        <p class="note">The app imports projects as separate new entries. Cancel if you selected the wrong file.</p>
+        <figure><a href="screens/59-import-preview.png" aria-label="Open full-size screenshot for step 59"><img loading="lazy" decoding="async" src="screens/59-import-preview.png" width="1440" height="1000" alt="Preview an import before adding it. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="60-backup-enabled" aria-labelledby="title-60-backup-enabled">
+        <header><p class="ordinal">Step 60</p><h3 id="title-60-backup-enabled">Opt in to browser backup</h3></header>
+        <ol><li>In Workspace files, choose Enable browser backup and check the saved message.</li><li>Use Save backup now for an explicit save. Download browser backup can make a portable copy.</li></ol>
+        <p class="note">Browser storage belongs to this browser and address. Keep a separate export too.</p>
+        <figure><a href="screens/60-backup-enabled.png" aria-label="Open full-size screenshot for step 60"><img loading="lazy" decoding="async" src="screens/60-backup-enabled.png" width="1440" height="1000" alt="Opt in to browser backup. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="61-backup-restore" aria-labelledby="title-61-backup-restore">
+        <header><p class="ordinal">Step 61</p><h3 id="title-61-backup-restore">Restore after reopening the app</h3></header>
+        <ol><li>Reopen the same app address in this browser profile.</li><li>Go to Workspace files and choose Restore browser backup. Check the active project and saved assessment afterward.</li></ol>
+        <p class="note">Nothing is restored into the active project list until you choose Restore.</p>
+        <figure><a href="screens/61-backup-restore.png" aria-label="Open full-size screenshot for step 61"><img loading="lazy" decoding="async" src="screens/61-backup-restore.png" width="1440" height="1000" alt="Restore after reopening the app. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="62-restore-done" aria-labelledby="title-62-restore-done">
+        <header><p class="ordinal">Step 62</p><h3 id="title-62-restore-done">Check that recovery completed</h3></header>
+        <ol><li>Check the browser backup status and active project.</li><li>Return to Compare or Reports and confirm your exact assessment and history are present.</li></ol>
+        <p class="note">Delete browser backup affects the browser’s stored copy. Keep downloaded files as needed.</p>
+        <figure><a href="screens/62-restore-done.png" aria-label="Open full-size screenshot for step 62"><img loading="lazy" decoding="async" src="screens/62-restore-done.png" width="1440" height="1000" alt="Check that recovery completed. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="63-methods" aria-labelledby="title-63-methods">
+        <header><p class="ordinal">Step 63</p><h3 id="title-63-methods">Find the data and methods reader</h3></header>
+        <ol><li>Choose Data &amp; Methods in the sidebar.</li><li>Use the full reader and its evidence links to check dataset sources, formulas, limitations, policy and release details.</li></ol>
+        <p class="note">Use the methods when you need to explain where a number came from or whether it fits a claim.</p>
+        <figure><a href="screens/63-methods.png" aria-label="Open full-size screenshot for step 63"><img loading="lazy" decoding="async" src="screens/63-methods.png" width="1440" height="1000" alt="Find the data and methods reader. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="64-mobile" aria-labelledby="title-64-mobile">
+        <header><p class="ordinal">Step 64</p><h3 id="title-64-mobile">Use the same workflow on a small screen</h3></header>
+        <ol><li>Use the five main views across the top. Scroll to the relevant section and open its tabs.</li><li>Use a larger screen for wide evidence tables if that makes review easier.</li></ol>
+        <p class="note">The workflow is the same. Horizontal scrolling is available on wide data tables.</p>
+        <figure><a href="screens/64-mobile.png" aria-label="Open full-size screenshot for step 64"><img loading="lazy" decoding="async" src="screens/64-mobile.png" width="390" height="844" alt="Use the same workflow on a small screen. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article><article class="step" id="65-manual-worksheet" aria-labelledby="title-65-manual-worksheet">
+        <header><p class="ordinal">Step 65</p><h3 id="title-65-manual-worksheet">Use the printable RCEA worksheet</h3></header>
+        <ol><li>Open the standalone printable RCEA worksheet from Investigate → RCEA records or from this guide.</li><li>Fill the worksheet sections and download its JSON or print it. Read the file type before trying to import it.</li></ol>
+        <p class="note">Worksheet JSON belongs to the worksheet. It is separate from a full SITE workspace or an application RCEA project file.</p>
+        <figure><a href="screens/65-manual-worksheet.png" aria-label="Open full-size screenshot for step 65"><img loading="lazy" decoding="async" src="screens/65-manual-worksheet.png" width="1440" height="1000" alt="Use the printable RCEA worksheet. Real application screen with the controls described above."></a>
+          <figcaption>Select the image for the full-size view.</figcaption></figure></article></section>
+<section class="help" aria-labelledby="help"><h2 id="help">If you get stuck</h2>
+<dl><dt>A screen looks empty</dt><dd>Check the active project, the view, and the selected tab. Explore, Compare, Investigate and Reports need a project first.</dd>
+<dt>The Willow file is rejected</dt><dd>Import into a fictional project with no saved RCEA records or project framing. Use RCEA project file and manual worksheet for the Willow file. Use Workspace files for an exported workspace.</dd>
+<dt>A site or region is missing</dt><dd>Try Johor or Negeri Sembilan for regional screening. A missing source or score is an uncertainty to investigate.</dd>
+<dt>Save exact revision refuses a record</dt><dd>Check JSON punctuation, project ownership, and both parts of each linked record ID and revision. The editor shows a reason near the Save button.</dd>
+<dt>A map source, provider, or report suggests something is true</dt><dd>Check the claim precisely. A nearby substation does not tell you how much capacity is available. An earlier snapshot records its original basis and cannot override a live blocker.</dd></dl>
+</section></main></div>
+<footer><p><strong>Captured on local research prototype 2.1.2-alpha.1</strong> with fictional work in Chrome/158.0.8127.37.</p>
+<p><a href="capture-receipt.json">Capture details and screenshot hashes (JSON)</a> · <a href="../index.html">Return to the handbook</a></p></footer>
+</body></html>

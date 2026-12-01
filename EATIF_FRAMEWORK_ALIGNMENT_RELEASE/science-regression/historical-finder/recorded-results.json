@@ -1,0 +1,184 @@
+{
+  "scope": "Read/write-isolated copy of the historical research project",
+  "tests": 894,
+  "failed": 6,
+  "passed": 888,
+  "suites": [
+    {
+      "suite": "tests",
+      "command": "python -B -m unittest discover -s tests -p 'test_*.py'",
+      "tests": 37,
+      "passed": 37,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_analyst_assessment_v1",
+      "command": "python -B -m unittest discover -s tests_analyst_assessment_v1 -p 'test_*.py'",
+      "tests": 99,
+      "passed": 98,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_analyst_assessment_v1_test_interface",
+      "command": "node --test tests_analyst_assessment_v1/test_interface.js",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_decision_sandbox_v1",
+      "command": "python -B -m unittest discover -s tests_decision_sandbox_v1 -p 'test_*.py'",
+      "tests": 86,
+      "passed": 85,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_due_diligence_register_v1",
+      "command": "python -B -m unittest discover -s tests_due_diligence_register_v1 -p 'test_*.py'",
+      "tests": 87,
+      "passed": 86,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_due_diligence_register_v1_test_interface",
+      "command": "node --test tests_due_diligence_register_v1/test_interface.js",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_facility_registry_v1_1",
+      "command": "python -B -m unittest discover -s tests_facility_registry_v1_1 -p 'test_*.py'",
+      "tests": 59,
+      "passed": 59,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_facility_registry_v1_1_test_interface",
+      "command": "node --test tests_facility_registry_v1_1/test_interface.js",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_management_report_v1",
+      "command": "python -B -m unittest discover -s tests_management_report_v1 -p 'test_*.py'",
+      "tests": 93,
+      "passed": 92,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_management_report_v1_test_interface",
+      "command": "node --test tests_management_report_v1/test_interface.js",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_operator_planner_v1",
+      "command": "python -B -m unittest discover -s tests_operator_planner_v1 -p 'test_*.py'",
+      "tests": 72,
+      "passed": 72,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_operator_planner_v1_test_interface",
+      "command": "node --test tests_operator_planner_v1/test_interface.js",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_phase2",
+      "command": "python -B -m unittest discover -s tests_phase2 -p 'test_*.py'",
+      "tests": 61,
+      "passed": 61,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_phase2b_v1",
+      "command": "python -B -m unittest discover -s tests_phase2b_v1 -p 'test_*.py'",
+      "tests": 43,
+      "passed": 43,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_scientific_audit_v1",
+      "command": "python -B -m unittest discover -s tests_scientific_audit_v1 -p 'test_*.py'",
+      "tests": 46,
+      "passed": 46,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_scientific_audit_v1_test_comparison",
+      "command": "node --test tests_scientific_audit_v1/test_comparison.js",
+      "tests": 21,
+      "passed": 21,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_site_evidence",
+      "command": "python -B -m unittest discover -s tests_site_evidence -p 'test_*.py'",
+      "tests": 33,
+      "passed": 33,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_site_evidence_test_interface",
+      "command": "node --test tests_site_evidence/test_interface.js",
+      "tests": 20,
+      "passed": 20,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_site_evidence_v3",
+      "command": "python -B -m unittest discover -s tests_site_evidence_v3 -p 'test_*.py'",
+      "tests": 32,
+      "passed": 31,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_site_evidence_v3_test_interface",
+      "command": "node --test tests_site_evidence_v3/test_interface.js",
+      "tests": 21,
+      "passed": 21,
+      "failed": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests_site_evidence_v4",
+      "command": "python -B -m unittest discover -s tests_site_evidence_v4 -p 'test_*.py'",
+      "tests": 49,
+      "passed": 48,
+      "failed": 1,
+      "status": "FAIL"
+    },
+    {
+      "suite": "tests_site_evidence_v4_test_interface",
+      "command": "node --test tests_site_evidence_v4/test_interface.js",
+      "tests": 30,
+      "passed": 30,
+      "failed": 0,
+      "status": "PASS"
+    }
+  ]
+}

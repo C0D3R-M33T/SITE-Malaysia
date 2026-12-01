@@ -1,0 +1,6 @@
+
+> site-malaysia@2.0.0-alpha.1 build
+> python3 tools/build.py
+
+Built S.I.T.E. Product Experience 2.0A: 89 files, 49.66 MiB
+Output: <engineering-worktree>/dist

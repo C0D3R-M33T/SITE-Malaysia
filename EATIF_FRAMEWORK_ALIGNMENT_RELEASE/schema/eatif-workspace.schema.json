@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://site-malaysia.invalid/schemas/eatif-workspace-v1.json",
+  "title": "S.I.T.E. Malaysia EATIF workspace envelope",
+  "description": "Current envelope. The preserved importer separately accepts supported assessment-workspace and engineering workspace formats.",
+  "type": "object",
+  "propertyNames": {
+    "not": {
+      "enum": [
+        "__proto__",
+        "prototype",
+        "constructor"
+      ]
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": "site.eatif.workspace.v1"
+    },
+    "assessment_workspace_json": {
+      "type": "string",
+      "contentMediaType": "application/json",
+      "contentSchema": {
+        "$ref": "https://site-malaysia.invalid/schemas/analyst-assessment-workspace-v1.json"
+      }
+    },
+    "framework_settings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "propertyNames": {
+          "not": {
+            "enum": [
+              "__proto__",
+              "prototype",
+              "constructor"
+            ]
+          }
+        },
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "state": {
+            "$ref": "#/$defs/legacyFrameworkSettings"
+          }
+        },
+        "required": [
+          "project_id",
+          "state"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 20
+    },
+    "rcea_projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "propertyNames": {
+          "not": {
+            "enum": [
+              "__proto__",
+              "prototype",
+              "constructor"
+            ]
+          }
+        },
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "graph": {
+            "$ref": "https://site-malaysia.invalid/schemas/eatif-rcea-project-v1.json"
+          }
+        },
+        "required": [
+          "project_id",
+          "graph"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 20,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "assessment_workspace_json",
+    "framework_settings",
+    "rcea_projects"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "legacyFrameworkSettings": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "schemaVersion": {
+          "const": "site.framework.settings.v1"
+        },
+        "stage": {
+          "enum": [
+            "exploration",
+            "information_gathering",
+            "due_diligence",
+            "engineering",
+            "commercial_regulatory",
+            "formal_review",
+            "external_commitment"
+          ]
+        },
+        "additionalRequirements": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "electricity",
+              "water",
+              "cooling",
+              "telecom",
+              "land",
+              "flood",
+              "regulatory",
+              "environment",
+              "commercial",
+              "access"
+            ]
+          },
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "targets": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "A": {
+              "type": "object",
+              "propertyNames": {
+                "not": {
+                  "enum": [
+                    "__proto__",
+                    "prototype",
+                    "constructor"
+                  ]
+                }
+              },
+              "properties": {
+                "cellId": {
+                  "type": "string",
+                  "pattern": "^JNS-\\d{5}$"
+                },
+                "reference": {
+                  "type": "string",
+                  "maxLength": 240,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "cellId",
+                "reference"
+              ]
+            },
+            "B": {
+              "type": "object",
+              "propertyNames": {
+                "not": {
+                  "enum": [
+                    "__proto__",
+                    "prototype",
+                    "constructor"
+                  ]
+                }
+              },
+              "properties": {
+                "cellId": {
+                  "type": "string",
+                  "pattern": "^JNS-\\d{5}$"
+                },
+                "reference": {
+                  "type": "string",
+                  "maxLength": 240,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "cellId",
+                "reference"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "propertyNames": {
+              "not": {
+                "enum": [
+                  "__proto__",
+                  "prototype",
+                  "constructor"
+                ]
+              }
+            },
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+              },
+              "scope": {
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              "cellId": {
+                "type": "string",
+                "pattern": "^JNS-\\d{5}$"
+              },
+              "requirementId": {
+                "enum": [
+                  "electricity",
+                  "water",
+                  "cooling",
+                  "telecom",
+                  "land",
+                  "flood",
+                  "regulatory",
+                  "environment",
+                  "commercial",
+                  "access"
+                ]
+              },
+              "target": {
+                "type": "string",
+                "maxLength": 240,
+                "pattern": "\\S"
+              },
+              "outcome": {
+                "enum": [
+                  "satisfied",
+                  "not_satisfied",
+                  "unknown",
+                  "not_applicable",
+                  "conditional",
+                  "conflicting_evidence",
+                  "further_specialist_verification_required"
+                ]
+              },
+              "classification": {
+                "enum": [
+                  "direct_observation",
+                  "source_reported",
+                  "modelled_estimate",
+                  "spatial_proxy",
+                  "user_requirement",
+                  "analyst_assumption",
+                  "externally_verified",
+                  "missing",
+                  "conflicting",
+                  "historical",
+                  "superseded"
+                ]
+              },
+              "reviewState": {
+                "enum": [
+                  "unreviewed",
+                  "under_review",
+                  "reviewed"
+                ]
+              },
+              "verificationStatus": {
+                "enum": [
+                  "unverified",
+                  "verified"
+                ]
+              },
+              "recordedAt": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "format": "date"
+              },
+              "supersedes": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "context": {
+                "type": "string",
+                "maxLength": 100000,
+                "pattern": "\\S"
+              },
+              "spatialScope": {
+                "type": "string",
+                "maxLength": 500,
+                "pattern": "\\S"
+              },
+              "basis": {
+                "type": "string",
+                "maxLength": 2000,
+                "pattern": "\\S"
+              },
+              "source": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "sourceDate": {
+                "type": "string",
+                "maxLength": 10
+              },
+              "observationPeriod": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "retrievedOn": {
+                "type": "string",
+                "maxLength": 10
+              },
+              "units": {
+                "type": "string",
+                "maxLength": 100
+              },
+              "method": {
+                "type": "string",
+                "maxLength": 1000
+              },
+              "limitations": {
+                "type": "string",
+                "maxLength": 2000
+              },
+              "reviewer": {
+                "type": "string",
+                "maxLength": 200
+              },
+              "integrity": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "credibility": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "completeness": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "relevance": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "linkedEnquiryId": {
+                "type": "string",
+                "maxLength": 80
+              }
+            },
+            "required": [
+              "id",
+              "scope",
+              "cellId",
+              "requirementId",
+              "target",
+              "outcome",
+              "classification",
+              "reviewState",
+              "verificationStatus",
+              "recordedAt",
+              "context",
+              "spatialScope",
+              "basis"
+            ]
+          },
+          "maxItems": 50
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "stage",
+        "additionalRequirements",
+        "targets",
+        "findings"
+      ]
+    }
+  }
+}

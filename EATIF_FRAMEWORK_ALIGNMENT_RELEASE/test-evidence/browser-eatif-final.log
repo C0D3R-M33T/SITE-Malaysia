@@ -1,0 +1,12 @@
+PASS Aligned version boots with blank workspace
+PASS Fictional RCEA project imports into the active project without a synthetic score
+PASS Case A supports framing information gathering without approving investment
+PASS Case A has insufficient commitment evidence despite the screening context
+PASS Case B retains conditional power and water support as separate claim results
+PASS EATIF assessment fits the mobile viewport
+PASS Case C keeps opposing documents and reports conflict
+PASS A changed operator input flags the affected dependency while preserving the historical outcome
+PASS Opt-in backup restored complete historical graph and distinct remapped project identity
+PASS Current transport gets an import preview including its RCEA graph
+PASS Combined import preserves previous work and exact RCEA history
+{"browser":"Chrome/158.0.8127.37","startedAt":"2026-11-25T20:02:05.854Z","buildManifestSha256":"80de986c5dd3ffd8dc533f2c0a0928083ca35ddb6cdce8001d052feab7691b7f","checks":[{"name":"Aligned version boots with blank workspace","status":"PASS"},{"name":"Fictional RCEA project imports into the active project without a synthetic score","status":"PASS"},{"name":"Case A supports framing information gathering without approving investment","status":"PASS"},{"name":"Case A has insufficient commitment evidence despite the screening context","status":"PASS"},{"name":"Case B retains conditional power and water support as separate claim results","status":"PASS"},{"name":"EATIF assessment fits the mobile viewport","status":"PASS"},{"name":"Case C keeps opposing documents and reports conflict","status":"PASS"},{"name":"Current and historical exports keep separate authority and saved rationale","status":"PASS"},{"name":"A changed operator input flags the affected dependency while preserving the historical outcome","status":"PASS"},{"name":"Historical HTML remains byte-identical after live change","status":"PASS"},{"name":"Combined workspace exports exact RCEA and legacy state","status":"PASS"},{"name":"Opt-in backup restored complete historical graph and distinct remapped project identity","status":"PASS"},{"name":"Current transport gets an import preview including its RCEA graph","status":"PASS"},{"name":"Combined import preserves previous work and exact RCEA history","status":"PASS"}],"externalRequests":0,"runtimeErrors":0,"consoleErrors":0,"passed":true,"completedAt":"2026-11-25T20:02:14.432Z"}

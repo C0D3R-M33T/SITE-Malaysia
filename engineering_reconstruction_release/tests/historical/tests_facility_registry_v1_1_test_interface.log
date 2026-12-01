@@ -1,0 +1,23 @@
+PASS Search across actual name/operator/locality and stable IDs
+PASS Combined operator/status/state filters retain real source claims
+PASS Unlocated register finds withheld sites, with no invented feature
+PASS Evidence location filters respect 56 context points and no A/B/E rows
+PASS 1200 MW is labelled development capacity with source/period and caution
+PASS Missing capacity stays missing and never renders an invented zero
+PASS Every popup/detail capacity observation agrees with source lookup
+PASS Six status symbols and approximate precision semantics are distinguishable
+PASS Source HTML escapes source assertions and blocks unsafe URL schemes
+PASS Approximate detail denies a cell link even if an erroneous join is supplied
+PASS Public embedded artifacts exclude restricted source rows and estimates
+PASS Public map geography is the unchanged original source geometry
+PASS Embedded registry JSON agrees with generated CSV/JSON contract
+{"tests":13,"passed":13,"failed":0}
+✔ tests_facility_registry_v1_1/test_interface.js (288.291875ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 294.82525

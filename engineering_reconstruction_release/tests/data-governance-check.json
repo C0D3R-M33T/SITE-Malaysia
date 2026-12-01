@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "site-evidence-data_matches_preserved_bytes": true,
+    "facility-registry-data_matches_preserved_bytes": true,
+    "context_derivative_matches_manifest_and_embedded_data": true,
+    "explicit_odbl_and_credit_present": true,
+    "distribution_omits_raw_or_internal_data": true,
+    "distribution_omits_private_source_workbook_and_internal_paths_from_html": true,
+    "browser_workspace_contains_fictional_projects": true,
+    "browser_report_fictional_and_has_no_external_resource_loader": true
+  },
+  "dist_file_count": 99,
+  "build_manifest_sha256": "47f87ea98f547e8ba38a5633069c25758d1601894c61e2c518ca3cdb664c9fd5",
+  "scope": "Named public and fictional artifacts, prohibited path and payload markers, and packaging provenance. Publication rights and hosted operation are separately evaluated."
+}

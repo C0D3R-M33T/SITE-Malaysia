@@ -1,0 +1,12 @@
+PASS Blank session and vector-first map
+PASS Legacy import previews before creating projects
+PASS Imported scenarios and preserved history are fictional
+PASS Map search locates a cell without changing selection
+PASS Mapped transmission overlay is visibly enabled
+PASS Formal review requires evidence and scoped sites independently of the rank
+PASS All four historical flood products appear in comparison
+PASS Mobile comparison fits page width
+PASS Reload leaves saved data pending explicit restore
+PASS Browser recovery restores project, enquiry and assessment counts
+PASS Browser recovery remaps finding-to-enquiry references
+{"started_at_utc":"2026-11-25T18:28:11.812Z","browser":"Chrome/158.0.8127.37","checks":[{"name":"Blank session and vector-first map","status":"PASS"},{"name":"Legacy import previews before creating projects","status":"PASS"},{"name":"Imported scenarios and preserved history are fictional","status":"PASS"},{"name":"Map search locates a cell without changing selection","status":"PASS"},{"name":"Mapped transmission overlay is visibly enabled","status":"PASS"},{"name":"Formal review requires evidence and scoped sites independently of the rank","status":"PASS"},{"name":"All four historical flood products appear in comparison","status":"PASS"},{"name":"Mobile comparison fits page width","status":"PASS"},{"name":"Report export includes stage, review state and fictional classification","status":"PASS"},{"name":"Portable workspace includes linked framework settings","status":"PASS"},{"name":"Reload leaves saved data pending explicit restore","status":"PASS"},{"name":"Browser recovery restores project, enquiry and assessment counts","status":"PASS"},{"name":"Browser recovery remaps finding-to-enquiry references","status":"PASS"}],"timings_ms":{"initial_ready_wall":877,"fictional-current-investigation-brief.html":187,"fictional-evidence-aware-workspace.json":242},"screenshots":["desktop-intelligence-dashboard.png","desktop-evidence-comparison.png","mobile-evidence-comparison.png"],"build_manifest_sha256":"c1efe426d02e2735349aff39844dfddd269450ea990395968e3c819255b64214","passed":false,"error":"Download did not complete from #product-export-workspace","boot_error":null,"completed_at_utc":"2026-11-25T18:28:24.274Z"}

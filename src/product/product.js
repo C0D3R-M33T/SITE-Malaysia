@@ -1,26 +1,23 @@
-/* Product Experience 2.0A. Presentation adapter over the preserved domain apps.
- * This module owns navigation only. Project, map, enquiry, assessment and report
- * records remain owned by their original modules. No storage or transmission.
- */
+/* Present preserved screening and investigation records alongside new evidence tools. */
 (function (root) {
   'use strict';
   const document = root.document;
   const byId = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const viewInfo = {
-    overview: ['Project context', 'Overview', 'Define the requirements behind your investigation.'],
+    overview: ['Project context', 'Overview', 'Review project requirements, derived estimates and the next investigation step.'],
     explore: ['Geographical context', 'Explore', 'Find candidate areas, inspect the evidence and choose screening areas A and B.'],
     compare: ['Alternative perspectives', 'Compare', 'Review differences, source support and unresolved requirements.'],
     investigate: ['Investigation workspace', 'Investigate', 'Organise enquiries and record your next investigation judgement.'],
-    reports: ['Communication', 'Reports', 'Prepare a memorandum from a finalised assessment and its saved evidence.'],
+    reports: ['Communication', 'Reports', 'Export a current investigation brief or prepare a memorandum from a saved assessment.'],
     methods: ['Evidence and transparency', 'Data & Methods', 'Understand what the information represents and where its limits lie.'],
     files: ['Local workspace', 'Workspace files', 'Export your investigation to keep it, or import a saved workspace.']
   };
   const tabs = {
     overview: [['brief','Project brief'],['estimates','Resource estimates']],
     explore: [['areas','Areas'],['discovery','Find candidates'],['facilities','Facility context']],
-    compare: [['cells','Area comparison'],['requirements','Requirements & evidence'],['scenarios','Project scenarios']],
-    investigate: [['enquiries','Enquiries'],['assessments','Assessments']]
+    compare: [['cells','Area comparison'],['requirements','Requirements & evidence'],['eatif','EATIF assessment'],['scenarios','Project scenarios']],
+    investigate: [['enquiries','Enquiries'],['rcea','RCEA records'],['assessments','Assessments']]
   };
   const subviews = {overview:'brief',explore:'areas',compare:'cells',investigate:'enquiries'};
   let currentView = 'overview', lastProject = null, pending = false, fittedStudy = false;
@@ -31,6 +28,7 @@
     const D = root.DueDiligenceApp, A = root.AnalystAssessmentApp, R = root.ManagementReportApp;
     if (!P || !X?.map || !D || !A || !R) throw new Error('The screening workspace did not finish loading. Reload the page to try again.');
     const data = JSON.parse(byId('site-evidence-data').textContent);
+    const identity = JSON.parse(byId('site-engineering-identity').textContent);
     const cells = new Map(data.cells.map(cell => [cell.cell_id, cell]));
     const shell = document.createElement('div');
     shell.id = 'product-shell';
@@ -47,7 +45,7 @@
         <header id="product-toolbar" class="product-toolbar">
           <div id="product-project-context"><span id="product-no-project">No active project</span></div>
           <div class="product-toolbar-actions">
-            <span class="product-session-label">Browser session only</span>
+            <span class="product-session-label">Optional browser backup</span>
             <a id="product-handbook-link" href="handbook/index.html" target="_blank" rel="noopener" aria-label="Handbook (opens in a new tab)">Handbook</a>
             <button type="button" data-product-view="files">Workspace files</button>
             <button type="button" id="product-export-workspace" class="product-primary" disabled>Export workspace</button>
@@ -78,13 +76,13 @@
     byId('planner-scenario').previousElementSibling.textContent='Active project';
     move('planner-status','product-notices');
 
-    const welcome=create('section','product-welcome',`<p class="product-eyebrow">Infrastructure screening, with context</p><h2>Start your next investigation.</h2><p class="product-welcome-intro">Bring project requirements, geographical evidence and analyst judgement into one organised workspace.</p><div class="product-welcome-grid"><article class="product-welcome-card" id="product-start-new"><p class="product-eyebrow">Start an investigation</p><h3>Create a project</h3><p>Enter what you know. Unknown requirements can stay blank.</p></article><article class="product-welcome-card" id="product-start-demo"><p class="product-eyebrow">See the workflow</p><h3>Explore a demonstration</h3><p>Use three clearly labelled fictional projects. All assumptions remain editable.</p></article><article class="product-welcome-card"><p class="product-eyebrow">Resume your work</p><h3>Import a workspace</h3><p>Open a saved project, enquiries and assessment history from your own file.</p><button type="button" id="product-import-start" data-product-proxy="assessment-import">Import workspace</button></article></div><p class="product-context-note">Analytical coverage: Johor and Negeri Sembilan. Work stays in this browser session; export a workspace file to keep it.</p>`);
+    const welcome=create('section','product-welcome',`<p class="product-eyebrow">Infrastructure screening, with context</p><h2>Start your next investigation.</h2><p class="product-welcome-intro">Bring project requirements, geographical evidence and analyst judgement into one organised workspace.</p><div class="product-welcome-grid"><article class="product-welcome-card" id="product-start-new"><p class="product-eyebrow">Start an investigation</p><h3>Create a project</h3><p>Enter what you know. Unknown requirements can stay blank.</p></article><article class="product-welcome-card" id="product-start-demo"><p class="product-eyebrow">See the workflow</p><h3>Explore a demonstration</h3><p>Use three clearly labelled fictional projects. All assumptions remain editable.</p></article><article class="product-welcome-card"><p class="product-eyebrow">Resume your work</p><h3>Import a workspace</h3><p>Open a saved project, enquiries and assessment history from your own file.</p><button type="button" id="product-import-start" data-product-view="files">Import workspace</button></article></div><p class="product-context-note">Analytical coverage: Johor and Negeri Sembilan. Export a workspace to keep a portable copy, or enable browser backup in Workspace files.</p>`);
     welcome.id='product-welcome';
     byId('product-view-overview').prepend(welcome);
-    const automateButton = create('button', 'product-primary', 'Automate the process');
+    const automateButton = create('button', 'product-primary', 'Run fictional screening');
     automateButton.type = 'button';
     automateButton.id = 'product-automate';
-    const automationEntry = create('div', 'product-automation-entry', '<p>Screen locations for the fictional Harbour Learning DC project and open its decision brief.</p>');
+    const automationEntry = create('div', 'product-automation-entry', '<p>Compare two areas for the fictional Harbour Learning DC project and open its investigation brief.</p>');
     automationEntry.prepend(automateButton);
     welcome.querySelector('.product-welcome-intro').after(automationEntry);
     const automationStatus = create('p', 'product-context-note');
@@ -119,6 +117,24 @@
     move('management-map-region',mapCard);move('management-resize-region',mapCard);
     const inspection=create('aside','product-inspection',`<h2>Area selection</h2><p class="product-context-note">Choose screening cells for this project. A cell is not an identified land parcel.</p><div id="product-evidence-inspection"></div><button type="button" data-product-view="compare">Compare selected areas →</button>`);inspection.id='product-location-panel';mapGrid.append(inspection);
     inspection.insertBefore(byId('planner-cell-selectors'),byId('product-evidence-inspection'));
+    const locateArea = create('form', 'product-location-search',
+      '<label for="product-cell-search">Locate a screening area by ID</label><div class="product-overview-actions"><input id="product-cell-search" type="search" placeholder="e.g. JNS-00614" maxlength="9" autocomplete="off" required><button type="submit">Locate on map</button></div><p id="product-cell-search-status" role="status"></p>');
+    inspection.insertBefore(locateArea, byId('product-evidence-inspection'));
+    locateArea.addEventListener('submit', event => {
+      event.preventDefault();
+      const id = byId('product-cell-search').value.trim().toUpperCase();
+      if (!cells.has(id)) {
+        title('product-cell-search-status', 'No matching study-area ID found.');
+        return;
+      }
+      const layer = X.layers.grid.getLayers().find(item => item.feature.properties.cell_id === id);
+      if (!layer) {
+        title('product-cell-search-status', 'Map geometry is unavailable for this area.');
+        return;
+      }
+      X.map.fitBounds(layer.getBounds(), { maxZoom: 13, animate: false });
+      title('product-cell-search-status', id + ' centred. Use the A/B selectors to include it in your comparison.');
+    });
     const discoveryResults = create('section', 'product-card product-discovery-results');
     discoveryResults.hidden = true;
     mapGrid.append(discoveryResults);
@@ -144,15 +160,29 @@
     }
     const registryCoverage=byId('registry-panel').querySelector('.registry-overview');
     if(registryCoverage)registryCoverage.querySelector('summary').after(byId('registry-metrics'));
-    byId('product-explore-areas').append(create('p','product-context-note','Original experimental colours are optional. Proximity does not establish available utility capacity. Historical modelled zero does not establish flood safety.'));
+    byId('product-explore-areas').append(create('p','product-context-note','The Regional Infrastructure and Population Screening Index uses qualifying substation proximity, major-road proximity and modelled population density. Review utility serviceability, site conditions and planning evidence separately.'));
 
+    const frameworkComparison = create('div');
+    byId('product-compare-cells').append(frameworkComparison);
     move('preserved-comparison','product-compare-cells');
+    const floodComparison = root.SiteSpatialDiscovery.mountComparison({
+      container: byId('product-compare-cells'), data, escapeHtml: esc,
+    });
+    byId('product-compare-cells').prepend(frameworkComparison);
     byId('preserved-comparison').setAttribute('role','region');byId('preserved-comparison').setAttribute('aria-label','Selected area evidence');byId('preserved-comparison').removeAttribute('aria-labelledby');
     title('comparison-title','Selected area evidence');
     move('planner-section-evidence','product-compare-requirements');
     move('planner-scenario-comparison','product-compare-scenarios');byId('planner-scenario-comparison').open=true;
     move('dd-register','product-investigate-enquiries');
+    const enquirySearch = create('label', '', 'Search visible enquiries<input id="product-enquiry-search" type="search" autocomplete="off" maxlength="160">');
+    byId('dd-register').querySelector('.dd-filters').append(enquirySearch);
+    const enquiryMatches = create('p', 'product-context-note');
+    enquiryMatches.hidden = true;
+    enquiryMatches.setAttribute('role', 'status');
+    byId('dd-task-list').before(enquiryMatches);
     move('assessment-panel','product-investigate-assessments');
+    const frameworkHistory = create('div');
+    byId('product-investigate-assessments').append(frameworkHistory);
     title('dd-title','Enquiries');title('assessment-title','Analyst assessment');
     title('assessment-create','Create assessment draft');
     const empty=create('div','product-empty',`<span class="product-empty-symbol" aria-hidden="true">≡</span><h3>Turn evidence gaps into clear questions.</h3><p>Add an enquiry to record the information you need, who will investigate it and what the response establishes.</p><div class="product-empty-actions"><button type="button" data-product-open="dd-suggestions">Review suggested enquiries</button><button type="button" data-product-open="dd-manual">Create an enquiry</button></div>`);empty.id='product-enquiry-empty';byId('dd-dashboard').before(empty);
@@ -161,6 +191,9 @@
       document.querySelector('.assessment-boundary'),...byId('assessment-panel').querySelectorAll(':scope > .planner-help')]);
     for(const id of ['dd-register','assessment-panel'])byId(id).querySelector(':scope > .planner-eyebrow')?.remove();
     const reportPanel = move('management-report-panel', 'product-content-reports');
+    const currentReport = create('section', 'product-card',
+      '<h2>Current investigation brief</h2><p>Download the current project, evidence gaps, resource estimates and open enquiries for review.</p><button type="button" id="product-download-current-report">Download current brief (HTML)</button>');
+    reportPanel.before(currentReport);
     reportPanel.querySelector('.planner-eyebrow')?.remove();
     title('management-report-title','Screening memorandum');
     const reportEmpty=create('div','product-empty',`<h3>Communicate a recorded assessment.</h3><p>Finalise an analyst assessment before preparing its memorandum. The report keeps the original reasoning and evidence snapshot.</p><button type="button" data-product-view="investigate" data-product-destination-subview="assessments">Go to assessments →</button>`);reportEmpty.id='product-report-empty';reportPanel.prepend(reportEmpty);
@@ -174,8 +207,8 @@
         <button type="button" class="product-primary" id="product-automation-download">Download brief</button>
         <button type="button" id="product-automation-print" disabled>Print / Save as PDF</button>
       </div>
-      <p id="product-automation-stale" class="product-context-note" hidden>Workspace edits are newer than this brief. Run the automation again from Overview to review the saved assessment against those edits.</p>
-      <iframe id="product-decision-brief" title="Harbour Learning DC decision brief" sandbox="allow-same-origin allow-modals"></iframe>
+      <p id="product-automation-stale" class="product-context-note" hidden>Workspace edits are newer than this brief. Run the fictional screening again from Overview to review the saved assessment against those edits.</p>
+      <iframe id="product-decision-brief" title="Harbour Learning DC investigation brief" sandbox="allow-same-origin allow-modals"></iframe>
       <details class="product-disclosure product-automation-review">
         <summary>Review the investigation</summary>
         <nav aria-label="Review the automated investigation" class="product-automation-stages">
@@ -188,7 +221,7 @@
         <button type="button" id="product-automation-export" data-product-proxy="assessment-export-active">Export demo workspace</button>
       </details>`);
     automationResult.id = 'product-automation-result';
-    automationResult.setAttribute('aria-label', 'Demo decision brief');
+    automationResult.setAttribute('aria-label', 'Demo investigation brief');
     automationResult.hidden = true;
     reportPanel.before(automationResult, technicalReports);
     const briefFrame = byId('product-decision-brief');
@@ -225,7 +258,7 @@
       if (automateButton.disabled) return;
       automateButton.disabled = true;
       automationStatus.className = 'product-context-note';
-      automationStatus.textContent = 'Preparing the fictional investigation and decision brief…';
+      automationStatus.textContent = 'Preparing the fictional investigation and investigation brief…';
       automationStatus.hidden = false;
       await new Promise(resolve => root.requestAnimationFrame(() => root.setTimeout(resolve, 0)));
       try {
@@ -254,13 +287,172 @@
     move('assessment-files','product-content-files');byId('assessment-files').open=true;
     byId('assessment-files').querySelector('summary').textContent='Complete investigation workspace';
     title('assessment-export-active','Export active project workspace');title('assessment-export-all','Export all project workspaces');title('assessment-import','Import workspace');
+    const workspacePanel = create('section', 'product-card');
+    byId('product-content-files').prepend(workspacePanel);
+    const workspace = root.SiteWorkspaceControls.mount({
+      panel: workspacePanel,
+      stateLabel: byId('product-session-state'),
+      planner: P,
+      assessment: A,
+      allowedCells: [...cells.keys()],
+      schedule,
+    });
+    const eatifOverview = create('section', 'product-card eatif-panel', `
+      <h2>EATIF project framing</h2>
+      <p data-eatif-overview role="status"></p>
+      <details><summary>Define the project objective and scope</summary>
+        <form class="eatif-fields">
+          <label>Objective<textarea name="objectives" maxlength="12000" rows="2"></textarea></label>
+          <label>Sponsor or decision owner<input name="sponsor" maxlength="500"></label>
+          <label>Scope<input name="scope" maxlength="2000"></label>
+          <label>Time horizon<input name="timeHorizon" maxlength="500"></label>
+          <button type="submit">Save project framing</button>
+        </form>
+      </details>
+      <button type="button" data-product-view="investigate" data-product-destination-subview="rcea">Open RCEA records</button>`);
+    byId('product-overview-brief').prepend(eatifOverview);
+    const eatifCompare = create('section', 'product-card eatif-panel', `
+      <h2>Action-specific evidence assessment</h2>
+      <p>Assess the requirements and evidence for one contemplated action. The regional screening index remains separate. A human decision requires documented authority.</p>
+      <label for="eatif-action">Contemplated action</label><select id="eatif-action"></select>
+      <div data-eatif-status></div>
+      <button type="button" data-product-view="investigate" data-product-destination-subview="rcea">Record evidence or verification tasks</button>
+      <button type="button" data-product-view="reports">Open assessment and reporting</button>`);
+    byId('product-compare-eatif').append(eatifCompare);
+    const eatifRecords = create('section', 'product-card eatif-panel', `
+      <h2>Requirements, claims, evidence and actions</h2>
+      <p>Frame the action, identify requirements, and record exact claims and arguments. Use the revision IDs to bind decision obligations and verification tasks.</p>
+      <details><summary>Record entry order and authority</summary><ol>
+        <li>Define alternatives, governance roles and the applicable policy.</li>
+        <li>Record requirements and their testable claims.</li>
+        <li>Qualify each evidence argument for a particular claim.</li>
+        <li>Bind the action to its policy and exact obligations.</li>
+        <li>Record verification responsibilities and reassess after material changes.</li>
+      </ol></details>
+      <form class="eatif-fields">
+        <label>Record type<select id="eatif-record-type"></select></label>
+        <label>Existing identity to revise<select id="eatif-record"></select></label>
+        <button type="button" id="eatif-new-record">New record template</button>
+        <label class="eatif-full">Record fields (JSON)<textarea id="eatif-record-json" rows="16" spellcheck="false"></textarea></label>
+        <button type="submit">Save exact revision</button>
+      </form>
+      <p data-eatif-record-status role="status"></p>
+      <details><summary>RCEA project file and manual worksheet</summary>
+        <p>Use the full workspace export for combined planner and RCEA recovery. A standalone RCEA file can be imported into an active project without prior RCEA records.</p>
+        <button type="button" id="eatif-json-download">Export structured RCEA project</button>
+        <label>Import RCEA project<input id="eatif-json-upload" type="file" accept=".json,application/json"></label>
+        <a href="eatif/rcea-worksheet.html" target="_blank" rel="noopener">Open standalone printable RCEA worksheet</a>
+      </details>`);
+    byId('product-investigate-rcea').append(eatifRecords);
+    const eatifReports = create('section','product-card eatif-panel',`
+      <h2>EATIF assessments and historical reports</h2>
+      <form class="eatif-fields">
+        <label>Reviewer<select id="eatif-reviewer" name="reviewer" required></select></label>
+        <label class="eatif-full">Analyst recommendation<textarea name="recommendation" required maxlength="12000" rows="2"></textarea></label>
+        <label class="eatif-full">Assessment rationale<textarea name="rationale" required maxlength="12000" rows="2"></textarea></label>
+        <button type="submit">Finalise selected action assessment</button>
+      </form>
+      <label for="eatif-history">Saved assessment or predecessor for a successor record</label>
+      <select id="eatif-history"></select>
+      <div data-eatif-history-status role="status"></div>
+      <button id="eatif-current-report" type="button">Download current EATIF report (HTML)</button>
+      <button id="eatif-historical-report" type="button">Download historical EATIF report (HTML)</button>
+      <p>The earlier screening memorandum uses the legacy assessment format, which is incomplete for EATIF history.</p>`);
+    byId('product-content-reports').prepend(eatifReports);
+    const eatif = root.SiteEatifWorkbench.mount({overview:eatifOverview,compare:eatifCompare,investigate:eatifRecords,
+      reports:eatifReports,planner:P,store:workspace.graphs,identity,onChange:schedule});
+    const framework = root.SiteEvidenceFramework;
+    const frameworkContext = () => {
+      const project = P.getActiveProject();
+      const records = project ? A.getRecords() : [];
+      const selectedId = A.getSelectedId();
+      return {
+        project,
+        evidence: project ? P.getEvidence() : null,
+        register: project ? D.getRegister() : null,
+        settings: workspace.settings.get(project?.project_id) || framework.blankSettings(),
+        record: records.find(record => record.assessment_id === selectedId) ||
+          records.find(record => record.lifecycle === 'finalised' && !record.superseded_by_id),
+      };
+    };
+    const frameworkUI = root.SiteEvidenceFrameworkUI.mount({
+      readContext: frameworkContext,
+      writeSettings(next) {
+        const id = P.getActiveId();
+        if (id) workspace.settings.set(id, framework.validateSettings(next));
+        schedule();
+      },
+      comparisonMount: frameworkComparison,
+      assessmentMount: frameworkHistory,
+    });
+    title('product-framework-comparison-title','Earlier investigation findings');
+    byId('product-download-current-report').addEventListener('click', () => {
+      const context = frameworkContext();
+      if (!context.project) return;
+      const html = root.renderSiteInvestigationReport({
+        project: context.project,
+        assessment: framework.assess(context),
+        calculation: P.getCalculation(),
+        tasks: D.getTasks(),
+        records: A.getRecords(),
+        identity,
+        transmission: root.SiteTransmissionContext,
+        generatedAt: new Date().toISOString(),
+      });
+      const url = root.URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
+      const link = create('a');
+      link.href = url;
+      link.download = 'site-current-investigation-brief.html';
+      link.click();
+      root.setTimeout(() => root.URL.revokeObjectURL(url), 1000);
+    });
+    const fileControls = byId('assessment-files');
+    fileControls.append(create('div', 'product-overview-actions',
+      '<button type="button" id="product-import-preview-action">Choose workspace file</button><input id="product-import-preview-file" type="file" accept=".json,application/json" hidden>'));
+    byId('assessment-import').hidden = true;
+    byId('product-import-preview-action').addEventListener('click', () => byId('product-import-preview-file').click());
+    let importSequence = 0;
+    byId('product-import-preview-file').addEventListener('change', async event => {
+      const file = event.target.files[0];
+      if (!file) return;
+      event.target.value = '';
+      const sequence = ++importSequence;
+      workspace.removePreview();
+      if (file.size > root.SiteWorkspaceRecovery.BYTE_LIMIT) {
+        workspace.status('Import rejected. File exceeds the supported size.');
+        return;
+      }
+      try {
+        const text = await file.text();
+        if (sequence === importSequence) workspace.prepareFile(text);
+      } catch (error) {
+        if (sequence === importSequence) workspace.status('Import rejected. ' + error.message);
+      }
+    });
+    for (const [id, all] of [['assessment-export-active', false], ['assessment-export-all', true]]) {
+      byId(id).addEventListener('click', event => {
+        if (workspace.exportFile(all)) event.stopImmediatePropagation();
+      }, true);
+    }
     const legacyFiles=section('product-content-files','Earlier file formats',[
       byId('dd-workspace-files'),document.querySelector('.planner-file-actions')]);
     legacyFiles.prepend(create('p','product-context-note','These smaller formats omit some investigation history. Use the complete workspace above to retain projects, enquiries and assessments.'));
     title('dd-export-active','Export project + enquiries');title('dd-export-all','Export all projects + enquiries');title('planner-export','Export project brief only');title('planner-import','Import project brief');
     byId('product-content-files').append(create('div','product-card',`<h2>Fictional demonstrations</h2><p>These editable examples contain invented project assumptions, enquiries and assessments. They are not recommended sites or real provider evidence.</p><p><a href="examples/fictional_assessment_workspace.json" download>Download complete demonstration workspace</a></p><button type="button" data-product-proxy="planner-load-demos">Add three fictional project examples</button>`));
-    move('assessment-save-reminder','product-content-files');
-    byId('product-content-methods').prepend(create('div','product-card',`<h2>Understand the evidence</h2><p>This workspace brings together frozen geographical evidence, operator assumptions, enquiry records and analyst judgement. Each keeps its own source and meaning.</p><dl class="product-method-list"><div><dt>Geographical coverage</dt><dd>${data.cells.length.toLocaleString('en-GB')} screening cells in Johor and Negeri Sembilan.</dd></div><div><dt>Modelled evidence</dt><dd>Historical flood products remain separate by source, type and return period. Missing support stays unknown.</dd></div><div><dt>Operator inputs</dt><dd>Requirements and annual-average assumptions are entered by the analyst. They do not establish available supply.</dd></div><div><dt>Investigation records</dt><dd>Enquiry progress and analyst dispositions describe investigation work. They do not grant engineering or investment approval.</dd></div><div><dt>Current release</dt><dd>Product Experience 2.0A · presentation and navigation update.</dd></div></dl><p><a href="docs/USER_GUIDE.md">Product user guide</a> · <a href="docs/QA_REPORT.md">Validation record</a> · <a href="docs/DATA_AND_REPRODUCIBILITY.md">Data and reproducibility</a></p>`));
+    byId('assessment-save-reminder').hidden = true;
+    byId('product-content-methods').prepend(create('div','product-card',`
+      <h2>Read the data and methods guide</h2>
+      <p>See where each data source came from, how the screening results were calculated, and how to review evidence for a proposed action.</p>
+      <p><a id="product-methods-guide-link" href="data-and-methods/index.html" target="_blank" rel="noopener">Open the full Data &amp; Methods guide (opens in a new tab)</a></p>
+      <dl class="product-method-list">
+        <div><dt><a href="data-and-methods/index.html#sources">Data sources</a></dt><dd>${data.cells.length.toLocaleString('en-GB')} screening cells cover the study areas in Johor and Negeri Sembilan.</dd></div>
+        <div><dt><a href="data-and-methods/index.html#screening">Regional screening</a></dt><dd>The index brings together mapped substation proximity, road proximity and modelled population density.</dd></div>
+        <div><dt><a href="data-and-methods/index.html#flood">Flood evidence</a></dt><dd>Read each historical flood product separately. Areas without model coverage have unknown exposure.</dd></div>
+        <div><dt><a href="data-and-methods/index.html#eatif">Evidence and decisions</a></dt><dd>Review claims, evidence and obligations for a specific action. Decisions require the appropriate human authority.</dd></div>
+        <div><dt><a href="data-and-methods/index.html#validation">Verification</a></dt><dd>${esc(identity.software)} is the local corrective research freeze candidate. See what the technical checks covered.</dd></div>
+      </dl>
+      <p><a href="handbook/index.html">Beginner Handbook</a> · <a href="handbook/walkthrough/index.html">Screenshot walkthrough</a></p>
+    `));
     const sources=byId('sources-content')?.closest('details');
     if(sources)move(sources,'product-content-methods');
     move(document.querySelector('.geography-provenance'),'product-content-methods');
@@ -347,7 +539,10 @@
       byId('product-automation-stale').hidden = !reportPanel.querySelector('.management-report-stage-warning');
       byId('product-demo-badge').hidden=!p?.fictional;
       for(const slot of ['A','B'])title('product-location-'+slot.toLowerCase(),slot+' · '+(p?.selected_cells[slot]||'Not selected'));
-      title('product-session-state',has?(A.isDirty()?'Changes in this session · export to keep them':'Workspace exported · keep your downloaded file'):'Create or import a project to begin.');
+      workspace.requestSave();
+      floodComparison.sync(p?.selected_cells);
+      frameworkUI.refresh();
+      eatif.refresh();
       for(const view of ['explore','compare','investigate','reports']){
         byId('product-content-'+view).hidden=!has;
         byId('product-view-'+view).querySelector('.product-project-required').hidden=has;
@@ -356,11 +551,62 @@
       // Legacy tab visibility is replaced by the five parent views; no state is copied.
       for(const id of ['operator-planner-panel','registry-panel','preserved-comparison'])if(byId(id).hidden)byId(id).hidden=false;
       if(has){
-        const fmt=(value,unit)=>value===null||value===undefined?'Not specified':esc(value)+' '+unit;
-        const markup=`<div><span>Project</span><strong>${esc(p.identity.name||'Untitled project')}</strong></div><div><span>Preferred state</span><strong>${esc(p.identity.preferred_state||'No preference')}</strong></div><div><span>Requested connection · operator input</span><strong>${fmt(p.electrical.requested_grid_connection_mw,'MW')}</strong></div>`;
+        const values = P.getCalculation().values;
+        const fmt = (value,unit='') => value === null || value === undefined || value === ''
+          ? 'Unknown' : esc(typeof value === 'number' ? value.toLocaleString('en-MY', { maximumFractionDigits: 2 }) : value) + (unit ? ' ' + unit : '');
+        const row = (label,value) => '<dt>' + label + '</dt><dd>' + value + '</dd>';
+        const card = (heading,rows) => '<article><h2>' + heading + '</h2><dl class="product-summary-list">' + rows.join('') + '</dl></article>';
+        const action = frameworkUI.getAssessment();
+        const unresolved = action?.alternatives.flatMap(area => area.requirements)
+          .filter(item => item.critical && !['satisfied','not_applicable'].includes(item.state)).length || 0;
+        const markup = [
+          card('Project requirements', [
+            row('Project', fmt(p.identity.name)),
+            row('Purpose', fmt(p.identity.category === 'unspecified' ? '' : p.identity.category.replaceAll('_',' '))),
+            row('Development', fmt(p.identity.development_type === 'unspecified' ? '' : p.identity.development_type.replaceAll('_',' '))),
+            row('Preferred state', fmt(p.identity.preferred_state)),
+            row('Planned phases', fmt(p.land.phase_count)),
+            row('IT design load', fmt(p.electrical.it_design_load_mw,'MW')),
+            row('Requested grid connection', fmt(p.electrical.requested_grid_connection_mw,'MW')),
+            row('Peak water supply', fmt(p.water.peak_daily_supply_m3,'m³/day')),
+            row('Cooling system', fmt(p.cooling.system_type === 'undecided' ? '' : p.cooling.system_type)),
+            row('Minimum carriers', fmt(p.telecom.minimum_carrier_count)),
+            row('Required land', fmt(p.land.required_area_ha,'ha')),
+            row('Expansion land', fmt(p.land.expansion_area_ha,'ha')),
+          ]),
+          card('Calculated annual estimates', [
+            row('Annual facility electricity', fmt(values.annual_facility_energy_mwh,'MWh/year')),
+            row('WUE-derived average water', fmt(values.average_daily_water_m3,'m³/day')),
+            row('Annual PUE assumption', fmt(p.electrical.annual_pue)),
+            row('Annual WUE assumption', fmt(p.water.annual_wue_l_per_kwh,'L/kWh IT electricity')),
+            row('Peak facility demand · project input', fmt(p.electrical.peak_facility_demand_mw,'MW')),
+          ]),
+          card('Investigation status', [
+            row('Area A', fmt(p.selected_cells.A)),
+            row('Area B', fmt(p.selected_cells.B)),
+            row('Critical evidence items to resolve', action?.alternatives.length ? fmt(unresolved) : 'Choose an area'),
+            row('Open enquiries', fmt(D.getTasks().filter(task => !task.archived && !['closed','cancelled'].includes(task.enquiry_status)).length)),
+            row('Site evidence', p.selected_cells.A || p.selected_cells.B ? 'Regional observations available in Compare' : 'Select a screening area to inspect regional observations'),
+            row('Next workflow step', p.selected_cells.A || p.selected_cells.B ? 'Review action-specific constraints in Compare' : 'Choose screening alternatives in Explore'),
+          ]),
+        ].join('');
         if(byId('product-project-summary').innerHTML!==markup)byId('product-project-summary').innerHTML=markup;
       }
       const tasks=D.getTasks(), empty=tasks.length===0;
+      const query = byId('product-enquiry-search').value.trim().toLocaleLowerCase('en-MY');
+      const taskIndex = new Map(tasks.map(task => [task.task_id, task]));
+      const taskCards = [...byId('dd-task-list').querySelectorAll('.dd-task-card')];
+      let matches = 0;
+      for (const card of taskCards) {
+        const task = taskIndex.get(card.querySelector('[data-dd-edit]')?.dataset.ddEdit);
+        const content = task && [task.title, task.responsible_organisation, task.suggested_role, task.information_needed]
+          .join(' ').toLocaleLowerCase('en-MY');
+        card.hidden = !!query && !content?.includes(query);
+        if (!card.hidden) matches++;
+      }
+      enquiryMatches.hidden = empty || !query;
+      const matchSummary = matches + ' of ' + taskCards.length + ' filtered enquiries match the search.';
+      if (enquiryMatches.textContent !== matchSummary) enquiryMatches.textContent = matchSummary;
       byId('product-enquiry-empty').hidden=!empty;
       byId('dd-dashboard').hidden=!tasks.some(task=>!task.archived);
       byId('dd-register').querySelector('.dd-filters').hidden=empty;byId('dd-task-list').hidden=empty;
@@ -373,8 +619,11 @@
       const contextText='Use Overview for project inputs and calculations, and Compare for numerical evidence. Public sources, modelled findings and operator requirements retain separate meanings.';
       if(contextNote&&contextNote.textContent!==contextText)contextNote.textContent=contextText;
       renderInspection(p);enhanceFields();enhanceAssessment();
+      const ids = new Set(P.getProjects().map(project => project.project_id));
+      for (const id of workspace.settings.keys()) if (!ids.has(id)) workspace.settings.delete(id);
+      for (const id of workspace.graphs.keys()) if (!ids.has(id)) workspace.graphs.delete(id);
       const newProject=p?.project_id||null;
-      if(newProject!==lastProject){lastProject=newProject;navigate('overview',null,false);if(has)byId('planner-section-identity').open=true;}
+      if(newProject!==lastProject){byId('product-enquiry-search').value='';lastProject=newProject;navigate('overview',null,false);if(has)byId('planner-section-identity').open=true;}
       if (has && currentView === 'explore' && subviews.explore === 'discovery') discovery.sync(p);
       const error=['assessment-status','dd-status','planner-status','management-report-status'].map(byId).find(node=>node?.classList.contains('is-error'));
       const global=byId('product-global-status');global.hidden=!error;if(error&&global.textContent!==error.textContent){global.textContent=error.textContent;global.className='product-error';}
@@ -458,7 +707,7 @@
     editorObserver=new MutationObserver(()=>{enhanceAssessment();});editorObserver.observe(byId('assessment-editor'),{childList:true,subtree:true});
     sync();navigate('overview',null,false);
     document.body.classList.remove('product-loading');byId('product-loading-status')?.remove();
-    root.ProductExperienceApp=Object.freeze({version:'2.0A',ready:true,navigate,getView:()=>currentView,getSubview:view=>subviews[view]||null,refresh:sync});
+    root.ProductExperienceApp=Object.freeze({version:identity.software,ready:true,getRceaGraph:eatif.getGraph,navigate,getView:()=>currentView,getSubview:view=>subviews[view]||null,refresh:sync});
     root.dispatchEvent(new Event('site:product-ready'));
   } catch(error) {
     root.ProductBootError=error.message;

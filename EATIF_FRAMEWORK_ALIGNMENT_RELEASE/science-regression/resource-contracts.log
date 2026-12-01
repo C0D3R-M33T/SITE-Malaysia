@@ -1,0 +1,14 @@
+✔ annual IT energy follows MW times 8760 hours times utilisation fraction (1.500625ms)
+✔ annual facility energy uses annual PUE on IT energy (0.339625ms)
+✔ annual water uses IT-energy WUE boundary and litres per kWh (0.108791ms)
+✔ daily average water converts litres to cubic metres over 365 days (0.116375ms)
+✔ explicit zero is preserved without treating missing inputs as zero (0.156167ms)
+✔ renewables and contracted capacity do not offset the four arithmetic results (1.033ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.33975

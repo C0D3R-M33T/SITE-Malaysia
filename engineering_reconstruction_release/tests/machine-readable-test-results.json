@@ -1,0 +1,77 @@
+{
+  "test_date_malaysia": "2026-11-26",
+  "suites": [
+    {
+      "suite": "Study freeze",
+      "command": "python3 -B verify_study_package.py",
+      "status": "PASS",
+      "result": "300 checks"
+    },
+    {
+      "suite": "Current local unit and contract",
+      "command": "npm test",
+      "status": "PASS",
+      "result": "53 Node, 21 Python"
+    },
+    {
+      "suite": "Source and static publication checks",
+      "command": "npm run check:publication",
+      "status": "PASS",
+      "result": "474 source/output files at the check"
+    },
+    {
+      "suite": "Published workflow regression",
+      "command": "node tests/browser.mjs dist <output>",
+      "status": "PASS",
+      "result": "89 Chrome checks"
+    },
+    {
+      "suite": "Recovery and discovery workflow",
+      "command": "node tests/reconstruction-browser.mjs dist <output> <examples>",
+      "status": "PASS",
+      "result": "20 Chrome checks"
+    },
+    {
+      "suite": "Evidence policy workflow",
+      "command": "node tests/framework-browser.mjs dist <output>",
+      "status": "PASS",
+      "result": "13 Chrome checks"
+    },
+    {
+      "suite": "Independent GIS and score reconstruction",
+      "command": "tools/verify_screening.py native inputs",
+      "status": "PASS",
+      "result": "214,230 numerical and contract checks"
+    },
+    {
+      "suite": "Transmission oracle",
+      "command": "science/verify_transmission_context.py",
+      "status": "PASS",
+      "result": "6 complete dataset-level checks"
+    },
+    {
+      "suite": "Historical repository suites",
+      "command": "isolated research copy, see historical-test-results.json",
+      "status": "FAIL",
+      "result": "888 of 894 passed. Six Finder metadata preservation differences."
+    },
+    {
+      "suite": "External service, regulatory and professional validation",
+      "command": "Qualified external reviewers and authorities",
+      "status": "BLOCKED",
+      "result": "No provider or parcel records capable of substantiating this use"
+    },
+    {
+      "suite": "Cross-browser and assistive technology",
+      "command": "Safari, Firefox, assistive technology and human testing",
+      "status": "NOT RUN",
+      "result": "Chrome evidence covers specified viewports"
+    },
+    {
+      "suite": "Concurrent-user production load",
+      "command": "Production infrastructure test",
+      "status": "NOT APPLICABLE",
+      "result": "No collaborative project server in scope"
+    }
+  ]
+}

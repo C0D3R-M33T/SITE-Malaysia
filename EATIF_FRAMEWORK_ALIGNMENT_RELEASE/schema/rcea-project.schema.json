@@ -1,0 +1,3240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://site-malaysia.invalid/schemas/eatif-rcea-project-v1.json",
+  "title": "S.I.T.E. Malaysia RCEA project",
+  "description": "Canonical RCEA project graph. Exact references, ownership, custody, scope and policy outcomes also require the runtime domain validator.",
+  "type": "object",
+  "propertyNames": {
+    "not": {
+      "enum": [
+        "__proto__",
+        "prototype",
+        "constructor"
+      ]
+    }
+  },
+  "properties": {
+    "schemaVersion": {
+      "const": "site.eatif.rcea-project.v1"
+    },
+    "project": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "fictional": {
+          "type": "boolean"
+        },
+        "originId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "objectives": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "sponsor": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "scope": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "timeHorizon": {
+          "type": "string",
+          "maxLength": 12000
+        }
+      },
+      "required": [
+        "id",
+        "fictional",
+        "name",
+        "objectives",
+        "sponsor",
+        "scope",
+        "timeHorizon"
+      ]
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/alternatives"
+      },
+      "maxItems": 1200
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/roles"
+      },
+      "maxItems": 1200
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/requirements"
+      },
+      "maxItems": 1200
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claims"
+      },
+      "maxItems": 1200
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "maxItems": 1200
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/links"
+      },
+      "maxItems": 1200
+    },
+    "policies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/policies"
+      },
+      "maxItems": 1200
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/actions"
+      },
+      "maxItems": 1200
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/obligations"
+      },
+      "maxItems": 1200
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tasks"
+      },
+      "maxItems": 1200
+    },
+    "supersessions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/supersessions"
+      },
+      "maxItems": 1200
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assessments"
+      },
+      "maxItems": 1200
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/decisions"
+      },
+      "maxItems": 1200
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reviews"
+      },
+      "maxItems": 1200
+    },
+    "changeImpacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "propertyNames": {
+          "not": {
+            "enum": [
+              "__proto__",
+              "prototype",
+              "constructor"
+            ]
+          }
+        },
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "state": {
+            "enum": [
+              "pending"
+            ]
+          },
+          "claimRefs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/revisionReference"
+            },
+            "maxItems": 1200,
+            "minItems": 1
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 12000,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "projectId",
+          "state",
+          "claimRefs",
+          "reason"
+        ]
+      },
+      "maxItems": 1200
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "project",
+    "alternatives",
+    "roles",
+    "requirements",
+    "claims",
+    "evidence",
+    "links",
+    "policies",
+    "actions",
+    "obligations",
+    "tasks",
+    "supersessions",
+    "assessments",
+    "decisions",
+    "reviews"
+  ],
+  "$defs": {
+    "revisionReference": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        }
+      },
+      "required": [
+        "id",
+        "revisionId"
+      ]
+    },
+    "judgement": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "status",
+        "reason"
+      ]
+    },
+    "condition": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "description": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "exposure": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "stopTrigger": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "verificationRationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "deadline": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "satisfied": {
+          "type": "boolean"
+        },
+        "ownerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "evidenceRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "legalOrSafety": {
+          "type": "boolean"
+        },
+        "nonWaivable": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "description",
+        "exposure",
+        "stopTrigger",
+        "satisfied",
+        "ownerRef",
+        "deadline"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "satisfied": {
+                "const": true
+              }
+            },
+            "required": [
+              "satisfied"
+            ]
+          },
+          "then": {
+            "required": [
+              "evidenceRef",
+              "reviewerRef",
+              "reviewDate",
+              "verificationRationale"
+            ]
+          }
+        }
+      ]
+    },
+    "authority": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "reference": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "scope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "type": {
+          "enum": [
+            "organisational",
+            "statutory"
+          ]
+        },
+        "profileIds": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "A7"
+            ]
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "alternativeRefs": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/revisionReference"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "actionRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "allowsConditionalReview": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "reference",
+        "scope",
+        "type",
+        "profileIds"
+      ]
+    },
+    "conditionResult": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "description": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "satisfied": {
+          "type": "boolean"
+        },
+        "bounded": {
+          "type": "boolean"
+        },
+        "legalOrSafety": {
+          "type": "boolean"
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "deadline": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exposure": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stopTrigger": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "description",
+        "satisfied",
+        "bounded",
+        "legalOrSafety",
+        "owner",
+        "deadline",
+        "exposure",
+        "stopTrigger"
+      ]
+    },
+    "policyIssue": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ]
+    },
+    "argumentResult": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "linkRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relationship": {
+          "enum": [
+            "supports",
+            "contradicts",
+            "contextualises"
+          ]
+        },
+        "material": {
+          "type": "boolean"
+        },
+        "scopeCompatibility": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "eligible": {
+          "type": "boolean"
+        },
+        "stale": {
+          "type": "boolean"
+        },
+        "contextual": {
+          "type": "boolean"
+        },
+        "invalid": {
+          "type": "boolean"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policyIssue"
+          },
+          "maxItems": 1200
+        },
+        "reviewerAssertion": {
+          "type": "boolean"
+        },
+        "independentlyAuthenticated": {
+          "const": false
+        },
+        "supersession": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/conditionResult"
+          },
+          "maxItems": 1200
+        }
+      },
+      "required": [
+        "linkRef",
+        "evidenceRef",
+        "relationship",
+        "material",
+        "eligible",
+        "stale",
+        "contextual",
+        "invalid",
+        "issues",
+        "reviewerAssertion",
+        "independentlyAuthenticated",
+        "supersession",
+        "conditions"
+      ]
+    },
+    "claimResult": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "claimRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "supported",
+            "contradicted",
+            "conditional",
+            "unresolved",
+            "conflicting",
+            "stale",
+            "not_applicable"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "invalid": {
+          "type": "boolean"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/conditionResult"
+          },
+          "maxItems": 1200
+        },
+        "arguments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/argumentResult"
+          },
+          "maxItems": 1200
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policyIssue"
+          },
+          "maxItems": 1200
+        },
+        "propositionStatus": {
+          "enum": [
+            "supported",
+            "contradicted",
+            "conditional",
+            "unresolved",
+            "conflicting",
+            "stale",
+            "not_applicable"
+          ]
+        },
+        "obligationScope": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "spatial": {
+              "type": "boolean"
+            },
+            "temporal": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "spatial",
+            "temporal"
+          ]
+        }
+      },
+      "required": [
+        "claimRef",
+        "status",
+        "label",
+        "invalid",
+        "conditions",
+        "arguments",
+        "findings"
+      ]
+    },
+    "obligationResult": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "obligationRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "requirementRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "supported",
+            "contradicted",
+            "conditional",
+            "unresolved",
+            "conflicting",
+            "stale",
+            "not_applicable"
+          ]
+        },
+        "beforeDependencies": {
+          "enum": [
+            "supported",
+            "contradicted",
+            "conditional",
+            "unresolved",
+            "conflicting",
+            "stale",
+            "not_applicable"
+          ]
+        },
+        "criticality": {
+          "enum": [
+            "mandatory",
+            "conditional",
+            "preference"
+          ]
+        },
+        "aggregation": {
+          "enum": [
+            "all",
+            "any"
+          ]
+        },
+        "nonWaivable": {
+          "type": "boolean"
+        },
+        "applicable": {
+          "type": "boolean"
+        },
+        "invalid": {
+          "type": "boolean"
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policyIssue"
+          },
+          "maxItems": 1200
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/conditionResult"
+          },
+          "maxItems": 1200
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimResult"
+          },
+          "maxItems": 1200
+        }
+      },
+      "required": [
+        "obligationRef",
+        "status",
+        "applicable",
+        "invalid",
+        "findings",
+        "conditions",
+        "claims",
+        "beforeDependencies"
+      ]
+    },
+    "policyResult": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "schemaVersion": {
+          "const": "site.eatif.assessment-result.v1"
+        },
+        "policyVersion": {
+          "enum": [
+            "site.eatif.policy.provisional.v1",
+            "site.eatif.policy.provisional.v2"
+          ]
+        },
+        "actionRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "policyRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "profileId": {
+          "anyOf": [
+            {
+              "enum": [
+                "A1",
+                "A2",
+                "A3",
+                "A4",
+                "A5",
+                "A6",
+                "A7"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assessmentDate": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "not_assessable",
+            "outside_scope_refer",
+            "incompatibility_identified",
+            "evidence_not_sufficient",
+            "evidential_basis_supported_for_review",
+            "conditional_review_only"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policyIssue"
+          },
+          "maxItems": 1200
+        },
+        "obligations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/obligationResult"
+          },
+          "maxItems": 1200
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/conditionResult"
+          },
+          "maxItems": 1200
+        },
+        "humanDecisionRequired": {
+          "const": true
+        },
+        "authorisedDecision": {
+          "const": null
+        },
+        "statusVector": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "invalidContext": {
+              "type": "boolean"
+            },
+            "outsideScope": {
+              "type": "boolean"
+            },
+            "authorityState": {
+              "enum": [
+                "missing",
+                "recorded",
+                "outside_scope"
+              ]
+            },
+            "contradictedMandatory": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/revisionReference"
+              },
+              "maxItems": 1200
+            },
+            "unresolvedMandatory": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/revisionReference"
+              },
+              "maxItems": 1200
+            },
+            "unresolvedConditional": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/revisionReference"
+              },
+              "maxItems": 1200
+            },
+            "conditionalEligible": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "invalidContext",
+            "outsideScope",
+            "authorityState",
+            "contradictedMandatory",
+            "unresolvedMandatory",
+            "unresolvedConditional",
+            "conditionalEligible"
+          ]
+        },
+        "applicability": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/currentApplicability"
+          }
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "policyVersion",
+        "actionRef",
+        "policyRef",
+        "profileId",
+        "assessmentDate",
+        "status",
+        "label",
+        "blockers",
+        "obligations",
+        "conditions",
+        "humanDecisionRequired",
+        "authorisedDecision",
+        "statusVector"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "policyVersion": {
+                "const": "site.eatif.policy.provisional.v2"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "applicability"
+            ]
+          }
+        }
+      ]
+    },
+    "scopeReview": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "claimRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "spatial": {
+          "$ref": "#/$defs/judgement"
+        },
+        "temporal": {
+          "$ref": "#/$defs/judgement"
+        }
+      },
+      "required": [
+        "claimRef",
+        "reviewerRef",
+        "reviewDate",
+        "spatial",
+        "temporal"
+      ]
+    },
+    "assessmentSnapshot": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "graph": {
+          "allOf": [
+            {
+              "$ref": "#"
+            },
+            {
+              "properties": {
+                "assessments": {
+                  "type": "array",
+                  "maxItems": 0
+                },
+                "decisions": {
+                  "type": "array",
+                  "maxItems": 0
+                },
+                "reviews": {
+                  "type": "array",
+                  "maxItems": 0
+                }
+              }
+            }
+          ]
+        },
+        "actionRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "result": {
+          "$ref": "#/$defs/policyResult"
+        },
+        "runtime": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "software": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "model": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "dataset": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "policy": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "transmission": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "specification": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "operator": {
+              "type": "object",
+              "propertyNames": {
+                "not": {
+                  "enum": [
+                    "__proto__",
+                    "prototype",
+                    "constructor"
+                  ]
+                }
+              }
+            }
+          },
+          "required": [
+            "software",
+            "model",
+            "dataset"
+          ]
+        },
+        "recommendation": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "recordedAt": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "graph",
+        "actionRef",
+        "reviewerRef",
+        "runtime",
+        "result",
+        "recommendation",
+        "rationale",
+        "recordedAt"
+      ]
+    },
+    "alternatives": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "siteReference": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "spatialPrecision": {
+          "enum": [
+            "regional_cell",
+            "indicative_site",
+            "parcel",
+            "project_scope"
+          ]
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumptions": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "regionalCellId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "regionalScore": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mappedDistanceKm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "siteReference",
+        "spatialPrecision"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "spatialPrecision": {
+                "const": "regional_cell"
+              }
+            },
+            "required": [
+              "spatialPrecision"
+            ]
+          },
+          "then": {
+            "required": [
+              "siteReference"
+            ],
+            "properties": {
+              "siteReference": {
+                "type": "string",
+                "pattern": "^JNS-\\d{5}$"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "roles": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "sponsor",
+              "decision_owner",
+              "coordinator",
+              "evidence_holder",
+              "verifier",
+              "challenger",
+              "steward"
+            ]
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "authority": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/authority"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "conflicts": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "independenceLimits": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expertise": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "name",
+        "roles"
+      ]
+    },
+    "requirements": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "specification": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "owner": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "effectiveDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "alternativeRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200
+        },
+        "units": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "operatorField": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^$|^(identity|electrical|water|cooling|telecom|land)\\.[a-z0-9_]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "specification",
+        "owner",
+        "changeReason",
+        "condition",
+        "effectiveDate",
+        "alternativeRefs"
+      ]
+    },
+    "claims": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "proposition": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "metric": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "spatialScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "temporalScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "statusRationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "alternativeRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumptions": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recordedStatus": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requirementLinks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "propertyNames": {
+              "not": {
+                "enum": [
+                  "__proto__",
+                  "prototype",
+                  "constructor"
+                ]
+              }
+            },
+            "properties": {
+              "requirementRef": {
+                "$ref": "#/$defs/revisionReference"
+              },
+              "part": {
+                "type": "string",
+                "maxLength": 12000,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "requirementRef",
+              "part"
+            ]
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "proposition",
+        "kind",
+        "metric",
+        "spatialScope",
+        "temporalScope",
+        "statusRationale",
+        "requirementLinks"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "publisher": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "observationPeriod": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "geographicScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "projectScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "method": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "limitations": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "rights": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "type": {
+          "enum": [
+            "direct_observation",
+            "documentary_statement",
+            "model_estimate",
+            "proxy",
+            "assumption",
+            "user_requirement",
+            "external_review_assertion"
+          ]
+        },
+        "sourceDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "alternativeRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrievedOn": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effectiveFrom": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expiresOn": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "units": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contentHash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authenticationReference": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceIdentity": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "source",
+        "publisher",
+        "observationPeriod",
+        "geographicScope",
+        "projectScope",
+        "method",
+        "limitations",
+        "rights",
+        "type",
+        "sourceDate"
+      ]
+    },
+    "links": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "claimRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "evidenceRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "relationship": {
+          "enum": [
+            "supports",
+            "contradicts",
+            "contextualises"
+          ]
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "material": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "scopeCompatibility": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "qualifications": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "authority": {
+              "$ref": "#/$defs/judgement"
+            },
+            "provenance": {
+              "$ref": "#/$defs/judgement"
+            },
+            "currency": {
+              "$ref": "#/$defs/judgement"
+            },
+            "geographic": {
+              "$ref": "#/$defs/judgement"
+            },
+            "project": {
+              "$ref": "#/$defs/judgement"
+            },
+            "metric": {
+              "$ref": "#/$defs/judgement"
+            },
+            "method": {
+              "$ref": "#/$defs/judgement"
+            },
+            "completeness": {
+              "$ref": "#/$defs/judgement"
+            },
+            "relevance": {
+              "$ref": "#/$defs/judgement"
+            },
+            "review": {
+              "$ref": "#/$defs/judgement"
+            },
+            "rights": {
+              "$ref": "#/$defs/judgement"
+            }
+          },
+          "required": [
+            "authority",
+            "provenance",
+            "currency",
+            "geographic",
+            "project",
+            "metric",
+            "method",
+            "completeness",
+            "relevance",
+            "review",
+            "rights"
+          ]
+        },
+        "adequacy": {
+          "$ref": "#/$defs/judgement"
+        },
+        "policyEligibility": {
+          "$ref": "#/$defs/judgement"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "maxItems": 1200
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "claimRef",
+        "evidenceRef",
+        "relationship",
+        "reviewerRef",
+        "reviewDate",
+        "material",
+        "rationale",
+        "scopeCompatibility",
+        "qualifications",
+        "adequacy",
+        "policyEligibility"
+      ]
+    },
+    "policies": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "scope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "profileId": {
+          "enum": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ]
+        },
+        "allowsAny": {
+          "type": "boolean"
+        },
+        "allowsConditionalReview": {
+          "type": "boolean"
+        },
+        "outsideScope": {
+          "type": "boolean"
+        },
+        "continuations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policyContinuation"
+          },
+          "maxItems": 1200
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "name",
+        "scope",
+        "rationale",
+        "profileId",
+        "allowsAny",
+        "allowsConditionalReview"
+      ]
+    },
+    "actions": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "purpose": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "commitment": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "cost": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reversibility": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "deadline": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "profileId": {
+          "enum": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ]
+        },
+        "alternativeRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authorityRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "policyRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "purpose",
+        "commitment",
+        "cost",
+        "reversibility",
+        "deadline",
+        "profileId"
+      ]
+    },
+    "obligations": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "actionRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "requirementRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "criticality": {
+          "enum": [
+            "mandatory",
+            "conditional",
+            "preference"
+          ]
+        },
+        "aggregation": {
+          "enum": [
+            "all",
+            "any"
+          ]
+        },
+        "applicability": {
+          "enum": [
+            "applicable",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "requiredSpatialScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "requiredTemporalScope": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "dueDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "nonWaivable": {
+          "type": "boolean"
+        },
+        "alternativeRouteRationale": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "claimScopeReviews": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/scopeReview"
+          },
+          "maxItems": 1200
+        },
+        "applicabilityReview": {
+          "type": "object",
+          "propertyNames": {
+            "not": {
+              "enum": [
+                "__proto__",
+                "prototype",
+                "constructor"
+              ]
+            }
+          },
+          "properties": {
+            "reviewerRef": {
+              "$ref": "#/$defs/revisionReference"
+            },
+            "reason": {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            "date": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "format": "date"
+            }
+          },
+          "required": [
+            "reviewerRef",
+            "reason",
+            "date"
+          ]
+        },
+        "eligibleEvidenceTypes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "direct_observation",
+              "documentary_statement",
+              "model_estimate",
+              "proxy",
+              "assumption",
+              "user_requirement",
+              "external_review_assertion"
+            ]
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "maxItems": 1200
+        },
+        "legalOrSafety": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "actionRef",
+        "requirementRef",
+        "claimRefs",
+        "criticality",
+        "aggregation",
+        "applicability",
+        "rationale",
+        "requiredSpatialScope",
+        "requiredTemporalScope",
+        "dueDate",
+        "nonWaivable",
+        "eligibleEvidenceTypes"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "aggregation": {
+                "const": "any"
+              }
+            },
+            "required": [
+              "aggregation"
+            ]
+          },
+          "then": {
+            "required": [
+              "alternativeRouteRationale"
+            ],
+            "properties": {
+              "alternativeRouteRationale": {
+                "type": "string",
+                "maxLength": 12000,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "applicability": {
+                "const": "not_applicable"
+              }
+            },
+            "required": [
+              "applicability"
+            ]
+          },
+          "then": {
+            "required": [
+              "applicabilityReview"
+            ],
+            "properties": {
+              "nonWaivable": {
+                "const": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "tasks": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "ownerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "verifierRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "obligationRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "dueDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "requestedEvidence": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "materiality": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "priority": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "priorityRationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "progress": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reviewResult": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "estimatedCost": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timing": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reversibility": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "ownerRef",
+        "verifierRef",
+        "claimRefs",
+        "obligationRefs",
+        "dueDate",
+        "requestedEvidence",
+        "materiality",
+        "priority",
+        "priorityRationale",
+        "progress"
+      ]
+    },
+    "supersessions": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "evidenceRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "replacementRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200,
+          "minItems": 1
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "evidenceRef",
+        "replacementRef",
+        "claimRefs",
+        "date",
+        "reason"
+      ]
+    },
+    "assessments": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "actionRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "predecessorRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assessedOn": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/assessmentSnapshot"
+        },
+        "recommendation": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "createdAt": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "actionRef",
+        "reviewerRef",
+        "snapshot",
+        "recommendation",
+        "rationale",
+        "createdAt"
+      ]
+    },
+    "decisions": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "assessmentRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "authorityRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "disposition": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reference": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "conditions": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dissent": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "assessmentRef",
+        "authorityRef",
+        "date",
+        "disposition",
+        "reason",
+        "reference"
+      ]
+    },
+    "reviews": {
+      "type": "object",
+      "propertyNames": {
+        "not": {
+          "enum": [
+            "__proto__",
+            "prototype",
+            "constructor"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+        },
+        "previousRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changeReason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "assessmentRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "reviewerRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "format": "date"
+        },
+        "dependency": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "before": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "after": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "projectId",
+        "assessmentRef",
+        "reviewerRef",
+        "date",
+        "dependency",
+        "before",
+        "after",
+        "reason"
+      ]
+    },
+    "policyContinuation": {
+      "type": "object",
+      "properties": {
+        "policyRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "actionRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "authorityRef": {
+          "$ref": "#/$defs/revisionReference"
+        },
+        "approvedOn": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "expiresOn": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "reference": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "policyRef",
+        "actionRef",
+        "authorityRef",
+        "approvedOn",
+        "expiresOn",
+        "reason",
+        "reference"
+      ]
+    },
+    "currentApplicability": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "invalid",
+            "refer",
+            "evidence",
+            "recorded"
+          ]
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "pinnedRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currentRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/revisionReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "obligationRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionReference"
+          },
+          "maxItems": 1200
+        },
+        "changeReason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 12000,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval": {
+          "$ref": "#/$defs/policyContinuation"
+        }
+      },
+      "required": [
+        "level",
+        "code",
+        "message",
+        "pinnedRef",
+        "currentRef",
+        "obligationRefs",
+        "changeReason"
+      ]
+    }
+  }
+}

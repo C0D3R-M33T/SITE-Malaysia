@@ -527,3 +527,44 @@ body.product-experience .assessment-save-reminder {background:var(--site-warning
   body.product-experience {background:white;font-size:11pt;}
   .product-view {max-width:none;}
 }
+
+/* Investment dashboard and local recovery controls. */
+.product-summary-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px 10px;
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.4;
+}
+.product-summary-list dt { color: var(--site-muted); }
+.product-summary-list dd { margin: 0; font-weight: 620; overflow-wrap: anywhere; }
+#workspace-import-preview {
+  margin-top: 16px;
+  padding: 13px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+}
+#workspace-backup-status { margin-top: 10px; }
+@media (max-width: 570px) {
+  .product-summary-grid { grid-template-columns: 1fr; }
+}
+.product-location-search { margin: 12px 0; }
+.product-location-search input { flex: 1 1 10ch; min-width: 0; }
+.product-location-search label { display: block; font-size: 0.8rem; font-weight: 650; }
+.product-location-search [role="status"] { font-size: 0.78rem; }
+
+.eatif-panel { margin: 0 0 16px; min-width: 0; }
+.eatif-panel > * + * { margin-top: 10px; }
+.eatif-panel label { display: grid; gap: 5px; min-width: 0; align-items: start; }
+.eatif-panel input, .eatif-panel select, .eatif-panel textarea { min-width: 0; max-width: 100%; }
+.eatif-panel textarea { width: 100%; }
+.eatif-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: end; gap: 12px; }
+.eatif-full { grid-column: 1/-1; }
+.eatif-scroll { max-width:100%; overflow:auto; }
+.eatif-scroll table { border-collapse:collapse; width:100%; min-width: 550px; }
+.eatif-scroll th,.eatif-scroll td { vertical-align:top; text-align:left; padding:8px; border-bottom:1px solid var(--site-line); }
+.eatif-scroll pre { max-width:25ch; max-height: 220px; white-space:pre-wrap; overflow:auto; overflow-wrap:anywhere; }
+.eatif-result { border-left:3px solid var(--site-teal); background:#eaf2f4; padding:9px; }
+#eatif-record-json { font-family: ui-monospace, monospace; font-size: 0.82rem; }
+@media (max-width:620px) { .eatif-fields { grid-template-columns:1fr; } }

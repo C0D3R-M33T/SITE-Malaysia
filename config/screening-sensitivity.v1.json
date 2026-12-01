@@ -1,0 +1,20 @@
+{
+  "id": "site.screening.exploratory.v1",
+  "source_model": "1.1",
+  "top_k": [5, 20, 50],
+  "experiments": [
+    {"id": "baseline", "preset": "baseline"},
+    {"id": "power_priority", "preset": "power_priority"},
+    {"id": "road_priority", "preset": "road_priority"},
+    {"id": "population_priority", "preset": "population_priority"},
+    {"id": "power_decay_12km", "preset": "baseline", "scale": {"power": 12}},
+    {"id": "power_decay_18km", "preset": "baseline", "scale": {"power": 18}},
+    {"id": "road_decay_4km", "preset": "baseline", "scale": {"road": 4}},
+    {"id": "road_decay_6km", "preset": "baseline", "scale": {"road": 6}},
+    {"id": "without_power", "preset": "baseline", "omit": "power"},
+    {"id": "without_road", "preset": "baseline", "omit": "road"},
+    {"id": "without_population", "preset": "baseline", "omit": "population"},
+    {"id": "include_clipped_cells", "preset": "baseline", "include_clipped_cells": true},
+    {"id": "require_full_riverine_rp50_support", "preset": "baseline", "require_full_flood_support": "riverine_rp50"}
+  ]
+}

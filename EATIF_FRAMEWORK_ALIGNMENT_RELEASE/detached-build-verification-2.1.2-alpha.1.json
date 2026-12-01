@@ -1,0 +1,9 @@
+{
+  "schema_version": "site.eatif.detached-build-verification.v1",
+  "version": "2.1.2-alpha.1",
+  "command": "python3 -B tools/build.py",
+  "source_files": 355,
+  "runtime_artifacts": 104,
+  "build_manifest_sha256": "dd140256f957398a01a429d95fa78fdcbd4142f82fd6d208b476eee36ec8957a",
+  "byte_identical": true
+}

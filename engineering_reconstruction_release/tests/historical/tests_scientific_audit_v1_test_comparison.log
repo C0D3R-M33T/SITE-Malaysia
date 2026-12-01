@@ -1,0 +1,29 @@
+✔ selection starts empty and never recommends a default cell (0.871709ms)
+✔ two distinct cells can be selected and a location replaced without mutation (0.118667ms)
+✔ duplicate, unknown and invalid-slot selections fail clearly (0.167792ms)
+✔ clear affects only its chosen location (0.098583ms)
+✔ observed zero is displayed as zero and missing as unavailable (29.274083ms)
+✔ support percentage precision does not turn tiny support into zero or partial into full (0.18625ms)
+✔ positive source area is not formatted as observed zero (0.100292ms)
+✔ partial support retains tiny missing area and exact source-area details (1.03675ms)
+✔ comparison labels population year, distances and original scenarios (1.316ms)
+✔ unrankable cells retain unavailable scores and a precise explanation (0.533834ms)
+✔ all four flood products show distinct support states without new exposure metrics (0.953375ms)
+✔ flood support labels never label an unsupported cell as zero hazard (0.856916ms)
+✔ comparison explains proximity differences while capacity remains unresolved (0.220333ms)
+✔ evidence panel distinguishes modelled values, proxies and authoritative information (0.251084ms)
+✔ checklist preserves globally unresolved requirements without a verification toggle (0.630209ms)
+✔ cell-specific support observations are separated from global evidence gaps (0.15675ms)
+✔ untrusted display fields are escaped rather than executable markup (0.516417ms)
+✔ pure renderers are deterministic and do not alter supplied scientific values (2.186792ms)
+✔ DOM event wiring selects, rejects duplicates, replaces, filters and clears two cells (7.714542ms)
+✔ DOM map assignment honours active A/B slot and updates selection highlight (3.909084ms)
+✔ public source references are rendered while exact source values stay unchanged (1.0475ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 102.668083

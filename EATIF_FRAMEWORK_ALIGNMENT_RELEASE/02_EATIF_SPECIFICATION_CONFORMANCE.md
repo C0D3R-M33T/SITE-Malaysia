@@ -1,0 +1,24 @@
+# EATIF specification identity and conformance
+
+The user supplied *Formal EATIF Framework Specification and Theoretical Development Report v0.1* after the initial search. The file `EATIF_Framework_Specification_and_Theoretical_Development_Report_v0.1.docx` matches the specified SHA-256 `4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472`. Review used the document paragraphs and table cells in `word/document.xml`. Digest verification establishes source identity. The document identifies itself as a research working proposal for supervisory review. [Specification inventory](specification-source-inventory.json)
+
+The supplied engineering brief, SHA-256 `be17f8ef75064b53b6c1c1cda45d2e0ac762651873ad06cd166ae32c62d556d7`, sets the deliverables and engineering execution requirements. References below are to verified EATIF v0.1 unless they name the engineering brief. The historical S.I.T.E. protocol and engineering reconstruction retain their own identities.
+
+| Sections | Authoritative requirement reviewed | Release evidence |
+|---|---|---|
+| §§1–3 | One contemplated action under a declared context and policy. Separate preferences, claim adequacy, evidential sufficiency, readiness and authority. | [Decision rules](06_ACTION_POLICY_AND_DECISION_RULES.md), [acceptance](17_FINAL_ACCEPTANCE_REPORT.md) |
+| §§4–5 | Project-scoped RCEA revisions, many-to-many claim arguments, claims with scoped evidence qualification and retained contrary evidence. | [Domain model](04_RCEA_DOMAIN_MODEL_AND_SCHEMA.md), [claim semantics](05_CLAIM_EVIDENCE_SEMANTICS.md), [independent oracle](10_INDEPENDENT_FRAMEWORK_ORACLE.md) |
+| §§6–8 | Deterministic non-compensatory rule precedence, proportionate action framing, human authority and exact historical context, followed by scoped change review. | [Governance](07_GOVERNANCE_AND_AUTHORITY_MODEL.md), [history](08_HISTORICAL_SNAPSHOTS_AND_REASSESSMENT.md) |
+| §§9–10 | Three illustrative fictional cases, ten design principles and four evaluable propositions with conceptual evidence separate from empirical results. | [Oracle](10_INDEPENDENT_FRAMEWORK_ORACLE.md), [design traceability](13_DESIGN_SCIENCE_TRACEABILITY_MATRIX.md) |
+| §§11–12 and §14 | Evaluate conceptual EATIF independently, then the software with matched fictional tasks where possible. The rubric is descriptive and critical errors remain independently recorded. | [Worksheet](14_EATIF_MANUAL_WORKSHEET_GUIDE.md), [evaluation preparation](15_RESEARCH_EVALUATION_PREPARATION.md) |
+| §13 | Implement exact RCEA, historical policy, assurance boundaries and technical reproducibility to P0. Verification, change and output enhancements are P1. Preserve an identifiable study version and its governance status. | [Traceability](13_DESIGN_SCIENCE_TRACEABILITY_MATRIX.md), [freeze manifest](18_RESEARCH_FREEZE_MANIFEST.md) |
+
+## Material distinctions and interpretations
+
+- The seven profiles in §7 are illustrative. A1 needs an objective and plausible regional alternative. A2 requires scoped questions and responsible actors. These early obligations can be supported while utility serviceability remains unknown. A3 permits an explicitly limited investigation scope in place of an identified site, with an investigation plan in either case. A3–A5 can run in parallel. A6 may document deficits for discussion. A7 stays within external governance.
+- Section 6 lists Rule 4 for inadequate evidence and Rule 6 for bounded conditional review. Treat Rule 6 as a controlled exception for an explicitly permitted action, recorded competent authority and complete review controls. Conditional review preserves unresolved conditions and critical obligations. Contrary evidence and legal or safety duties cannot be waived.
+- The §13 table groups the FA identifiers. Individual rows in the design matrix allocate observable implementation and test evidence within those groups. Group titles, priorities and intended outcomes remain as specified.
+- The historic MCDA 1.1 three-indicator calculation retains its technical identity. Its user-facing name is Regional Infrastructure and Population Screening Index under engineering brief §15. Its mapped evidence can support a separately stated regional observation. It does not establish utility or parcel claims.
+- Reviewer-entered assertions, policy-qualified evidence and authenticated evidence retain distinct meanings under §5. Documentary authority and dispositions require separate human records under §8.
+
+The [interpretation register](specification-issue-register.json) records source resolutions, implementation interpretations and remaining academic decisions. Exact source identification has passed. Implementation, reproducibility and academic approval are recorded by their own gates. [Acceptance record](17_FINAL_ACCEPTANCE_REPORT.md)

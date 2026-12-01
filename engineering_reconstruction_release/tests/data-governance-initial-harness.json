@@ -1,0 +1,21 @@
+{
+  "verified_client_date": "2026-11-26",
+  "passed": false,
+  "checks": {
+    "site-evidence-data_matches_preserved_bytes": true,
+    "facility-registry-data_matches_preserved_bytes": false,
+    "context_derivative_matches_artifact_manifest_and_embedded": true,
+    "explicit_odbl_and_credit_present": true,
+    "distribution_omits_raw_or_internal_data": true,
+    "distribution_omits_private_source_workbook_and_internal_paths_from_html": true,
+    "browser_export_records_have_fictional_projects": true,
+    "browser_report_fictional_and_does_not_load_external_resources": true
+  },
+  "dist_file_count": 99,
+  "build_manifest_sha256": "47f87ea98f547e8ba38a5633069c25758d1601894c61e2c518ca3cdb664c9fd5",
+  "notes": [
+    "Checks cover named deliverables and prohibited extensions, filenames and content markers.",
+    "Licensing review establishes documented source terms and open actions. It does not establish broad permission.",
+    "Cross-sample data authenticity and future hosted deployment were not tested by this procedure."
+  ]
+}

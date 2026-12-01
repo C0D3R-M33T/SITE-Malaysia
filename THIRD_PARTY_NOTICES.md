@@ -8,6 +8,8 @@ The pinned Leaflet JavaScript and CSS are extracted byte-for-byte from the valid
 
 Existing infrastructure observations are derived from OpenStreetMap, with ODbL attribution recorded in the frozen evidence metadata. The live basemap uses OpenStreetMap tiles and retains the application's original visible copyright link. Hosting the application does not imply that the public tile service can be used without its applicable service policy.
 
+© OpenStreetMap contributors. The separately available [transmission context database](public/evidence/transmission-lines-v1.geojson) is provided under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The derivative records the 27 October 2026 regional Geofabrik extract, the pinned OSM-derived Malaysia ADM1 boundaries, projected clipping and frozen-grid centroid distances in its metadata. [OpenStreetMap copyright and attribution](https://www.openstreetmap.org/copyright), [Geofabrik extract documentation](https://download.geofabrik.de/asia/malaysia-singapore-brunei.html).
+
 ## Other evidence sources
 
 The exact original source and licence statements are retained in:

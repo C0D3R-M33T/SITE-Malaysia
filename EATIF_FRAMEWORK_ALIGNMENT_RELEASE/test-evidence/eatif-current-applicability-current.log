@@ -1,0 +1,33 @@
+✔ unmodified A-2 retains its favourable evidential basis for review (6.079417ms)
+✔ F01 is non-favourable for the existing current action without rebinding the basis (3.761875ms)
+✔ F01 remains non-favourable after recording an immaterial-change review (14.982291ms)
+✔ F02 is non-favourable for the existing current action without rebinding the basis (2.705541ms)
+✔ F02 remains non-favourable after recording an immaterial-change review (13.154042ms)
+✔ F03 is non-favourable for the existing current action without rebinding the basis (1.795917ms)
+✔ F03 remains non-favourable after recording an immaterial-change review (13.459459ms)
+✔ a superseded current action cannot reuse its previously favourable assessment (3.098167ms)
+✔ restricting an exact authority delegation excludes the current out-of-scope alternative or action (3.42025ms)
+✔ revision of an unrelated proposition leaves the current A-2 obligations supported for review (1.903625ms)
+✔ tighter evidence eligibility is applied to the current action obligation (2.013ms)
+✔ a withdrawn conditional-review permission cannot survive through an earlier authority or policy pin (5.628125ms)
+✔ a new non-waivable live obligation can block the favourable A-2 baseline (1.848833ms)
+✔ invalid exact dependency references are rejected during domain validation and cannot produce a favourable raw policy result (1.449541ms)
+✔ legacy A-2 history, exact report, and workspace remap survive all three materially changed live pins (30.822917ms)
+✔ finalising a changed current action records a non-favourable decision basis and preserves the original snapshot (17.429334ms)
+✔ an exact current bounded approval can retain the pinned earlier policy without automatic repinning (1.387833ms)
+✔ an absent, expired, future, or differently scoped continuation leaves the old policy unusable (5.336625ms)
+✔ continuation cannot survive a policy restriction, withdrawal of authority, or revised mandatory claim (4.180542ms)
+✔ continuation cannot override new non-waivable requirements or changed review permissions (3.556292ms)
+✔ a substantive change to the recorded authority scope needs an exact current authority basis (1.328583ms)
+✔ explicitly reissuing the action and proving its revised proposition restores a current supported basis (3.164ms)
+✔ requesting an earlier engine version does not switch the current assessment path into replay (1.452166ms)
+✔ an assessment recorded under v1 after a dependency revision still reproduces that original pinned conclusion (7.924417ms)
+✔ invalid policy continuation references are rejected rather than treated as approval (1.1285ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 212.67475

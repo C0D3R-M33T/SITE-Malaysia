@@ -1,0 +1,2500 @@
+{
+  "schemaVersion": "site.eatif.rcea-project.v1",
+  "project": {
+    "id": "fictional-eatif-worked-cases",
+    "name": "Fictional EATIF worked cases",
+    "objectives": "Investigate fictional capacity and next actions",
+    "sponsor": "Fictional sponsor",
+    "scope": "Research case only. No geographic investment claims.",
+    "timeHorizon": "Proposed commissioning in 2027",
+    "fictional": true
+  },
+  "alternatives": [
+    {
+      "id": "A",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional alternative A",
+      "siteReference": "Fictional screening area A",
+      "spatialPrecision": "indicative_site",
+      "regionalScore": "Higher in fictional case",
+      "mappedDistanceKm": 3,
+      "assumptions": "No actual spatial record. Distances and rank are scenario facts only."
+    },
+    {
+      "id": "B",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional alternative B",
+      "siteReference": "Fictional parcel B",
+      "spatialPrecision": "parcel",
+      "regionalScore": "Lower in fictional case",
+      "mappedDistanceKm": 8,
+      "assumptions": "No actual spatial record. Distances and rank are scenario facts only."
+    },
+    {
+      "id": "C",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional alternative C",
+      "siteReference": "Fictional parcel C",
+      "spatialPrecision": "parcel",
+      "regionalScore": "No fictional rank supplied",
+      "mappedDistanceKm": null,
+      "assumptions": "No actual spatial record. Distances and rank are scenario facts only."
+    }
+  ],
+  "roles": [
+    {
+      "id": "sponsor",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional sponsor",
+      "roles": [
+        "sponsor",
+        "decision_owner"
+      ],
+      "authority": {
+        "type": "organisational",
+        "reference": "Fictional governance exercise mandate",
+        "scope": "Fictional project only",
+        "profileIds": [
+          "A2",
+          "A6",
+          "A7"
+        ],
+        "allowsConditionalReview": false
+      }
+    },
+    {
+      "id": "verifier",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional independent verifier",
+      "roles": [
+        "verifier",
+        "challenger"
+      ],
+      "expertise": "Fictional utility exercise"
+    },
+    {
+      "id": "coordinator",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "name": "Fictional investigation coordinator",
+      "roles": [
+        "coordinator"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "grid",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Deliver the requested grid connection at commissioning",
+      "condition": 120,
+      "units": "MW",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative worked case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "A",
+          "revisionId": "r1"
+        },
+        {
+          "id": "B",
+          "revisionId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Deliver the requested peak water supply at commissioning",
+      "condition": 600,
+      "units": "m³/day",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative worked case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "A",
+          "revisionId": "r1"
+        },
+        {
+          "id": "B",
+          "revisionId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Establish scoped land and applicable planning status",
+      "condition": "Documented site-specific basis",
+      "units": "",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative worked case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "A",
+          "revisionId": "r1"
+        },
+        {
+          "id": "B",
+          "revisionId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Establish current parcel flood exposure",
+      "condition": "Current scoped investigation",
+      "units": "",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative worked case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "A",
+          "revisionId": "r1"
+        },
+        {
+          "id": "B",
+          "revisionId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "gathering",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Record the preliminary investigation scope, questions and responsible actors",
+      "condition": "Fictional enquiry plan",
+      "units": "",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative worked case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "A",
+          "revisionId": "r1"
+        },
+        {
+          "id": "B",
+          "revisionId": "r1"
+        }
+      ]
+    },
+    {
+      "id": "grid-c",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "specification": "Deliver the requested grid connection at commissioning",
+      "condition": 120,
+      "units": "MW",
+      "owner": "Fictional sponsor",
+      "changeReason": "Illustrative conflict case",
+      "effectiveDate": "2026-11-23",
+      "alternativeRefs": [
+        {
+          "id": "C",
+          "revisionId": "r1"
+        }
+      ],
+      "operatorField": "electrical.requested_grid_connection_mw"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A-map",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "grid",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "A qualifying substation is mapped 3 km away",
+      "kind": "mapped_observation",
+      "metric": "Regional map distance",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "A-power",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "grid",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Grid provider can deliver 120 MW by the proposed commissioning date",
+      "kind": "serviceability",
+      "metric": "MW",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "A-water",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "water",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Water provider can deliver 600 m³/day peak by commissioning",
+      "kind": "serviceability",
+      "metric": "m³/day",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "A-land",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "planning",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Land and planning status is established for the intended site",
+      "kind": "land_planning",
+      "metric": "Applicable land and planning disposition",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "A-flood",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "flood",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Current parcel flood exposure is established",
+      "kind": "current_flood_risk",
+      "metric": "Current parcel exposure",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "A-plan",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "gathering",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "A scoped preliminary enquiry plan identifies the questions and responsible actors",
+      "kind": "investigation_plan",
+      "metric": "Fictional investigation plan",
+      "spatialScope": "Fictional alternative A",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-map",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "grid",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "A qualifying substation is mapped 8 km away",
+      "kind": "mapped_observation",
+      "metric": "Regional map distance",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-power",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "grid",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Grid provider can deliver 120 MW by the proposed commissioning date",
+      "kind": "serviceability",
+      "metric": "MW",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-water",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "water",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Water provider can deliver 600 m³/day peak by commissioning",
+      "kind": "serviceability",
+      "metric": "m³/day",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-land",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "planning",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Land and planning status is established for the intended site",
+      "kind": "land_planning",
+      "metric": "Applicable land and planning disposition",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-flood",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "flood",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Current parcel flood exposure is established",
+      "kind": "current_flood_risk",
+      "metric": "Current parcel exposure",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "B-plan",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "gathering",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "A scoped preliminary enquiry plan identifies the questions and responsible actors",
+      "kind": "investigation_plan",
+      "metric": "Fictional investigation plan",
+      "spatialScope": "Fictional alternative B",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    },
+    {
+      "id": "C-power",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "C",
+        "revisionId": "r1"
+      },
+      "requirementLinks": [
+        {
+          "requirementRef": {
+            "id": "grid-c",
+            "revisionId": "r1"
+          },
+          "part": "Stated condition"
+        }
+      ],
+      "proposition": "Grid provider can deliver 120 MW for this configuration by commissioning",
+      "kind": "serviceability",
+      "metric": "MW",
+      "spatialScope": "Fictional alternative C",
+      "temporalScope": "Commissioning window described in case",
+      "assumptions": "Fictional evidence exercise only",
+      "recordedStatus": "unresolved",
+      "statusRationale": "Derive a current outcome from reviewed arguments."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "A-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "type": "proxy",
+      "source": "Fictional regional map places substation 3 km away",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative A",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-A-MAP",
+      "limitations": "Geographic proximity only",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "A-FLOOD",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "type": "model_estimate",
+      "source": "Partially supported historical flood context",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative A",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-A-FLOOD",
+      "limitations": "Regional historical model, no current parcel exposure finding",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "A-PLAN",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional analyst enquiry plan listing questions and actors",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative A",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-A-PLAN",
+      "limitations": "Prepared for information gathering within the stated alternative scope only",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "proxy",
+      "source": "Fictional regional map places substation 8 km away",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-MAP",
+      "limitations": "Geographic proximity only",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-FLOOD",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "model_estimate",
+      "source": "Full historical regional model coverage",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-FLOOD",
+      "limitations": "Regional historical model, no current parcel exposure finding",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-PLAN",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional analyst enquiry plan listing questions and actors",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-PLAN",
+      "limitations": "Prepared for information gathering within the stated alternative scope only",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "A-WATER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "type": "user_requirement",
+      "source": "Fictional project request records a peak requirement of 600 m³/day",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative A",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-A-WATER",
+      "limitations": "Project requirement only; supplies no evidence of water availability",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-LAND",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional preliminary planning correspondence refers to parcel B",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-LAND",
+      "limitations": "Initial correspondence has no planning disposition",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-WATER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional provider confirms 600 m³/day in the commissioning window",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-WATER",
+      "limitations": "Fictional B parcel and specified peak demand only",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "B-POWER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional provider says 120 MW is contingent on network reinforcement",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative B",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-B-POWER",
+      "limitations": "Financing, completion date and mitigation are unresolved",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "C-01",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "C",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional provider asserts 120 MW is available by commissioning",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative C",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-C-01",
+      "limitations": "Scoped fictional document",
+      "rights": "Fictional technical verification and formative preparation only"
+    },
+    {
+      "id": "C-02",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "alternativeRef": {
+        "id": "C",
+        "revisionId": "r1"
+      },
+      "type": "documentary_statement",
+      "source": "Fictional provider asserts an 80 MW delivery limit",
+      "publisher": "Fictional source owner",
+      "sourceDate": "2026-11-23",
+      "observationPeriod": "Scope stated in the fictional dated record",
+      "geographicScope": "Fictional alternative C",
+      "projectScope": "fictional-eatif-worked-cases",
+      "units": "As stated in the fictional scenario",
+      "method": "Fictional document transcription",
+      "reference": "fictional-C-02",
+      "limitations": "Scoped fictional document",
+      "rights": "Fictional technical verification and formative preparation only"
+    }
+  ],
+  "links": [
+    {
+      "id": "A-map-argument-A-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "A-map",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "A-MAP",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "A-power-argument-A-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "A-power",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "A-MAP",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "A-flood-argument-A-FLOOD",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "A-flood",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "A-FLOOD",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "A-plan-argument-A-PLAN",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "A-plan",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "A-PLAN",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-map-argument-B-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-map",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-MAP",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-power-argument-B-MAP",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-power",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-MAP",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-flood-argument-B-FLOOD",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-flood",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-FLOOD",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-plan-argument-B-PLAN",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-plan",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-PLAN",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "A-water-argument-A-WATER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "A-water",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "A-WATER",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-land-argument-B-LAND",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-land",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-LAND",
+        "revisionId": "r1"
+      },
+      "relationship": "contextualises",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": false,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-water-argument-B-WATER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-water",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-WATER",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "B-power-argument-B-POWER",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "B-power",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "B-POWER",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": [
+        {
+          "description": "Confirm funded network reinforcement",
+          "satisfied": false,
+          "ownerRef": {
+            "id": "coordinator",
+            "revisionId": "r1"
+          },
+          "deadline": "2027-04-30",
+          "exposure": "Evidence work only pending cost and feasibility",
+          "stopTrigger": "Stop if utility study fails or effect exceeds delegation"
+        }
+      ]
+    },
+    {
+      "id": "C-power-argument-C-01",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "C-power",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "C-01",
+        "revisionId": "r1"
+      },
+      "relationship": "supports",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    },
+    {
+      "id": "C-power-argument-C-02",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "claimRef": {
+        "id": "C-power",
+        "revisionId": "r1"
+      },
+      "evidenceRef": {
+        "id": "C-02",
+        "revisionId": "r1"
+      },
+      "relationship": "contradicts",
+      "reviewerRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "reviewDate": "2026-11-24",
+      "rationale": "The fictional source is interpreted for this proposition and its scope.",
+      "scopeCompatibility": "matching scope",
+      "material": true,
+      "qualifications": {
+        "authority": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "provenance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "currency": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "geographic": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "project": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "metric": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "method": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "completeness": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "review": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        },
+        "rights": {
+          "status": "pass",
+          "reason": "Pass in fictional scenario only"
+        }
+      },
+      "policyEligibility": {
+        "status": "pass",
+        "reason": "Allowed in this fictional assessment"
+      },
+      "adequacy": {
+        "status": "pass",
+        "reason": "Adequate only for the stated relationship and scope"
+      },
+      "conditions": []
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-A2",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A2",
+      "allowsAny": false,
+      "allowsConditionalReview": false,
+      "name": "Fictional profile A2",
+      "scope": "Synthetic assessment only",
+      "rationale": "Illustrates different action obligations under EATIF v0.1"
+    },
+    {
+      "id": "policy-A6",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A6",
+      "allowsAny": false,
+      "allowsConditionalReview": false,
+      "name": "Fictional profile A6",
+      "scope": "Synthetic assessment only",
+      "rationale": "Illustrates different action obligations under EATIF v0.1"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A-2",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A2",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "policy-A2",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "sponsor",
+        "revisionId": "r1"
+      },
+      "purpose": "Evaluate fictional action A2",
+      "commitment": "Fictional preparation for review",
+      "cost": "No financial commitment in this exercise",
+      "reversibility": "Fictional alternative for review",
+      "deadline": "2026-12-29"
+    },
+    {
+      "id": "A-6",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A6",
+      "alternativeRef": {
+        "id": "A",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "policy-A6",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "sponsor",
+        "revisionId": "r1"
+      },
+      "purpose": "Evaluate fictional action A6",
+      "commitment": "Fictional preparation for review",
+      "cost": "No financial commitment in this exercise",
+      "reversibility": "Fictional alternative for review",
+      "deadline": "2026-12-29"
+    },
+    {
+      "id": "B-2",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A2",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "policy-A2",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "sponsor",
+        "revisionId": "r1"
+      },
+      "purpose": "Evaluate fictional action A2",
+      "commitment": "Fictional preparation for review",
+      "cost": "No financial commitment in this exercise",
+      "reversibility": "Fictional alternative for review",
+      "deadline": "2026-12-29"
+    },
+    {
+      "id": "B-6",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A6",
+      "alternativeRef": {
+        "id": "B",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "policy-A6",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "sponsor",
+        "revisionId": "r1"
+      },
+      "purpose": "Evaluate fictional action A6",
+      "commitment": "Fictional preparation for review",
+      "cost": "No financial commitment in this exercise",
+      "reversibility": "Fictional alternative for review",
+      "deadline": "2026-12-29"
+    },
+    {
+      "id": "C-6",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "profileId": "A6",
+      "alternativeRef": {
+        "id": "C",
+        "revisionId": "r1"
+      },
+      "policyRef": {
+        "id": "policy-A6",
+        "revisionId": "r1"
+      },
+      "authorityRef": {
+        "id": "sponsor",
+        "revisionId": "r1"
+      },
+      "purpose": "Evaluate fictional action A6",
+      "commitment": "Fictional preparation for review",
+      "cost": "No financial commitment in this exercise",
+      "reversibility": "Fictional alternative for review",
+      "deadline": "2026-12-29"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "A-2-O1",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "A-2",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "gathering",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "A-plan",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative A",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "A-6-O1",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "A-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "grid",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "A-power",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative A",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "A-6-O2",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "A-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "water",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "A-water",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative A",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "A-6-O3",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "A-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "planning",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "A-land",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative A",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "A-6-O4",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "A-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "flood",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "A-flood",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative A",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "B-2-O1",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "B-2",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "gathering",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "B-plan",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative B",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "B-6-O1",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "B-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "grid",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "B-power",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative B",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "B-6-O2",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "B-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "water",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "B-water",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative B",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "B-6-O3",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "B-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "planning",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "B-land",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative B",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "B-6-O4",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "B-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "flood",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "B-flood",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative B",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    },
+    {
+      "id": "C-6-O1",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "actionRef": {
+        "id": "C-6",
+        "revisionId": "r1"
+      },
+      "requirementRef": {
+        "id": "grid-c",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "C-power",
+          "revisionId": "r1"
+        }
+      ],
+      "eligibleEvidenceTypes": [
+        "direct_observation",
+        "documentary_statement",
+        "model_estimate",
+        "proxy",
+        "assumption",
+        "user_requirement",
+        "external_review_assertion"
+      ],
+      "criticality": "mandatory",
+      "aggregation": "all",
+      "applicability": "applicable",
+      "nonWaivable": false,
+      "requiredSpatialScope": "Fictional alternative C",
+      "requiredTemporalScope": "Commissioning window described in case",
+      "rationale": "Prepare and review the case-specific material evidence for this action",
+      "dueDate": "2026-12-29",
+      "dependencies": [],
+      "conditions": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "grid-verification",
+      "revisionId": "r1",
+      "projectId": "fictional-eatif-worked-cases",
+      "ownerRef": {
+        "id": "coordinator",
+        "revisionId": "r1"
+      },
+      "verifierRef": {
+        "id": "verifier",
+        "revisionId": "r1"
+      },
+      "claimRefs": [
+        {
+          "id": "C-power",
+          "revisionId": "r1"
+        }
+      ],
+      "obligationRefs": [
+        {
+          "id": "C-6-O1",
+          "revisionId": "r1"
+        }
+      ],
+      "requestedEvidence": "Obtain the verified scoped limit and reconciliation from the competent utility role.",
+      "materiality": "Controls the 120 MW obligation",
+      "priority": "High",
+      "priorityRationale": "Could change the action",
+      "dueDate": "2026-12-15",
+      "progress": "open",
+      "reviewResult": ""
+    }
+  ],
+  "supersessions": [],
+  "assessments": [],
+  "decisions": [],
+  "reviews": []
+}

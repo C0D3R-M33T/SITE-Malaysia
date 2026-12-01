@@ -1,0 +1,30 @@
+PASS Independent MW/MWh/kWh/litre/m3 arithmetic oracle
+PASS Null assumptions remain unknown while explicit zeros calculate zero
+PASS Invalid numeric domains and unit-bearing text cannot be silently coerced
+PASS Direct peak/grid/backup/renewables remain separate and unchanged
+PASS Material independent average-water discrepancy requests reconciliation
+PASS Strict export/import round trip preserves missing fields and direct requirements
+PASS Malformed/duplicate-key/poison/oversized JSON is rejected without pollution
+PASS Unknown top-level and nested fields are rejected
+PASS At least three independently editable memory scenarios plus blank creation
+PASS Memory store clone boundaries, deletion, clear and instance isolation
+PASS Draft text stays editable but cannot be exported as valid numeric input
+PASS Scenario comparison describes requirements without ranking missing data
+PASS Cell identity, duplicate selection and unknown cell guard
+PASS Real flood products and original source denominators remain exact
+PASS Utilities, fibre, land and regulatory requirements do not gain satisfaction rules
+PASS Existing facilities remain region context with original MW definitions
+PASS Evidence matrix escapes malicious operator content as plain text
+PASS Project schema explicitly documents units rather than accepting implicit conversion
+PASS New project code has no remote transfer, URL persistence or implicit storage API
+PASS New HTML preserves frozen evidence and registry JSON byte-for-byte
+{"tests":20,"passed":20,"failed":0}
+✔ tests_operator_planner_v1/test_interface.js (308.772208ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 313.004667

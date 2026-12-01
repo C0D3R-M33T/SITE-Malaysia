@@ -1,6 +1,6 @@
 {
   "name": "site-malaysia",
-  "version": "2.0.0-alpha.1",
+  "version": "2.1.2-alpha.1",
   "private": true,
   "description": "S.I.T.E. Malaysia evidence-aware infrastructure screening workspace",
   "engines": {"node": ">=22"},

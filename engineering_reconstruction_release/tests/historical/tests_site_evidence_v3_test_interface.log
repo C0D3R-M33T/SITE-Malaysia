@@ -1,0 +1,29 @@
+✔ independent partial-support example labels all different denominators (48.413709ms)
+✔ unbounded upper remains null and is never replaced with observed maximum (0.14175ms)
+✔ finite identified mean upper is displayed from supplied record (0.197125ms)
+✔ tiny unknown support still leaves upper unbounded even with full coverage label (0.105042ms)
+✔ valid modelled zero differs from empty positive distribution and unsupported (0.141792ms)
+✔ wholly unsupported fraction bounds and mean lower remain assumption bounds (1.576375ms)
+✔ depth and percentage formatting preserve tiny positive values and near-full fractions (0.209834ms)
+✔ unknown percentage retains its original area value and explicit display conversion (0.097667ms)
+✔ threshold uses source t0 field and is explicitly a repeated diagnostic (2.780084ms)
+✔ four product tables keep flood type, return period and actual forcing periods separate (5.007292ms)
+✔ both positive-category zeros describe known support without certifying flood-free locations (6.118458ms)
+✔ source/checklist/evidence wording acknowledges implemented summaries and outstanding verification (0.751083ms)
+✔ maxima expose supporting area and conditional fraction, including small overlaps (1.791333ms)
+✔ renderers preserve exact scalar values, escape labels and do not mutate input (6.375167ms)
+✔ empty selections preserve all product tables without inventing default locations (0.859583ms)
+✔ representative real records retain full, partial, unsupported and positive states (1.198708ms)
+✔ the two investigated Johor cells preserve valid zero and undefined positive means for all products (1.107875ms)
+✔ actual tiny-positive mean remains positive while all-valid p90 legitimately equals zero (0.232417ms)
+✔ actual handlers select, replace, prevent duplicate, search and clear exposure tables (14.957042ms)
+✔ map assignment honours active slot and updates exposure and highlights (7.48575ms)
+✔ semantic tables, keyboard selectors and responsive regions are present in actual assets (8.028833ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 478.312792

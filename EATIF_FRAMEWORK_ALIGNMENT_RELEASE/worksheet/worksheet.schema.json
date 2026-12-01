@@ -1,0 +1,748 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Standalone EATIF RCEA worksheet",
+  "description": "Human-recorded working document for the standalone manual worksheet. This interchange shape is independent of S.I.T.E. projects.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "sections"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "site.eatif.worksheet.v1"
+    },
+    "sections": {
+      "type": "object",
+      "required": [
+        "header",
+        "project_alternatives",
+        "actions",
+        "requirements",
+        "claims",
+        "evidence",
+        "arguments",
+        "obligations",
+        "deliberation",
+        "decisions",
+        "reassessment"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "header": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "assessment_id",
+              "assessment_date",
+              "fictional_status",
+              "prepared_by",
+              "reviewer"
+            ],
+            "properties": {
+              "assessment_id": {
+                "type": "string",
+                "title": "Assessment reference",
+                "maxLength": 4000
+              },
+              "assessment_date": {
+                "type": "string",
+                "title": "Date",
+                "maxLength": 4000
+              },
+              "fictional_status": {
+                "type": "string",
+                "title": "Fictional exercise or local work",
+                "maxLength": 4000
+              },
+              "prepared_by": {
+                "type": "string",
+                "title": "Prepared by and role",
+                "maxLength": 4000
+              },
+              "reviewer": {
+                "type": "string",
+                "title": "Reviewer and expertise",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "project_alternatives": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "project_id",
+              "objective",
+              "sponsor",
+              "time_horizon",
+              "alternative_id",
+              "site_reference",
+              "spatial_precision",
+              "assumptions"
+            ],
+            "properties": {
+              "project_id": {
+                "type": "string",
+                "title": "Project reference",
+                "maxLength": 4000
+              },
+              "objective": {
+                "type": "string",
+                "title": "Objectives and scope",
+                "maxLength": 4000
+              },
+              "sponsor": {
+                "type": "string",
+                "title": "Sponsor or decision owner",
+                "maxLength": 4000
+              },
+              "time_horizon": {
+                "type": "string",
+                "title": "Time horizon",
+                "maxLength": 4000
+              },
+              "alternative_id": {
+                "type": "string",
+                "title": "Alternative reference",
+                "maxLength": 4000
+              },
+              "site_reference": {
+                "type": "string",
+                "title": "Geographic or site reference",
+                "maxLength": 4000
+              },
+              "spatial_precision": {
+                "type": "string",
+                "title": "Spatial precision",
+                "maxLength": 4000
+              },
+              "assumptions": {
+                "type": "string",
+                "title": "Assumptions",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "action_id",
+              "revision",
+              "alternative",
+              "policy_revision",
+              "purpose",
+              "commitment",
+              "deadline",
+              "required_authority"
+            ],
+            "properties": {
+              "action_id": {
+                "type": "string",
+                "title": "Action identity",
+                "maxLength": 4000
+              },
+              "revision": {
+                "type": "string",
+                "title": "Action revision",
+                "maxLength": 4000
+              },
+              "alternative": {
+                "type": "string",
+                "title": "Alternative or project-wide scope",
+                "maxLength": 4000
+              },
+              "policy_revision": {
+                "type": "string",
+                "title": "Policy identity and revision",
+                "maxLength": 4000
+              },
+              "purpose": {
+                "type": "string",
+                "title": "Purpose",
+                "maxLength": 4000
+              },
+              "commitment": {
+                "type": "string",
+                "title": "Commitment, cost and reversibility",
+                "maxLength": 4000
+              },
+              "deadline": {
+                "type": "string",
+                "title": "Deadline",
+                "maxLength": 4000
+              },
+              "required_authority": {
+                "type": "string",
+                "title": "Relevant delegation or authority",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "requirements": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "requirement_id",
+              "revision",
+              "specification",
+              "condition",
+              "unit",
+              "effective_date",
+              "owner",
+              "alternatives",
+              "change_rationale"
+            ],
+            "properties": {
+              "requirement_id": {
+                "type": "string",
+                "title": "Requirement identity",
+                "maxLength": 4000
+              },
+              "revision": {
+                "type": "string",
+                "title": "Requirement revision",
+                "maxLength": 4000
+              },
+              "specification": {
+                "type": "string",
+                "title": "Specification",
+                "maxLength": 4000
+              },
+              "condition": {
+                "type": "string",
+                "title": "Threshold or qualitative condition",
+                "maxLength": 4000
+              },
+              "unit": {
+                "type": "string",
+                "title": "Measurement unit",
+                "maxLength": 4000
+              },
+              "effective_date": {
+                "type": "string",
+                "title": "Effective date",
+                "maxLength": 4000
+              },
+              "owner": {
+                "type": "string",
+                "title": "Requirement owner",
+                "maxLength": 4000
+              },
+              "alternatives": {
+                "type": "string",
+                "title": "Applicable alternatives",
+                "maxLength": 4000
+              },
+              "change_rationale": {
+                "type": "string",
+                "title": "Change rationale",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "claim_id",
+              "revision",
+              "alternative",
+              "requirement_parts",
+              "proposition",
+              "metric_condition",
+              "spatial_scope",
+              "temporal_scope",
+              "assumptions",
+              "status",
+              "rationale"
+            ],
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "title": "Claim identity",
+                "maxLength": 4000
+              },
+              "revision": {
+                "type": "string",
+                "title": "Claim revision",
+                "maxLength": 4000
+              },
+              "alternative": {
+                "type": "string",
+                "title": "Alternative reference",
+                "maxLength": 4000
+              },
+              "requirement_parts": {
+                "type": "string",
+                "title": "Requirement revisions and specific parts assessed",
+                "maxLength": 4000
+              },
+              "proposition": {
+                "type": "string",
+                "title": "Testable proposition",
+                "maxLength": 4000
+              },
+              "metric_condition": {
+                "type": "string",
+                "title": "Metric or condition",
+                "maxLength": 4000
+              },
+              "spatial_scope": {
+                "type": "string",
+                "title": "Spatial scope",
+                "maxLength": 4000
+              },
+              "temporal_scope": {
+                "type": "string",
+                "title": "Temporal scope",
+                "maxLength": 4000
+              },
+              "assumptions": {
+                "type": "string",
+                "title": "Assumptions",
+                "maxLength": 4000
+              },
+              "status": {
+                "type": "string",
+                "title": "Claim status",
+                "maxLength": 4000
+              },
+              "rationale": {
+                "type": "string",
+                "title": "Status rationale",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "evidence_id",
+              "revision",
+              "source",
+              "source_date",
+              "retrieval",
+              "scope",
+              "evidence_type",
+              "units",
+              "method",
+              "limitations",
+              "rights",
+              "supersession"
+            ],
+            "properties": {
+              "evidence_id": {
+                "type": "string",
+                "title": "Evidence identity",
+                "maxLength": 4000
+              },
+              "revision": {
+                "type": "string",
+                "title": "Evidence revision",
+                "maxLength": 4000
+              },
+              "source": {
+                "type": "string",
+                "title": "Title and publisher",
+                "maxLength": 4000
+              },
+              "source_date": {
+                "type": "string",
+                "title": "Date and observation period",
+                "maxLength": 4000
+              },
+              "retrieval": {
+                "type": "string",
+                "title": "Retrieval or permitted reference",
+                "maxLength": 4000
+              },
+              "scope": {
+                "type": "string",
+                "title": "Geographic and project scope",
+                "maxLength": 4000
+              },
+              "evidence_type": {
+                "type": "string",
+                "title": "Evidence type",
+                "maxLength": 4000
+              },
+              "units": {
+                "type": "string",
+                "title": "Metric and units",
+                "maxLength": 4000
+              },
+              "method": {
+                "type": "string",
+                "title": "Method and resolution",
+                "maxLength": 4000
+              },
+              "limitations": {
+                "type": "string",
+                "title": "Limitations",
+                "maxLength": 4000
+              },
+              "rights": {
+                "type": "string",
+                "title": "Access and redistribution",
+                "maxLength": 4000
+              },
+              "supersession": {
+                "type": "string",
+                "title": "Supersession scope, reason and date",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "arguments": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "claim_revision",
+              "evidence_revision",
+              "relationship",
+              "argument",
+              "compatibility",
+              "reviewer",
+              "qualifications",
+              "eligibility",
+              "adequacy",
+              "conditions"
+            ],
+            "properties": {
+              "claim_revision": {
+                "type": "string",
+                "title": "Claim identity and revision",
+                "maxLength": 4000
+              },
+              "evidence_revision": {
+                "type": "string",
+                "title": "Evidence identity and revision",
+                "maxLength": 4000
+              },
+              "relationship": {
+                "type": "string",
+                "title": "Supports, contradicts or contextualises",
+                "maxLength": 4000
+              },
+              "argument": {
+                "type": "string",
+                "title": "Inferential rationale",
+                "maxLength": 4000
+              },
+              "compatibility": {
+                "type": "string",
+                "title": "Spatial, temporal, project and metric compatibility",
+                "maxLength": 4000
+              },
+              "reviewer": {
+                "type": "string",
+                "title": "Reviewer and date",
+                "maxLength": 4000
+              },
+              "qualifications": {
+                "type": "string",
+                "title": "Qualification checks with pass, fail or unknown and reasons",
+                "maxLength": 4000
+              },
+              "eligibility": {
+                "type": "string",
+                "title": "Policy eligibility with reason",
+                "maxLength": 4000
+              },
+              "adequacy": {
+                "type": "string",
+                "title": "Adequacy judgement with reason",
+                "maxLength": 4000
+              },
+              "conditions": {
+                "type": "string",
+                "title": "Unmet conditions or applicability limits",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "obligations": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "action_revision",
+              "requirement_revision",
+              "claims",
+              "obligation",
+              "eligibility_rule",
+              "status",
+              "conditions",
+              "verification",
+              "roles",
+              "priority",
+              "deadline",
+              "progress"
+            ],
+            "properties": {
+              "action_revision": {
+                "type": "string",
+                "title": "Action identity and revision",
+                "maxLength": 4000
+              },
+              "requirement_revision": {
+                "type": "string",
+                "title": "Requirement identity and revision",
+                "maxLength": 4000
+              },
+              "claims": {
+                "type": "string",
+                "title": "Required claim revisions and ALL or justified ANY",
+                "maxLength": 4000
+              },
+              "obligation": {
+                "type": "string",
+                "title": "Obligation identity and criticality",
+                "maxLength": 4000
+              },
+              "eligibility_rule": {
+                "type": "string",
+                "title": "Required scope and rules",
+                "maxLength": 4000
+              },
+              "status": {
+                "type": "string",
+                "title": "Obligation status with rationale",
+                "maxLength": 4000
+              },
+              "conditions": {
+                "type": "string",
+                "title": "Dependencies and conditions",
+                "maxLength": 4000
+              },
+              "verification": {
+                "type": "string",
+                "title": "Requested verification",
+                "maxLength": 4000
+              },
+              "roles": {
+                "type": "string",
+                "title": "Investigation owner and evidence holder or verifier",
+                "maxLength": 4000
+              },
+              "priority": {
+                "type": "string",
+                "title": "Priority with materiality, cost, time and reversibility rationale",
+                "maxLength": 4000
+              },
+              "deadline": {
+                "type": "string",
+                "title": "Due date or review trigger",
+                "maxLength": 4000
+              },
+              "progress": {
+                "type": "string",
+                "title": "Task progress and review result",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "deliberation": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "assessment",
+              "rationale",
+              "recommendation",
+              "conditions",
+              "stop_trigger"
+            ],
+            "properties": {
+              "assessment": {
+                "type": "string",
+                "title": "Assessment outcome and parallel blockers",
+                "maxLength": 4000
+              },
+              "rationale": {
+                "type": "string",
+                "title": "Assessment rationale",
+                "maxLength": 4000
+              },
+              "recommendation": {
+                "type": "string",
+                "title": "Analyst recommendation",
+                "maxLength": 4000
+              },
+              "conditions": {
+                "type": "string",
+                "title": "Conditions, owner, deadline and exposure",
+                "maxLength": 4000
+              },
+              "stop_trigger": {
+                "type": "string",
+                "title": "Stop or review trigger",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "decisions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "assessment_reference",
+              "disposition",
+              "authority",
+              "delegation_reference",
+              "conditions",
+              "reason",
+              "review_trigger"
+            ],
+            "properties": {
+              "assessment_reference": {
+                "type": "string",
+                "title": "Assessment reference",
+                "maxLength": 4000
+              },
+              "disposition": {
+                "type": "string",
+                "title": "Actual authorised disposition",
+                "maxLength": 4000
+              },
+              "authority": {
+                "type": "string",
+                "title": "Authority and date",
+                "maxLength": 4000
+              },
+              "delegation_reference": {
+                "type": "string",
+                "title": "Delegation or external decision reference",
+                "maxLength": 4000
+              },
+              "conditions": {
+                "type": "string",
+                "title": "Conditions",
+                "maxLength": 4000
+              },
+              "reason": {
+                "type": "string",
+                "title": "Decision rationale and dissent",
+                "maxLength": 4000
+              },
+              "review_trigger": {
+                "type": "string",
+                "title": "Review trigger",
+                "maxLength": 4000
+              }
+            }
+          }
+        },
+        "reassessment": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "predecessor",
+              "change",
+              "previous",
+              "current",
+              "affected",
+              "reviewer",
+              "review",
+              "successor"
+            ],
+            "properties": {
+              "predecessor": {
+                "type": "string",
+                "title": "Prior assessment reference",
+                "maxLength": 4000
+              },
+              "change": {
+                "type": "string",
+                "title": "Material change and detection date",
+                "maxLength": 4000
+              },
+              "previous": {
+                "type": "string",
+                "title": "Previous value or revision",
+                "maxLength": 4000
+              },
+              "current": {
+                "type": "string",
+                "title": "Current value or revision",
+                "maxLength": 4000
+              },
+              "affected": {
+                "type": "string",
+                "title": "Affected claims, actions, obligations, tasks or assessments",
+                "maxLength": 4000
+              },
+              "reviewer": {
+                "type": "string",
+                "title": "Reviewer",
+                "maxLength": 4000
+              },
+              "review": {
+                "type": "string",
+                "title": "Reassessment reason or immateriality judgement",
+                "maxLength": 4000
+              },
+              "successor": {
+                "type": "string",
+                "title": "Successor assessment reference",
+                "maxLength": 4000
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

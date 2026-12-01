@@ -1,0 +1,144 @@
+{
+  "schema_version": "site.eatif.worksheet.v1",
+  "sections": {
+    "header": [
+      {
+        "assessment_id": "",
+        "assessment_date": "",
+        "fictional_status": "",
+        "prepared_by": "",
+        "reviewer": ""
+      }
+    ],
+    "project_alternatives": [
+      {
+        "project_id": "",
+        "objective": "",
+        "sponsor": "",
+        "time_horizon": "",
+        "alternative_id": "",
+        "site_reference": "",
+        "spatial_precision": "",
+        "assumptions": ""
+      }
+    ],
+    "actions": [
+      {
+        "action_id": "",
+        "revision": "",
+        "alternative": "",
+        "policy_revision": "",
+        "purpose": "",
+        "commitment": "",
+        "deadline": "",
+        "required_authority": ""
+      }
+    ],
+    "requirements": [
+      {
+        "requirement_id": "",
+        "revision": "",
+        "specification": "",
+        "condition": "",
+        "unit": "",
+        "effective_date": "",
+        "owner": "",
+        "alternatives": "",
+        "change_rationale": ""
+      }
+    ],
+    "claims": [
+      {
+        "claim_id": "",
+        "revision": "",
+        "alternative": "",
+        "requirement_parts": "",
+        "proposition": "",
+        "metric_condition": "",
+        "spatial_scope": "",
+        "temporal_scope": "",
+        "assumptions": "",
+        "status": "",
+        "rationale": ""
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "",
+        "revision": "",
+        "source": "",
+        "source_date": "",
+        "retrieval": "",
+        "scope": "",
+        "evidence_type": "",
+        "units": "",
+        "method": "",
+        "limitations": "",
+        "rights": "",
+        "supersession": ""
+      }
+    ],
+    "arguments": [
+      {
+        "claim_revision": "",
+        "evidence_revision": "",
+        "relationship": "",
+        "argument": "",
+        "compatibility": "",
+        "reviewer": "",
+        "qualifications": "",
+        "eligibility": "",
+        "adequacy": "",
+        "conditions": ""
+      }
+    ],
+    "obligations": [
+      {
+        "action_revision": "",
+        "requirement_revision": "",
+        "claims": "",
+        "obligation": "",
+        "eligibility_rule": "",
+        "status": "",
+        "conditions": "",
+        "verification": "",
+        "roles": "",
+        "priority": "",
+        "deadline": "",
+        "progress": ""
+      }
+    ],
+    "deliberation": [
+      {
+        "assessment": "",
+        "rationale": "",
+        "recommendation": "",
+        "conditions": "",
+        "stop_trigger": ""
+      }
+    ],
+    "decisions": [
+      {
+        "assessment_reference": "",
+        "disposition": "",
+        "authority": "",
+        "delegation_reference": "",
+        "conditions": "",
+        "reason": "",
+        "review_trigger": ""
+      }
+    ],
+    "reassessment": [
+      {
+        "predecessor": "",
+        "change": "",
+        "previous": "",
+        "current": "",
+        "affected": "",
+        "reviewer": "",
+        "review": "",
+        "successor": ""
+      }
+    ]
+  }
+}

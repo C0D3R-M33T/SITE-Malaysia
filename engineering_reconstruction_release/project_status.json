@@ -1,0 +1,135 @@
+{
+  "schema_version": "site.engineering.status.v1",
+  "report_date_malaysia": "2026-11-26",
+  "software": {
+    "version": "2.1.0-alpha.1",
+    "branch": "engineering/evidence-aware-reconstruction",
+    "head": "bcabaff9a0799ecce61225f65b7d7e8bdc8c4c4b",
+    "working_tree": "modified and uncommitted",
+    "application_source_changes": [
+      " M README.md",
+      " M THIRD_PARTY_NOTICES.md",
+      " M package-lock.json",
+      " M package.json",
+      " M src/product/automated-demo.js",
+      " M src/product/decision-brief.js",
+      " M src/product/product.css",
+      " M src/product/product.js",
+      " M src/product/spatial-discovery.js",
+      " M tests/browser.mjs",
+      " M tests/contracts.test.cjs",
+      " M tests/test_publication.py",
+      " M tools/build.py",
+      "?? config/screening-sensitivity.v1.json",
+      "?? data/transmission-context.manifest.json",
+      "?? docs/engineering/ENGINEERING_WALKTHROUGH.md",
+      "?? public/evidence/transmission-lines-v1.geojson",
+      "?? src/product/evidence-framework-ui.js",
+      "?? src/product/evidence-framework.css",
+      "?? src/product/evidence-framework.js",
+      "?? src/product/investigation-report.js",
+      "?? src/product/transmission-layer.js",
+      "?? src/product/workspace-controls.js",
+      "?? src/product/workspace-recovery.js",
+      "?? tests/evidence-framework.test.cjs",
+      "?? tests/flood-discovery.test.cjs",
+      "?? tests/framework-browser.mjs",
+      "?? tests/reconstruction-browser.mjs",
+      "?? tests/test_sensitivity.py",
+      "?? tests/workspace-recovery.test.cjs",
+      "?? tools/analyze_screening.py",
+      "?? tools/build_transmission_context.py",
+      "?? tools/package_engineering_review.py",
+      "?? tools/verify_screening.py"
+    ],
+    "build_manifest_sha256": "47f87ea98f547e8ba38a5633069c25758d1601894c61e2c518ca3cdb664c9fd5",
+    "index_sha256": "d6def7cfd8ffdaf4e320025061d2e81c50fe606b685c12461a087d27e515189f",
+    "complete_payload_bytes": 53255087,
+    "build_artifact_count": 98,
+    "runtime_identity": {
+      "dataset": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+      "model": "1.1",
+      "software": "2.1.0-alpha.1",
+      "transmission": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    },
+    "framework_policy": "site.framework.action-assessment.v1",
+    "historical_freeze_sha256": "950e4d1883695fa46a10b4ce07cc8d860ef29c89b415596fa950bf7281bf37f7"
+  },
+  "production_classification": "experimental research prototype",
+  "acceptance": "Conditional for local review. Public and professional release blocked.",
+  "scope": "Local static application for preliminary investigation in Johor and Negeri Sembilan",
+  "dataset_register_entries": 122,
+  "verification": {
+    "node": 53,
+    "python": 21,
+    "browser": 122,
+    "publication_files": 474,
+    "study_freeze_checks": 300,
+    "scientific_checks": 214230,
+    "transmission_oracle_checks": 6,
+    "historical_tests": 894,
+    "historical_failures": 6
+  },
+  "gates": [
+    {
+      "gate": 1,
+      "name": "Baseline protection",
+      "status": "PASS",
+      "scope": "Study archive passed 300 checks. Original working repositories were preserved."
+    },
+    {
+      "gate": 2,
+      "name": "Dataset integrity",
+      "status": "PASS",
+      "scope": "Active data have SHA-256 identities, roles and source limitations. Publication permissions remain within gate 8."
+    },
+    {
+      "gate": 3,
+      "name": "Scientific correctness",
+      "status": "PASS",
+      "scope": "Native oracle, line oracle, resource fixtures and sensitivity tests passed within their documented scope."
+    },
+    {
+      "gate": 4,
+      "name": "Decision integrity",
+      "status": "PASS",
+      "scope": "Scoped critical outcomes and human review are separate from rank and task progress."
+    },
+    {
+      "gate": 5,
+      "name": "Functional correctness",
+      "status": "PASS",
+      "scope": "Critical local Chrome actions tested. Other engines and external serviceability remain outside the demonstrated scope."
+    },
+    {
+      "gate": 6,
+      "name": "Regression integrity",
+      "status": "PASS",
+      "scope": "Active product contract and browser regression passed. Six older preservation checks flagged historic Finder metadata differences."
+    },
+    {
+      "gate": 7,
+      "name": "Persistence and reporting",
+      "status": "PASS",
+      "scope": "Legacy and current imports, restore, scoped links, current briefs and historical report export were exercised."
+    },
+    {
+      "gate": 8,
+      "name": "Security and data governance",
+      "status": "BLOCKED",
+      "scope": "Local controls and packaging passed. Deployment assurance, data licences for broader publication and institutional handling approval remain open."
+    },
+    {
+      "gate": 9,
+      "name": "Design Science Research alignment",
+      "status": "PASS",
+      "scope": "DR01–DR10 and new requirements trace to evidence. Professional and theoretical validation remains pending."
+    },
+    {
+      "gate": 10,
+      "name": "Documentation and reproducibility",
+      "status": "PASS",
+      "scope": "Build, manifestations, logs, numbered documentation and review package configuration identify the work."
+    }
+  ]
+}

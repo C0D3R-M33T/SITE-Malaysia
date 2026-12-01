@@ -1,0 +1,54 @@
+{
+  "schema": "eatif.specification-issue-register.v1",
+  "scope": "Alignment against the exact verified EATIF v0.1 source and supplied engineering brief",
+  "issues": [
+    {
+      "id": "SPEC-01",
+      "status": "resolved",
+      "brief_reference": "§2 and §§27–28",
+      "issue": "The local lookup initially returned no match. The user subsequently supplied the exact v0.1 DOCX.",
+      "bounded_interpretation": "Use the verified source for conformance and the supplied brief for engineering deliverables.",
+      "closure_evidence": "Source digest 4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472."
+    },
+    {
+      "id": "SPEC-02",
+      "status": "resolved for group mapping",
+      "brief_reference": "§22 and §27 gate 8",
+      "issue": "Section 13 groups FA01–14 in five sets rather than specifying fourteen separately worded requirements.",
+      "bounded_interpretation": "Preserve exact grouped requirements and P0/P1 values. Allocate individual implementation evidence explicitly for traceability within each group.",
+      "closure_evidence": "See DOCX §13 and the FA mapping in 13_DESIGN_SCIENCE_TRACEABILITY_MATRIX.md."
+    },
+    {
+      "id": "SPEC-03",
+      "status": "pending academic review",
+      "brief_reference": "§9 Rules 4 and 6",
+      "issue": "The brief requires a bounded conditional review and does not give the exact policy catalogue for resolving every case of insufficient evidence.",
+      "bounded_interpretation": "Require explicit bounded policy and authority grounds, conditions, owner, deadline, exposure and stop/review trigger. Keep contradictions and legal or safety duties visible and outside any exception.",
+      "closure_evidence": "The §6 text requires explicit controls and preserves statutory and safety duties. Confirm the bounded Rule 4/6 implementation interpretation with the supervisor before formative use."
+    },
+    {
+      "id": "SPEC-04",
+      "status": "pending academic review",
+      "brief_reference": "§§8–11",
+      "issue": "The brief identifies qualification dimensions, alternative claims, applicability and authority without providing an exhaustive domain ontology or authority model.",
+      "bounded_interpretation": "Represent unknowns explicitly and require scope-compatible eligible arguments, explicit policy permission for ANY, and a human authority record for any documentary disposition.",
+      "closure_evidence": "Use §7’s illustrative profiles and §8’s role/delegation controls. Confirm authored eligibility, authority, scope and expiry settings for the intended study policy."
+    },
+    {
+      "id": "SPEC-05",
+      "status": "partially resolved with approval pending",
+      "brief_reference": "§§17, 19 and 23",
+      "issue": "Exact worked cases (§9), protocol (§11), rubric and critical errors (§12), worksheet fields and debrief (§14) are available. Participant-facing and researcher-only materials still require approval.",
+      "bounded_interpretation": "Align the draft instruments with the exact sections. Preserve separation of participant tasks and technical expected outcomes.",
+      "closure_evidence": "Compare the reconciled instruments and version identities, then obtain supervisor and applicable ethics/institutional approval before professional sessions."
+    },
+    {
+      "id": "SPEC-06",
+      "status": "pending governance review",
+      "brief_reference": "§§24 and 27 gate 11",
+      "issue": "Access to framework input and verification evidence is different from permission to share it or recruit participants.",
+      "bounded_interpretation": "Keep research materials and potential participant records under the authorised local scope. Record external-use status separately from local tests.",
+      "closure_evidence": "Obtain supervisor, ethics and institutional determinations and document permitted dataset use before broader evaluation or distribution."
+    }
+  ]
+}

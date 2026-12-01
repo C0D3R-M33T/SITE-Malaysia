@@ -1,0 +1,69 @@
+{
+  "schema_version": "site.framework.browser-verification.v1",
+  "checks": [
+    {
+      "name": "Formal review without parcel scope remains unready",
+      "status": "PASS"
+    },
+    {
+      "name": "Parcel scope leaves source and verification gaps visible",
+      "status": "PASS"
+    },
+    {
+      "name": "A prepared enquiry retains scope and the reason for suggestion",
+      "status": "PASS"
+    },
+    {
+      "name": "A scoped qualifying shortfall appears in the formal review",
+      "status": "PASS"
+    },
+    {
+      "name": "Current HTML report keeps the shortfall and encodes the recorded source as text",
+      "status": "PASS"
+    },
+    {
+      "name": "Changing required electrical capacity reopens the evidence question",
+      "status": "PASS"
+    },
+    {
+      "name": "The previous finding remains available and marked for reassessment",
+      "status": "PASS"
+    },
+    {
+      "name": "Framework comparison fits mobile page width",
+      "status": "PASS"
+    },
+    {
+      "name": "Workspace download includes the target, recorded finding and enquiry association",
+      "status": "PASS"
+    },
+    {
+      "name": "Imported workspace has its own remapped enquiry identity",
+      "status": "PASS"
+    },
+    {
+      "name": "Imported action profile still requires fresh evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "The imported evidence record links to the remapped enquiry",
+      "status": "PASS"
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "status": "PASS"
+    }
+  ],
+  "browser": {
+    "Browser": "Chrome/158.0.8127.37",
+    "File-Path-Style": "posix",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "V8-Version": "15.8.62.31",
+    "WebKit-Version": "537.36 (@b8c2be851f62f6a394ec57955d7f31335d7cb6d4)"
+  },
+  "started_at_utc": "2026-11-25T20:02:05.383Z",
+  "artifact_sha256": "065b2c131b2f6b6580599c637babd34dfbd28407b90118c8f7554be76f64032f",
+  "finished_at_utc": "2026-11-25T20:02:11.660Z",
+  "uncaught_exceptions": []
+}

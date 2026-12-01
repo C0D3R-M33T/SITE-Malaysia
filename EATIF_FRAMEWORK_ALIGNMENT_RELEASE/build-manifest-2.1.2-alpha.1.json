@@ -1,0 +1,890 @@
+{
+  "accepted_design": {
+    "inputs": [
+      {
+        "path": "design/index.html",
+        "sha256": "a06bb5fc9ed879324ff28cd7b582e3a148831bee633177fa2ff0a6846ab09880"
+      },
+      {
+        "path": "src/product/tokens.css",
+        "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+      },
+      {
+        "path": "docs/design/PRODUCT_ARCHITECTURE.md",
+        "sha256": "2b49d3b4c4103870380e7c2e5284e4b64947d50730f9c826c400755eb4a295f8"
+      },
+      {
+        "path": "docs/design/CONTROL_MAPPING.md",
+        "sha256": "6410df5f9d4a9e14af8df8bce12ec6beac311124402de34af1376cfb4b991018"
+      },
+      {
+        "path": "docs/design/USER_JOURNEYS.md",
+        "sha256": "524f26a3dfee180d6bc1572cfb45b57b19850cc4e150e4c9dea7bf08fc60efbc"
+      },
+      {
+        "path": "qa/design/browser_review.json",
+        "sha256": "2cbc20fb3afe5f5ac7f80c90615931eca21b5af2542780f9ab3cca142e8ba98a"
+      }
+    ],
+    "path": "docs/design/GATE_A_ACCEPTANCE.json",
+    "review_type": "Engineering and design review; not user or practitioner acceptance",
+    "sha256": "935df3bd63d357fc08b445393a69640222cefb8f748395c5aefaf8a366fe8672"
+  },
+  "artifacts": [
+    {
+      "bytes": 39578,
+      "path": "assets/assessment.2e6b6b6bc11f.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 3415,
+      "path": "assets/assessment.5a4bacf30963.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 8645,
+      "path": "assets/automated-demo.408204b138fd.js",
+      "sha256": "408204b138fdb1d6b65829e4ef6c53280545b77dc0975b49c209f232d62d8dab"
+    },
+    {
+      "bytes": 39856,
+      "path": "assets/comparison.bb43188c6372.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 76571,
+      "path": "assets/core.047ba6eddae4.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 153568,
+      "path": "assets/core.5f92fe40c134.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 25955,
+      "path": "assets/core.60151d46bb09.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 102200,
+      "path": "assets/core.775f50bdaaed.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 7755,
+      "path": "assets/decision-brief.bf14698b3419.js",
+      "sha256": "bf14698b3419cefac0cb574a280578d89d3eb1e938efaa8dc6acd43455502587"
+    },
+    {
+      "bytes": 32085,
+      "path": "assets/eatif-domain.ef4305f296ed.js",
+      "sha256": "ef4305f296ed70a3c843570d90f29c1a30522c325f0ab051654f018c99a96fec"
+    },
+    {
+      "bytes": 31365,
+      "path": "assets/eatif-policy-v1.254dfbd19d74.js",
+      "sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700"
+    },
+    {
+      "bytes": 13609,
+      "path": "assets/eatif-policy.4289b1eb1e99.js",
+      "sha256": "4289b1eb1e994ff5b8edc3b57a8f0b4eb183f1822c1ac13d52f3053dc9ec2837"
+    },
+    {
+      "bytes": 10113,
+      "path": "assets/eatif-report.5a46450fca99.js",
+      "sha256": "5a46450fca99e4d2b0046463fe67cd032c2d6795b6ff4ad21600ae6a833a74d8"
+    },
+    {
+      "bytes": 21356,
+      "path": "assets/eatif-workbench.29729f7ada2c.js",
+      "sha256": "29729f7ada2c934b297cc6320271fa42208f79464b83eed0d012db6e0e3902b3"
+    },
+    {
+      "bytes": 20211,
+      "path": "assets/evidence-framework-ui.7541d8dd29f1.js",
+      "sha256": "7541d8dd29f18e8d4788b93d214b47b14cf6c16032247976d9e4f3c607261520"
+    },
+    {
+      "bytes": 28722,
+      "path": "assets/evidence-framework.1e6f7aa15e9f.js",
+      "sha256": "1e6f7aa15e9fee47120584c987e4c846c1847fe13ff3a7f96cf5de17ebcfca5b"
+    },
+    {
+      "bytes": 3007,
+      "path": "assets/evidence-framework.56bd9d65f308.css",
+      "sha256": "56bd9d65f308a35488870bae5bc63e15e8588192c1e27cec928442a5c25aa634"
+    },
+    {
+      "bytes": 13826,
+      "path": "assets/evidence.53629418ce28.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 42988,
+      "path": "assets/explorer.11aac7b65b87.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 22693,
+      "path": "assets/explorer.74c378e4d219.js",
+      "sha256": "74c378e4d219b5e04a15b80c6def8737529e47d0f8c9f4e545e69697c8c5fd86"
+    },
+    {
+      "bytes": 5621,
+      "path": "assets/investigation-report.918dba75ac76.js",
+      "sha256": "918dba75ac76712196d3512a90a1e3c9a0233ea40bc734792a01c109f05b8869"
+    },
+    {
+      "bytes": 8702,
+      "path": "assets/layout.42ee32a29730.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 10588,
+      "path": "assets/layout.9461d56954a9.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 155140,
+      "path": "assets/leaflet.263ce6c73b7c.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 20098,
+      "path": "assets/leaflet.66c9783ba577.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 10931,
+      "path": "assets/planner.f929e35aba74.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 31511,
+      "path": "assets/planner.f9e3a950f3d1.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 57840,
+      "path": "assets/product.10475fbafc22.js",
+      "sha256": "10475fbafc22a6fe35c90f3f7c5f39c9324b1d0a41870690e8ab12ff19a20888"
+    },
+    {
+      "bytes": 49457,
+      "path": "assets/product.fdd7748653fe.css",
+      "sha256": "fdd7748653fe6febc5f95f9a17bc857e48a47135070b3a872b472bd0931a16de"
+    },
+    {
+      "bytes": 3670,
+      "path": "assets/register.643a3714c6ba.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 28931,
+      "path": "assets/register.fcc9d48438e8.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 8469,
+      "path": "assets/registry.3565821faace.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 29801,
+      "path": "assets/registry.c95b56fd09e7.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 13961,
+      "path": "assets/report.02d13dd11d80.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 10097,
+      "path": "assets/report.bc88cf57a67b.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 2925,
+      "path": "assets/report_ui.07c8973b350d.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 22799,
+      "path": "assets/spatial-discovery.8f4c475759a9.js",
+      "sha256": "8f4c475759a9f6926be28532487bb9b3714b2165155bb35e592a20422e26e195"
+    },
+    {
+      "bytes": 2674,
+      "path": "assets/tokens.4ce5455cb814.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 5720,
+      "path": "assets/transmission-layer.c98ff926a810.js",
+      "sha256": "c98ff926a810ec4f0a24a1fe2e12cbce9bbc06c1abc6e9a92cfd166e53985db1"
+    },
+    {
+      "bytes": 10598,
+      "path": "assets/workspace-controls.95dee95b76c8.js",
+      "sha256": "95dee95b76c88e340bf50348557f9c1a52472cd9e53c017d62e94e3f1f1e1f92"
+    },
+    {
+      "bytes": 6208,
+      "path": "assets/workspace-recovery.961d941a686a.js",
+      "sha256": "961d941a686a92a7cecff426c8b7aa33e6ebed64ca6418d6f38139284af4018d"
+    },
+    {
+      "bytes": 3429,
+      "path": "docs/DATA_AND_REPRODUCIBILITY.md",
+      "sha256": "f0c7b999f522ed1c76a05890b03b70278ebf03b4eba39e7191d6d5dd2ae873a1"
+    },
+    {
+      "bytes": 4619,
+      "path": "docs/ENGINEERING_WALKTHROUGH.md",
+      "sha256": "480606ee19cf52b4a39bc25ba775227da98c446651499fb1e0b925e874e57a06"
+    },
+    {
+      "bytes": 7649,
+      "path": "docs/QA_REPORT.md",
+      "sha256": "6ff6c4d772455ced40ad6d838070c16dcee28df89e7c68926f6f3efb2672d2e9"
+    },
+    {
+      "bytes": 10249,
+      "path": "docs/USER_GUIDE.md",
+      "sha256": "99a27b6162d8c4c5b1b534297664a65d6cb2e939cb1dbd67ae484077fc15dcdd"
+    },
+    {
+      "bytes": 17555,
+      "path": "eatif/rcea-worksheet.html",
+      "sha256": "2b59e9943b1bca87db5dbaf44a4f6380f9ef0958d05f2c3aafb5853075e63ce2"
+    },
+    {
+      "bytes": 540748,
+      "path": "evidence/transmission-lines-v1.geojson",
+      "sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    },
+    {
+      "bytes": 419941,
+      "path": "examples/fictional_assessment_case_1.json",
+      "sha256": "c4e1f7c78345d3b74afa9a58549036967e2a90f5c5d2050767c9fe256160fd10"
+    },
+    {
+      "bytes": 418718,
+      "path": "examples/fictional_assessment_case_2.json",
+      "sha256": "85429e9ab0ffd1485a30bc3be33675bfa9bd3144e38eff8763c792ef6b7ada4a"
+    },
+    {
+      "bytes": 419745,
+      "path": "examples/fictional_assessment_case_3.json",
+      "sha256": "baf5bdcbfd7a49c8e8e06ca69f4ceca8771d648a537ab7157c6ae577f1c8e4b5"
+    },
+    {
+      "bytes": 1557,
+      "path": "examples/fictional_assessment_cases.json",
+      "sha256": "928cacfc88b1f98203b2268b223e5314284183700d9184f433345a172332d190"
+    },
+    {
+      "bytes": 1258040,
+      "path": "examples/fictional_assessment_workspace.json",
+      "sha256": "9e92a440e6ff15936873fa600879d6b124770599ea57e35f6027d368fdd17383"
+    },
+    {
+      "bytes": 6801,
+      "path": "examples/fictional_case_1_workspace.json",
+      "sha256": "5ee64394f8f2b88d5074710ebd988b3e56573f995a8193b0d8da7537539d19c0"
+    },
+    {
+      "bytes": 10157,
+      "path": "examples/fictional_case_2_workspace.json",
+      "sha256": "224f7874729286fb558d42b51ffa59d8d2613cae40c3e241e22037ede64a19cf"
+    },
+    {
+      "bytes": 10453,
+      "path": "examples/fictional_case_3_workspace.json",
+      "sha256": "28b9b737e8dd68b9f133c4f1d65c8097d618f1e14fee8fa2f9b21d676a89fd4c"
+    },
+    {
+      "bytes": 581,
+      "path": "examples/fictional_due_diligence_cases.json",
+      "sha256": "a3d6e2437731fb6d25688547a6867e5b6fc45812b2747775e327fda45f1067fa"
+    },
+    {
+      "bytes": 27063,
+      "path": "examples/fictional_due_diligence_workspace.json",
+      "sha256": "52849155f880b36c51934bb5dc398ffb98938a7254b4130378bb939e93a7f564"
+    },
+    {
+      "bytes": 155547,
+      "path": "facility_registry_v1_1/facility_directory.csv",
+      "sha256": "b66ef111795eba8ebfc0a78e6681fcae5a54e3e438220c1cbab2bf120e2e1071"
+    },
+    {
+      "bytes": 3574,
+      "path": "facility_registry_v1_1/registry_statistics.json",
+      "sha256": "c801413c5c516588457c201b39813436b03acd64309972cc812e74397810f1cc"
+    },
+    {
+      "bytes": 2542,
+      "path": "handbook/files/01-base-project-brief.json",
+      "sha256": "75bcd49cf8b87e157e3a94e23058b4cb95be24b2cc0395e524a3227f5fb24111"
+    },
+    {
+      "bytes": 112086,
+      "path": "handbook/files/01-welcome.png",
+      "sha256": "184442c8b69c2a714708ea59f8586719bd8ceefeda3db68565da7b547c19d142"
+    },
+    {
+      "bytes": 3409,
+      "path": "handbook/files/02-base-workspace-before-enquiries.json",
+      "sha256": "e68d516428673b16f63c62fa7721335c72e57043766abeec21c1f904d60bb2bd"
+    },
+    {
+      "bytes": 103480,
+      "path": "handbook/files/02-project-brief.png",
+      "sha256": "e4ce52bb50064687ff4c7ed816b1b49050a4b2ac12e6678816e606a7929bbca7"
+    },
+    {
+      "bytes": 1297940,
+      "path": "handbook/files/03-finalised-base-workspace.json",
+      "sha256": "9770487e7242d6779047dc179d0f6c54dae790edc88e72d71b438ca3885c3c86"
+    },
+    {
+      "bytes": 122030,
+      "path": "handbook/files/03-resource-estimates.png",
+      "sha256": "def6ca517dc115bcb42b23d74f08545a4f15d6a75a994e04ef39a4a019d5338d"
+    },
+    {
+      "bytes": 1656140,
+      "path": "handbook/files/04-base-memorandum.html",
+      "sha256": "883e5bf5a8995b8925e635c688e15acf1a7850e23ba92bcaa23afd83679da085"
+    },
+    {
+      "bytes": 96360,
+      "path": "handbook/files/04-water-cooling-land.png",
+      "sha256": "919ea6c2721e8ec7d89da71af433f31d5de070093321b18b7d9b3930d45622f7"
+    },
+    {
+      "bytes": 1077020,
+      "path": "handbook/files/05-base-memorandum.json",
+      "sha256": "3308081f9bd581bef58c22d888f9143a9cdff8a72f5d658bed4919c1e700c9e8"
+    },
+    {
+      "bytes": 163509,
+      "path": "handbook/files/05-selected-areas.png",
+      "sha256": "28db31ac4450efe92ad8db6a01bcd88b5d84afc4aa63c63ba2fb779dc30c7724"
+    },
+    {
+      "bytes": 124858,
+      "path": "handbook/files/06-area-comparison.png",
+      "sha256": "29b67b02df909a95ebac1e24ba6b53d717f2cb8db75beaaa96b22390274174a7"
+    },
+    {
+      "bytes": 1077502,
+      "path": "handbook/files/06-original-assessment-after-change.json",
+      "sha256": "eebab79cbe05f77998f6c913e5f9b3b5f53e12ac1aeb551c3a8dce1d59b58700"
+    },
+    {
+      "bytes": 141121,
+      "path": "handbook/files/07-map-layers-and-index.png",
+      "sha256": "d91bbc889b8c191e80bb2c78aa70a93603de6b45b12b1ff971155a91c243b521"
+    },
+    {
+      "bytes": 2399296,
+      "path": "handbook/files/07-revised-workspace-with-history.json",
+      "sha256": "b3f767b33b43ffa7ef955ef83842a6631a96912fbfef151f67d5ee7489b3b737"
+    },
+    {
+      "bytes": 217801,
+      "path": "handbook/files/08-project-and-enquiries-legacy.json",
+      "sha256": "900780c73c489fc157f839b6ebbe9d13d11566e515e91ad8a4a05a3a55f5f016"
+    },
+    {
+      "bytes": 131639,
+      "path": "handbook/files/08-requirements-evidence.png",
+      "sha256": "6c6508131ffc42aa8755130a2b31ee92f9635d53dfbae48ba5d2672557bf27ad"
+    },
+    {
+      "bytes": 144881,
+      "path": "handbook/files/09-enquiry-register.png",
+      "sha256": "5ccdf96887dc66774237f99d98689a3457f358d0dbd88f7642ce4cb624d0709a"
+    },
+    {
+      "bytes": 1088182,
+      "path": "handbook/files/09-revised-memorandum.json",
+      "sha256": "5151391f7652cd3503eee95ee694d908a1ae3a665d5bac645644ff28320ad961"
+    },
+    {
+      "bytes": 598747,
+      "path": "handbook/files/10-alternative-requirements-report.html",
+      "sha256": "9aaa70ea49e38650a6000dcaa2de6972abad8c37aa1eb5050c36fceec0dbe2b8"
+    },
+    {
+      "bytes": 116398,
+      "path": "handbook/files/10-enquiry-reference-review.png",
+      "sha256": "df38a37367fa7c415ae08eb9d01f03bde6bc78905a2ac510cd8c07cd0eefccf6"
+    },
+    {
+      "bytes": 421939,
+      "path": "handbook/files/11-alternative-requirements-report.json",
+      "sha256": "38d1b16d8412d908cbe39579690a0c2247da703aca7b41ae70196d2c825988bf"
+    },
+    {
+      "bytes": 141679,
+      "path": "handbook/files/11-assessment-draft.png",
+      "sha256": "350928572749a3d74511936aa1ef8fe69c93cd581b2bd28de422536c103760ad"
+    },
+    {
+      "bytes": 2407682,
+      "path": "handbook/files/12-all-projects-with-demonstrations.json",
+      "sha256": "8c74b0fad034fad02cd2200abfba2c3f0fe6fb919a3fd4966271ebabe1efaa54"
+    },
+    {
+      "bytes": 171498,
+      "path": "handbook/files/12-finalised-assessment.png",
+      "sha256": "0607dbf40959a8ce5973260819ef1acf9adbf020b4d974cf0432cc6e4bf062b0"
+    },
+    {
+      "bytes": 175282,
+      "path": "handbook/files/13-memorandum-preview.png",
+      "sha256": "b0f50dab76367306c12ac9a2fa492873913298e875317b9851f12f37b0a06608"
+    },
+    {
+      "bytes": 169417,
+      "path": "handbook/files/14-reassessment-warning.png",
+      "sha256": "bff04cec3312b6636182c8c3c571290b0d068a619c32b7579dcbdc0f923c9232"
+    },
+    {
+      "bytes": 132558,
+      "path": "handbook/files/15-explicit-revision-history.png",
+      "sha256": "29d0dc39b6db2c78a23b585b3bbe5efe9b7f83e8e7c704c205c58d462b3bc8af"
+    },
+    {
+      "bytes": 170346,
+      "path": "handbook/files/16-facility-context.png",
+      "sha256": "91687f69b266b6b0d3483b2800b3651e528df72d6d628340a011a2dc31f68aa9"
+    },
+    {
+      "bytes": 132081,
+      "path": "handbook/files/17-data-and-methods.png",
+      "sha256": "78495598d1a92e6fc3d7189b0563d70924f48b56d727037ba8d7238f396b83d6"
+    },
+    {
+      "bytes": 105002,
+      "path": "handbook/files/18-resource-scenario-comparison.png",
+      "sha256": "bc7210867202e95efa6864f0736c8ed70d6ddcc7ea2126d311cc139ef5e8e22d"
+    },
+    {
+      "bytes": 150719,
+      "path": "handbook/files/19-partial-positive-flood.png",
+      "sha256": "eeb5807b84868956713e2ca6ab3323c022225e33cfc929f26ab248d4ff7d6fde"
+    },
+    {
+      "bytes": 159027,
+      "path": "handbook/files/20-unknown-riverine-support.png",
+      "sha256": "be06e12d0f0fa96be02d4da7a69ffeda1a101905b3997a731a06b158b029109d"
+    },
+    {
+      "bytes": 104182,
+      "path": "handbook/files/21-imported-workspace.png",
+      "sha256": "58b6bfa8ee20c3fd122a2bcf7032acd8d749b42cd30bd4596c3e4e856f0115fa"
+    },
+    {
+      "bytes": 450,
+      "path": "handbook/files/FICTIONAL_WAT_01.txt",
+      "sha256": "f4330f11045c969913e8bd9ad188174f783541844d74f4d1fa829dceb329f847"
+    },
+    {
+      "bytes": 368,
+      "path": "handbook/files/all_cell_score_recheck.json",
+      "sha256": "4fbd7e8d9541464274b90e7b27d3eb7c6b0145b13ec6c63bf7c1c928a09add65"
+    },
+    {
+      "bytes": 16578,
+      "path": "handbook/files/artifact_validation.json",
+      "sha256": "cc203455c91420978a0ffc7ab37f7bee6eff109b8401f0d5f35063e086662227"
+    },
+    {
+      "bytes": 131,
+      "path": "handbook/files/deliberately_unsupported_import.json",
+      "sha256": "3b502f346b3dac5cae85ddf5fed2908c30f8bdfdfd324f8759d1bb4704934dad"
+    },
+    {
+      "bytes": 109255,
+      "path": "handbook/files/display_answer_key.json",
+      "sha256": "59520e3610ee9c55bc1e68fb81b49b3481512c034dfbaa9f85b0b73a95670756"
+    },
+    {
+      "bytes": 147618,
+      "path": "handbook/files/execution_record.json",
+      "sha256": "a6a59c94ce01041250dd38c20e483cea05de3ed539efb33a6f76765deb8330ca"
+    },
+    {
+      "bytes": 10666,
+      "path": "handbook/files/files_manifest.json",
+      "sha256": "151549926b20954c0edc938113aa419f9ca116ee735b327f9bbe3b775eae0cc7"
+    },
+    {
+      "bytes": 753,
+      "path": "handbook/files/independent_math_checks.json",
+      "sha256": "bfa9458a25fdf786edec1d126f041e6f71e08ecef4fd95bdf8929c21b5394f1c"
+    },
+    {
+      "bytes": 213,
+      "path": "handbook/files/keyboard_resize_check.json",
+      "sha256": "07909d4a28631d890bebffa151182e74f34386be82803241f15d6fc7d7051214"
+    },
+    {
+      "bytes": 243533,
+      "path": "handbook/files/numerical_answer_key.json",
+      "sha256": "488ddc2948af81d1de556cdbde9667966538c2cb6e73c0f19aee916fac426bf6"
+    },
+    {
+      "bytes": 246855,
+      "path": "handbook/index.html",
+      "sha256": "50572472b97b5ced202c682d248af4585338f9dcaa6c019186e439962b33b7f1"
+    },
+    {
+      "bytes": 32987823,
+      "path": "index.html",
+      "sha256": "15461e9ae1766809e959c12ffa28bc3a896758adc2c8e788ea22f56ded33b5f1"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 20098,
+      "path": "src/vendor/leaflet/leaflet.css",
+      "sha256": "66c9783ba577d4a021ab55bb0ecf811bcde6e88f35fac72e75521ed53ee2dfd9"
+    },
+    {
+      "bytes": 42988,
+      "path": "src/legacy/extracted/explorer.css",
+      "sha256": "11aac7b65b87bc43ee283b7897d75586c191cc363a2a491ac0bf2090a8b474d1"
+    },
+    {
+      "bytes": 8469,
+      "path": "src/legacy/facility_registry_v1_1/registry.css",
+      "sha256": "3565821faace1eb858e1c6908ee16cffae455323fed4c69903193d3d7e250871"
+    },
+    {
+      "bytes": 10931,
+      "path": "src/legacy/operator_planner_v1/planner.css",
+      "sha256": "f929e35aba74f854959f86b9ce1d4f795767ae661606f1cb93ae018eaaf32374"
+    },
+    {
+      "bytes": 3670,
+      "path": "src/legacy/due_diligence_register_v1/register.css",
+      "sha256": "643a3714c6ba61fc417d32dd28432aebc1416e1c125a3792a45f4ac84522258b"
+    },
+    {
+      "bytes": 3415,
+      "path": "src/legacy/analyst_assessment_v1/assessment.css",
+      "sha256": "5a4bacf309631ce7056be4fff6a529ac6cc45abda38338c54aff2b6243a301dd"
+    },
+    {
+      "bytes": 8702,
+      "path": "src/legacy/management_report_v1/layout.css",
+      "sha256": "42ee32a297304ebd14ea76dca7486bb74502be1661382c2254ec4bbb40b82afd"
+    },
+    {
+      "bytes": 2925,
+      "path": "src/legacy/management_report_v1/report_ui.css",
+      "sha256": "07c8973b350da4c98840acee8cbce48578e8a24cff26f4baf4d227f6cd35037f"
+    },
+    {
+      "bytes": 31702121,
+      "path": "data/public/site-evidence-data.json",
+      "sha256": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1"
+    },
+    {
+      "bytes": 155140,
+      "path": "src/vendor/leaflet/leaflet.js",
+      "sha256": "263ce6c73b7c860111a138fd70da2851b3b112e6ddba092eda9ffd457f6c94e2"
+    },
+    {
+      "bytes": 39856,
+      "path": "src/legacy/extracted/comparison.js",
+      "sha256": "bb43188c63729e9190bef6be473b421c7ea5c3eaf544e3f3222e30ce529de667"
+    },
+    {
+      "bytes": 22741,
+      "path": "src/legacy/site_evidence_v4/explorer.js",
+      "sha256": "f7834ed30ea54d230018fc506ce9c89581160324e25b76162f96062e572a6126"
+    },
+    {
+      "bytes": 489259,
+      "path": "data/public/facility-registry-data.json",
+      "sha256": "179206f79cf2dfff7be86e5fc0924c80f26ab78b827d47394c4874e3a7a9f365"
+    },
+    {
+      "bytes": 29801,
+      "path": "src/legacy/facility_registry_v1_1/registry.js",
+      "sha256": "c95b56fd09e7417c7a425c8950e4e5e79c2fe803f853e363cb968372e3cb3c5a"
+    },
+    {
+      "bytes": 5458,
+      "path": "data/public/operator-planner-demos.json",
+      "sha256": "fc86f6994e1768080d5c0194c4cd78b750df3b53639f757bd7cc4447a074d067"
+    },
+    {
+      "bytes": 5526,
+      "path": "data/public/operator-planner-schema.json",
+      "sha256": "a90172451e231465f280c6309e28f79f9477283b394d2e6a58ddba8754b7d7df"
+    },
+    {
+      "bytes": 25955,
+      "path": "src/legacy/operator_planner_v1/core.js",
+      "sha256": "60151d46bb09c4ced97cedf7d5cba0cc32e84182b529508d2ffd8cc8993731de"
+    },
+    {
+      "bytes": 13826,
+      "path": "src/legacy/operator_planner_v1/evidence.js",
+      "sha256": "53629418ce2838b0b4869366f56dac62245a7d75525499b4809f7ce60ff68da3"
+    },
+    {
+      "bytes": 10097,
+      "path": "src/legacy/operator_planner_v1/report.js",
+      "sha256": "bc88cf57a67b9c25b1f3d188287fb5a54095f928695c583d61adf25e0f00dbf0"
+    },
+    {
+      "bytes": 31511,
+      "path": "src/legacy/operator_planner_v1/planner.js",
+      "sha256": "f9e3a950f3d17fe10b1768e0f13eadb0bac610c7b6db6967eb13d1b19319e39d"
+    },
+    {
+      "bytes": 25988,
+      "path": "data/public/due-diligence-workspace-schema.json",
+      "sha256": "4e35f0b557638c2515d1096a8a0c04eb5135356c5a4a24f36d8d1dcd5c88018f"
+    },
+    {
+      "bytes": 19116,
+      "path": "data/public/due-diligence-task-schema.json",
+      "sha256": "38143ef3b60b4d8439e88e9d92bc6bd2fc1f3bb4ba82b10ecea7b06ac53e5bb3"
+    },
+    {
+      "bytes": 1742,
+      "path": "data/public/due-diligence-domain-mapping.json",
+      "sha256": "1b594956d5f4ddddeb8b0eb0d597bc31ffc53cf800da2c890b2e926d0aff45f8"
+    },
+    {
+      "bytes": 76571,
+      "path": "src/legacy/due_diligence_register_v1/core.js",
+      "sha256": "047ba6eddae4cc73d14c0004e7c1f8ae613e6861f8eaa5cc2820209723e4d5f5"
+    },
+    {
+      "bytes": 28931,
+      "path": "src/legacy/due_diligence_register_v1/register.js",
+      "sha256": "fcc9d48438e8358b9f4a0c8962be3ecf5f5cbdf7d92775bf97ee02cde7b8d546"
+    },
+    {
+      "bytes": 66304,
+      "path": "data/public/assessment-workspace-schema.json",
+      "sha256": "e5bd3d53bd5f57dd3e314b43c464ac1cfcce70fbc0a0873f1cfd8abcee21a355"
+    },
+    {
+      "bytes": 40403,
+      "path": "data/public/assessment-record-schema.json",
+      "sha256": "473f73f7226c1cb15669055a44f8dd7cfa52e800c369fad9359f4b71848d1e44"
+    },
+    {
+      "bytes": 153568,
+      "path": "src/legacy/analyst_assessment_v1/core.js",
+      "sha256": "5f92fe40c13447fb939e80d121b2a6616b9dba6a394824b087d44332b926dfe6"
+    },
+    {
+      "bytes": 39578,
+      "path": "src/legacy/analyst_assessment_v1/assessment.js",
+      "sha256": "2e6b6b6bc11fe1d9bcf5bd32f7c792a66c1a12f353fe6faf9bdbf94e0a0a3872"
+    },
+    {
+      "bytes": 10588,
+      "path": "src/legacy/management_report_v1/layout.js",
+      "sha256": "9461d56954a9f8fbe464da24524824c9921b1a6ad930ebc9588356a040aceb1c"
+    },
+    {
+      "bytes": 50164,
+      "path": "data/public/management-report-schema.json",
+      "sha256": "311251c01381b9cb2f100db41680b1fec837c5234715dc7742256a99284b4059"
+    },
+    {
+      "bytes": 102200,
+      "path": "src/legacy/management_report_v1/core.js",
+      "sha256": "775f50bdaaed6d993af1543c1f70af54f5c8cc1d2e1425af92a85ce42c89bd95"
+    },
+    {
+      "bytes": 13961,
+      "path": "src/legacy/management_report_v1/report.js",
+      "sha256": "02d13dd11d80c280d642a035a7a67708e55aef901bb174ac34820fdf4ec481a8"
+    },
+    {
+      "bytes": 2542,
+      "path": "public/handbook/files/01-base-project-brief.json",
+      "sha256": "75bcd49cf8b87e157e3a94e23058b4cb95be24b2cc0395e524a3227f5fb24111"
+    },
+    {
+      "bytes": 347,
+      "path": "data/eatif-specification.manifest.json",
+      "sha256": "2434b5ddaccbe957bb01451c9927b64c8cbb1d231db54767f1b364f323bc5d30"
+    },
+    {
+      "bytes": 540748,
+      "path": "public/evidence/transmission-lines-v1.geojson",
+      "sha256": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+    },
+    {
+      "bytes": 276,
+      "path": "data/transmission-context.manifest.json",
+      "sha256": "2ac747ac1898a74cb718fb1a17d225fe03b5bc970459c6d176de02b426ec02be"
+    },
+    {
+      "bytes": 2674,
+      "path": "src/product/tokens.css",
+      "sha256": "4ce5455cb8145bae6be641c3c9264b59bc2a9990094c11a3116b09151f1254c7"
+    },
+    {
+      "bytes": 49457,
+      "path": "src/product/product.css",
+      "sha256": "fdd7748653fe6febc5f95f9a17bc857e48a47135070b3a872b472bd0931a16de"
+    },
+    {
+      "bytes": 3007,
+      "path": "src/product/evidence-framework.css",
+      "sha256": "56bd9d65f308a35488870bae5bc63e15e8588192c1e27cec928442a5c25aa634"
+    },
+    {
+      "bytes": 22799,
+      "path": "src/product/spatial-discovery.js",
+      "sha256": "8f4c475759a9f6926be28532487bb9b3714b2165155bb35e592a20422e26e195"
+    },
+    {
+      "bytes": 8645,
+      "path": "src/product/automated-demo.js",
+      "sha256": "408204b138fdb1d6b65829e4ef6c53280545b77dc0975b49c209f232d62d8dab"
+    },
+    {
+      "bytes": 7755,
+      "path": "src/product/decision-brief.js",
+      "sha256": "bf14698b3419cefac0cb574a280578d89d3eb1e938efaa8dc6acd43455502587"
+    },
+    {
+      "bytes": 5720,
+      "path": "src/product/transmission-layer.js",
+      "sha256": "c98ff926a810ec4f0a24a1fe2e12cbce9bbc06c1abc6e9a92cfd166e53985db1"
+    },
+    {
+      "bytes": 28722,
+      "path": "src/product/evidence-framework.js",
+      "sha256": "1e6f7aa15e9fee47120584c987e4c846c1847fe13ff3a7f96cf5de17ebcfca5b"
+    },
+    {
+      "bytes": 20211,
+      "path": "src/product/evidence-framework-ui.js",
+      "sha256": "7541d8dd29f18e8d4788b93d214b47b14cf6c16032247976d9e4f3c607261520"
+    },
+    {
+      "bytes": 6208,
+      "path": "src/product/workspace-recovery.js",
+      "sha256": "961d941a686a92a7cecff426c8b7aa33e6ebed64ca6418d6f38139284af4018d"
+    },
+    {
+      "bytes": 10598,
+      "path": "src/product/workspace-controls.js",
+      "sha256": "95dee95b76c88e340bf50348557f9c1a52472cd9e53c017d62e94e3f1f1e1f92"
+    },
+    {
+      "bytes": 5621,
+      "path": "src/product/investigation-report.js",
+      "sha256": "918dba75ac76712196d3512a90a1e3c9a0233ea40bc734792a01c109f05b8869"
+    },
+    {
+      "bytes": 32085,
+      "path": "src/product/eatif-domain.js",
+      "sha256": "ef4305f296ed70a3c843570d90f29c1a30522c325f0ab051654f018c99a96fec"
+    },
+    {
+      "bytes": 31365,
+      "path": "src/product/eatif-policy-v1.js",
+      "sha256": "254dfbd19d74e07e9cacc8de2d7d6ed891e1dc65e3bbdc76b2c0326d13f38700"
+    },
+    {
+      "bytes": 13609,
+      "path": "src/product/eatif-policy.js",
+      "sha256": "4289b1eb1e994ff5b8edc3b57a8f0b4eb183f1822c1ac13d52f3053dc9ec2837"
+    },
+    {
+      "bytes": 10113,
+      "path": "src/product/eatif-report.js",
+      "sha256": "5a46450fca99e4d2b0046463fe67cd032c2d6795b6ff4ad21600ae6a833a74d8"
+    },
+    {
+      "bytes": 21356,
+      "path": "src/product/eatif-workbench.js",
+      "sha256": "29729f7ada2c934b297cc6320271fa42208f79464b83eed0d012db6e0e3902b3"
+    },
+    {
+      "bytes": 57840,
+      "path": "src/product/product.js",
+      "sha256": "10475fbafc22a6fe35c90f3f7c5f39c9324b1d0a41870690e8ab12ff19a20888"
+    },
+    {
+      "bytes": 10249,
+      "path": "docs/USER_GUIDE.md",
+      "sha256": "99a27b6162d8c4c5b1b534297664a65d6cb2e939cb1dbd67ae484077fc15dcdd"
+    },
+    {
+      "bytes": 7649,
+      "path": "docs/QA_REPORT.md",
+      "sha256": "6ff6c4d772455ced40ad6d838070c16dcee28df89e7c68926f6f3efb2672d2e9"
+    },
+    {
+      "bytes": 4619,
+      "path": "docs/engineering/ENGINEERING_WALKTHROUGH.md",
+      "sha256": "480606ee19cf52b4a39bc25ba775227da98c446651499fb1e0b925e874e57a06"
+    },
+    {
+      "bytes": 3429,
+      "path": "docs/data/README.md",
+      "sha256": "f0c7b999f522ed1c76a05890b03b70278ebf03b4eba39e7191d6d5dd2ae873a1"
+    }
+  ],
+  "presentation_adjustments": [
+    "Product title and description",
+    "OpenStreetMap tile requests require opt-in",
+    "Same-origin script/style/image CSP permission for extracted assets",
+    "Product startup loading state when presentation is present"
+  ],
+  "product_files": [
+    "tokens.css",
+    "product.css",
+    "evidence-framework.css",
+    "spatial-discovery.js",
+    "automated-demo.js",
+    "decision-brief.js",
+    "transmission-layer.js",
+    "evidence-framework.js",
+    "evidence-framework-ui.js",
+    "workspace-recovery.js",
+    "workspace-controls.js",
+    "investigation-report.js",
+    "eatif-domain.js",
+    "eatif-policy-v1.js",
+    "eatif-policy.js",
+    "eatif-report.js",
+    "eatif-workbench.js",
+    "product.js"
+  ],
+  "product_version": "2.1.2-alpha.1",
+  "research_baseline_version": "2.0A",
+  "runtime_identity": {
+    "dataset": "4134c5455043ddc108c057bccbb9243c7223ed75c85f8a577b30d01e4325f2f1",
+    "model": "1.1",
+    "software": "2.1.2-alpha.1",
+    "specification": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+    "transmission": "3a086d47d74cbdc09e7061b32bfae9f91f26e7ac53062513e16cbce9c5c6bc4f"
+  },
+  "schema_version": "site.product.build.v1",
+  "scientific_values_recalculated": false,
+  "source_release_sha256": "01a067b664aed0ac61c65e1008d083f976955af7249292e6143c6ce722e79380"
+}

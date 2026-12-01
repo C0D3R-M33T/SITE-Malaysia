@@ -1,0 +1,98 @@
+{
+  "schema_version": "site.eatif.freeze-instrument-manifest.v1",
+  "version": "2.1.2-alpha.1",
+  "specification_sha256": "4cc2b3f6681a03d3a55b25a7a76f9f46bb2171303d50587414b67d00e187d472",
+  "scope": "Draft evaluation materials and worksheet evidence. Participant and researcher materials stay separate.",
+  "files": [
+    {
+      "path": "evaluation/participant/00_EATIF_OVERVIEW.md",
+      "bytes": 1118,
+      "sha256": "17922380669f48f3cf0f02638a6a104698761ba618dc81c26fb6b9266f357760"
+    },
+    {
+      "path": "evaluation/participant/01_CASE_A_HIGHER_SCREENING.md",
+      "bytes": 1461,
+      "sha256": "8ba6ea905dd6caebc938fff28d6b79f7fd0e36ee523e6dc9e8e5e824f09f7301"
+    },
+    {
+      "path": "evaluation/participant/02_CASE_B_CONDITIONAL_SERVICE.md",
+      "bytes": 1371,
+      "sha256": "fa11aaeb450da71e5145df6d4fe9b71dc0bf7a733516750daf3883393d6bec5a"
+    },
+    {
+      "path": "evaluation/participant/03_CASE_C_INITIAL_RECORDS.md",
+      "bytes": 882,
+      "sha256": "e2166dfe2d27d2455958a57b2246aa4ddae107bf014e73c7dffa9dacc8f011d7"
+    },
+    {
+      "path": "evaluation/participant/04_CASE_C_UPDATE_CARD.md",
+      "bytes": 765,
+      "sha256": "6f1c0e659583cef7c1c52974d04fd3df0608884a5434a8fc3cd474dc3d5c1906"
+    },
+    {
+      "path": "evaluation/participant/05_TASK_INSTRUCTIONS.md",
+      "bytes": 1445,
+      "sha256": "046a8c38a484a594bd47cf51e7b2ca033f7a67bd5fe67bd6c19aa97ee60778a3"
+    },
+    {
+      "path": "evaluation/participant-materials-manifest.json",
+      "bytes": 1952,
+      "sha256": "48902650a91dab109e0ea5503a68e98331a28e0ead1bfcde2640a017783cf1fd"
+    },
+    {
+      "path": "evaluation/researcher-only/critical-errors.md",
+      "bytes": 852,
+      "sha256": "b4757870425cca4a85b241a6277cc62ae8131d6519081ee3b66ae20081320ca1"
+    },
+    {
+      "path": "evaluation/researcher-only/evaluation-version-record.json",
+      "bytes": 779,
+      "sha256": "2f6c26d434621fe80e0bc5eb28c5c3fa71ae2273ef447826ac884ead84255891"
+    },
+    {
+      "path": "evaluation/researcher-only/expected-results.md",
+      "bytes": 2159,
+      "sha256": "55d2a1bb1c6f617d3ece300ce80a197abe382ea41cfbacb3c152747490aa9dc7"
+    },
+    {
+      "path": "evaluation/researcher-only/observer-and-assistance.md",
+      "bytes": 1168,
+      "sha256": "4369d386f1c4c6b43fddb78ace96aabf990871d93431e58907839d80eaaef7c4"
+    },
+    {
+      "path": "evaluation/researcher-only/professional-debrief.md",
+      "bytes": 857,
+      "sha256": "00218a36d010fe2ab93822eed8425992a31cb68ec04e7ec7016c5a2d5f0e9540"
+    },
+    {
+      "path": "evaluation/researcher-only/proposed-protocol-and-approval-register.md",
+      "bytes": 3275,
+      "sha256": "1e649c84ccf67e6e5e5d1b42d2745574c106bf5c100f1f59e8b7b5fcd69ad776"
+    },
+    {
+      "path": "evaluation/researcher-only/ten-criterion-rubric.md",
+      "bytes": 1837,
+      "sha256": "88d95e4b53b9e4603847aae8f823ddbd208db1a7285560523774bbc4bfa0efca"
+    },
+    {
+      "path": "worksheet/blank-rcea-worksheet.json",
+      "bytes": 3066,
+      "sha256": "886146cf6a12bfd4260552f532a1b058ff7e12e294f5e0845581aa2374fa019e"
+    },
+    {
+      "path": "worksheet/rcea-worksheet.html",
+      "bytes": 17555,
+      "sha256": "2b59e9943b1bca87db5dbaf44a4f6380f9ef0958d05f2c3aafb5853075e63ce2"
+    },
+    {
+      "path": "worksheet/worksheet-browser-checks.json",
+      "bytes": 1690,
+      "sha256": "b404896910ceb7b1bca4910f7761bc46a986797d336ad8ed7ee58aedf45bf088"
+    },
+    {
+      "path": "worksheet/worksheet.schema.json",
+      "bytes": 23002,
+      "sha256": "21586a4ced254836f9eee733d2d5aebe737fe08c1e180ec022510a69ca20d138"
+    }
+  ]
+}

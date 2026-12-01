@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "baseline": "scientific/screening_oracle.json",
+      "rerun": "native-screening.json",
+      "sha256_baseline": "053aaf74fc33e1c5606e5fa86edfe46ba37e6a624d3ab2cb9d9df659c01080fd",
+      "sha256_rerun": "053aaf74fc33e1c5606e5fa86edfe46ba37e6a624d3ab2cb9d9df659c01080fd",
+      "byte_identical": true
+    },
+    {
+      "baseline": "manifests/transmission-context-oracle.json",
+      "rerun": "transmission.json",
+      "sha256_baseline": "799b672bf59f480d668abff503e55e268231304671d6614adb134a4e7a93aa2c",
+      "sha256_rerun": "799b672bf59f480d668abff503e55e268231304671d6614adb134a4e7a93aa2c",
+      "byte_identical": true
+    },
+    {
+      "baseline": "sensitivity/scenario_rankings.csv",
+      "rerun": "sensitivity/scenario_rankings.csv",
+      "sha256_baseline": "a6b2aecb3f791f6c25c2c4539f38b780b8ad3250e65013c947deeea0a63fa9e7",
+      "sha256_rerun": "a6b2aecb3f791f6c25c2c4539f38b780b8ad3250e65013c947deeea0a63fa9e7",
+      "byte_identical": true
+    },
+    {
+      "baseline": "sensitivity/missing_criterion_bounds.csv",
+      "rerun": "sensitivity/missing_criterion_bounds.csv",
+      "sha256_baseline": "ed5970b162eae693d829567810d9f5f48d270d428347de312cf2c4b9ddbf4adf",
+      "sha256_rerun": "ed5970b162eae693d829567810d9f5f48d270d428347de312cf2c4b9ddbf4adf",
+      "byte_identical": true
+    },
+    {
+      "baseline": "sensitivity/summary.json",
+      "rerun": "sensitivity/summary.json",
+      "sha256_baseline": "3815477d4236e3a39eb1aa91bf108b9ce905b3e8d151d5d89e6509528bb9d7cc",
+      "sha256_rerun": "3815477d4236e3a39eb1aa91bf108b9ce905b3e8d151d5d89e6509528bb9d7cc",
+      "byte_identical": true
+    },
+    {
+      "baseline": "sensitivity/top5_overlap.png",
+      "rerun": "sensitivity/top5_overlap.png",
+      "sha256_baseline": "28ade49b3caad05ec08964f6d567256bc3f01456bcc60728238d3936ff814d3f",
+      "sha256_rerun": "28ade49b3caad05ec08964f6d567256bc3f01456bcc60728238d3936ff814d3f",
+      "byte_identical": true
+    }
+  ]
+}

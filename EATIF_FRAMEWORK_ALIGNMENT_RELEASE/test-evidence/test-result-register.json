@@ -1,0 +1,103 @@
+{
+  "recorded_date_malaysia": "2026-11-26",
+  "checks": [
+    {
+      "suite": "EATIF browser flow",
+      "status": "PASS",
+      "checks": 14,
+      "command": "node tests/eatif-browser.mjs",
+      "scope": "Exact final build; actual Chrome and fictional cases."
+    },
+    {
+      "suite": "Preserved browser workflows",
+      "status": "PASS",
+      "checks": 89,
+      "command": "node tests/browser.mjs dist <output>",
+      "scope": "Includes map, legacy model, enquiry and assessment flows."
+    },
+    {
+      "suite": "Existing recovery and discovery workflow",
+      "status": "PASS",
+      "checks": 20,
+      "command": "node tests/reconstruction-browser.mjs dist <output> <examples>",
+      "scope": "Includes conflicts, explicit opt-in, import, preservation and external-request guard."
+    },
+    {
+      "suite": "Previous framework workflow",
+      "status": "PASS",
+      "checks": 13,
+      "command": "node tests/framework-browser.mjs dist <output>",
+      "scope": "Legacy findings, scoped reports and remapped enquiry references."
+    },
+    {
+      "suite": "Standalone worksheet",
+      "status": "PASS",
+      "checks": 10,
+      "command": "node tests/worksheet-browser.mjs",
+      "scope": "Offline print and structured import/export."
+    },
+    {
+      "suite": "Node unit and contract suite",
+      "status": "PASS",
+      "checks": 79,
+      "command": "npm test",
+      "scope": "Pure contracts, escape, corrupt snapshots, scoped authority and policy."
+    },
+    {
+      "suite": "Python suite",
+      "status": "PASS",
+      "checks": 21,
+      "command": "npm test",
+      "scope": "Detached publication, sensitivity and fixed-input checks."
+    },
+    {
+      "suite": "Framework reference oracle",
+      "status": "PASS",
+      "checks": 46,
+      "command": "node tests/eatif-reference-oracle.cjs <exact DOCX>",
+      "scope": "Predeclared expected and actual machine outputs."
+    },
+    {
+      "suite": "Native scientific check",
+      "status": "PASS",
+      "checks": 214230,
+      "command": "tools/verify_screening.py with authorised native inputs",
+      "scope": "Archived scores, grid and flood. Transmission and sensitivity ran separately."
+    },
+    {
+      "suite": "Study archive",
+      "status": "PASS",
+      "checks": 300,
+      "command": "verify_study_package.py",
+      "scope": "Original 224-file study archive."
+    },
+    {
+      "suite": "Old Finder checks",
+      "status": "FAIL",
+      "checks": 6,
+      "command": "Preserved earlier run records",
+      "scope": "Historical differences retained. The full old archive suite was not rerun in this assignment."
+    },
+    {
+      "suite": "Safari, Firefox and assistive hardware",
+      "status": "NOT RUN",
+      "checks": null,
+      "command": "External device/browser tests",
+      "scope": "Local Chrome scope only."
+    },
+    {
+      "suite": "Participant evaluation",
+      "status": "BLOCKED",
+      "checks": null,
+      "command": "Approved participant protocol",
+      "scope": "Supervisor, ethics, institutional handling and participant approvals are pending."
+    },
+    {
+      "suite": "Public/professional deployment validation",
+      "status": "NOT APPLICABLE",
+      "checks": null,
+      "command": "Outside local assignment",
+      "scope": "Publication clearance remains blocked."
+    }
+  ]
+}
